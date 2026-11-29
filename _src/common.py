@@ -34,7 +34,7 @@ DENTIST_SCHEMA = {
         {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "07:00", "closes": "14:00"},
     ],
     "areaServed": {"@type": "City", "name": "Medellín"},
-    "priceRange": "USD 145 – USD 5.900", "currenciesAccepted": "USD, COP",
+    "priceRange": "USD 145 – USD 5.900", "currenciesAccepted": "USD, COP", "paymentAccepted": "Efectivo, transferencia, tarjeta",
     "knowsLanguage": ["es", "en"],
     "employee": {"@id": ID_PERSON}, "founder": {"@id": ID_PERSON},
     "sameAs": [INSTAGRAM, FACEBOOK, GBP_MAP],

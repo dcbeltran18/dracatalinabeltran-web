@@ -454,7 +454,7 @@ PAGES.append(dict(path=P_INT, lang="es", crumb="Pacientes internacionales", sche
 # ---------------- CONTACTO ----------------
 PAGES.append(dict(path=P_CONT, lang="es", crumb="Contacto", schema_type="ContactPage", byline=False,
     title="Contacto | Dra. Catalina Beltrán, El Poblado, Medellín",
-    desc=f"Consultorio de la Dra. Catalina Beltrán: {ADDRESS}. WhatsApp {PHONE}.",
+    desc=f"Consultorio de la Dra. Catalina Beltrán en {ADDRESS}. WhatsApp {PHONE}. Pago en efectivo, transferencia o tarjeta.",
     h1="Contacto", lead=f"Escríbele a la Dra. Catalina por WhatsApp al {PHONE}. El consultorio queda en {ADDRESS}.",
     wa=wa("contacto"),
     body=f"""<section><h2>Consultorio en Medellín</h2><p>{ADDRESS}, Antioquia, Colombia.</p>{MAP}</section>
@@ -463,7 +463,7 @@ PAGES.append(dict(path=P_CONT, lang="es", crumb="Contacto", schema_type="Contact
 
 # ---------------- PRIVACIDAD ----------------
 PAGES.append(dict(path="/privacidad/", lang="es", crumb="Privacidad", byline=False, no_top_cta=True,
-    title="Política de privacidad | Dra. Catalina Beltrán", desc="Política de privacidad y tratamiento de datos del sitio de la Dra. Catalina Beltrán.",
+    title="Política de privacidad | Dra. Catalina Beltrán", desc="Qué datos técnicos registra el sitio de la Dra. Catalina Beltrán, qué recibimos si nos escribes por WhatsApp y para qué se usan exactamente esos datos.",
     h1="Política de privacidad y tratamiento de datos", wa=wa("privacidad"),
     body=f"""<p class="muted">Última actualización: {fecha_es(UPDATED)}</p>
 <h2>Responsable</h2><p>Dra. Catalina Beltrán, consultorio de odontología estética. {ADDRESS}, Colombia. WhatsApp: {PHONE}. Correo: {EMAIL}.</p>
