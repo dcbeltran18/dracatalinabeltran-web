@@ -116,6 +116,15 @@ def layout(p):
     lead = f'<p class="lead">{p["lead"]}</p>' if p.get("lead") else ""
     first_cta = "" if p.get("no_top_cta") else cta
     og_extra = (f'<meta property="og:image:alt" content="{p["og_alt"]}">') if p.get("og_alt") else ""
+    if p.get("landing"):
+        # Página tipo landing: secciones a todo el ancho; el bloque de título (H1, autoría, botón) va dentro de la portada
+        hero_text = f'{crumbs_html(p)}{p.get("pre_h1","")}<h1>{p["h1"]}</h1>{lead}{cta}{byline_html(p)}'
+        main_html = (f'<main id="main" class="lp"><article>{body.replace("{HERO_TEXT}", hero_text)}'
+                     f'<div class="band"><div class="wrap">{faq_html(p.get("faqs"), es)}{related_html(p.get("related"), es)}</div></div>'
+                     f'<section class="band closing"><div class="wrap">{p.get("closing","")}{cta}</div></section></article></main>')
+    else:
+        main_html = (f'<main id="main" class="wrap"><article>{crumbs_html(p)}\n{p.get("pre_h1","")}<h1>{p["h1"]}</h1>{lead}{byline_html(p)}{first_cta}\n{body}\n'
+                     f'{faq_html(p.get("faqs"), es)}\n{related_html(p.get("related"), es)}\n<section class="final">{cta}</section>\n</article></main>')
     return f"""<!doctype html>
 <html lang="{p["lang"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{p["title"]}</title><meta name="description" content="{p["desc"]}">{robots}
@@ -131,13 +140,7 @@ def layout(p):
 <a class="skip" href="#main">{"Saltar al contenido" if es else "Skip to content"}</a>
 <header><div class="wrap"><a class="brand" href="{HOME_ES if es else HOME_EN}">Dra. Catalina Beltrán<small>{"Odontología estética · Medellín" if es else "Cosmetic dentistry · Medellín"}</small></a>
 <nav aria-label="{"Principal" if es else "Main"}">{nav}</nav></div></header>
-<main id="main" class="wrap"><article>{crumbs_html(p)}
-{p.get("pre_h1","")}<h1>{p["h1"]}</h1>{lead}{byline_html(p)}{first_cta}
-{body}
-{faq_html(p.get("faqs"), es)}
-{related_html(p.get("related"), es)}
-<section class="final">{cta}</section>
-</article></main>
+{main_html}
 <footer><div class="wrap">{foot}</div></footer>
 <a class="float" href="{wa}" aria-label="{p.get("float_label") or "WhatsApp"}">{WA_ICON}<span>{p.get("float_label") or "WhatsApp"}</span></a>
 <script src="/site.js?v={ASSET_V}" defer></script>
