@@ -73,7 +73,7 @@ _RAIL = "".join(
 _WA_BTN = '<div class="ctas"><a class="btn" href="{WA}">{WAICON} Pregúntale tu precio a la doctora</a></div>'
 PAGES.append(dict(path=P_MED, lang="es", alt="/en/veneers-medellin/", crumb="Diseño de sonrisa en Medellín", schema_type="MedicalWebPage", landing=True,
     updated="2026-11-29",
-    title="Diseño de sonrisa en Medellín | Dra. Catalina Beltrán",
+    title="Diseño de sonrisa en Medellín | Carillas sin desgaste",
     desc="Diseño de sonrisa en Medellín con la Dra. Catalina Beltrán: porcelana E-max USD 380 y resina USD 145 por diente, viaje de 4 días y valoración gratis.",
     h1="Diseño de sonrisa en Medellín",
     pre_h1='<p class="eyebrow">Carillas de porcelana y resina en El Poblado, Medellín</p>',
