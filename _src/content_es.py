@@ -58,6 +58,8 @@ PAGES.append(dict(path=P_MED, lang="es", alt="/en/veneers-medellin/", crumb="Dis
     title="Diseño de sonrisa en Medellín | Carillas sin desgaste",
     desc="Diseño de sonrisa en Medellín sin desgaste dental: porcelana E-max USD 380 y resina USD 145 por diente, en El Poblado. Casos reales y valoración gratis.",
     h1="Diseño de sonrisa en Medellín",
+    pre_h1=f"""<section class="banner"><h2 class="pre-h">Pacientes de la Dra. Catalina en Medellín</h2><p>Pacientes de Estados Unidos, Italia y Colombia en el consultorio de El Poblado, después de su diseño de sonrisa. <span class="swipe" aria-hidden="true">Desliza →</span></p>{PATIENTS_ES.replace('loading="lazy"', 'fetchpriority="high"', 2)}</section>
+""",
     lead=("En Medellín, la Dra. Catalina Beltrán hace diseños de sonrisa con carillas de porcelana E-max (USD 380 por diente) y de resina (USD 145 por diente), sin desgaste dental, en su consultorio de El Poblado. "
           "Recibes el plan y el precio cerrado antes de empezar, y la valoración es gratis por WhatsApp."),
     wa=wa("diseño de sonrisa Medellín"), faqs=MED_FAQS, image="/video/paciente-estados-unidos-se-ve-por-primera-vez-diseno-de-sonrisa-medellin.webp", video=True,
