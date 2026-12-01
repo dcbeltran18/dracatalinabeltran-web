@@ -28,10 +28,12 @@ PAGES.append(dict(path="/", lang="es", byline=False,
     title="Dra. Catalina Beltrán | Odontóloga estética en Medellín",
     desc="Odontóloga estética en El Poblado, Medellín. Carillas sin desgaste en porcelana E-max y resina, con precio cerrado. 15 años de experiencia, 5,0 en Google.",
     h1="Dra. Catalina Beltrán, odontóloga estética en Medellín",
+    pre_h1=f"""<section class="banner"><h2 class="pre-h">La Dra. Catalina con sus pacientes</h2><p>Pacientes de Estados Unidos, Italia y Colombia en su consultorio de El Poblado, Medellín. <span class="swipe" aria-hidden="true">Desliza →</span></p>{PATIENTS_ES.replace('loading="lazy"', 'fetchpriority="high"', 2)}</section>
+""",
     lead=("La Dra. Catalina Beltrán es odontóloga estética en El Poblado, Medellín, con 15 años de experiencia y calificación de 5,0 en Google. "
           "Hace diseños de sonrisa con carillas de porcelana E-max y de resina sin desgaste dental, con precio cerrado antes de empezar: desde USD 145 por diente en resina y USD 5.900 por una sonrisa completa de 20 carillas de porcelana."),
     wa=wa("inicio"),
-    body=f"""<div class="cards"><div class="card"><b>5,0</b><span>Calificación en Google</span></div><div class="card"><b>15 años</b><span>de experiencia</span></div>
+    body=f"""<div class="cards stats"><div class="card"><b>5,0</b><span>Calificación en Google</span></div><div class="card"><b>15 años</b><span>de experiencia</span></div>
 <div class="card"><b>0 desgaste</b><span>Carillas sin desgastar tus dientes</span></div><div class="card"><b>USD 295</b><span>por diente en sonrisa completa de porcelana</span></div></div>
 <section><h2>Tratamientos</h2>
 <p>La Dra. Catalina Beltrán hace diseños de sonrisa con carillas de porcelana E-max y carillas de resina, sin desgaste dental.</p>
@@ -46,7 +48,6 @@ PAGES.append(dict(path="/", lang="es", byline=False,
 <li><b>Recibe tu valoración.</b> La doctora te dice qué opción te conviene, cuántos dientes tratar y el precio cerrado.</li>
 <li><b>Haz tu tratamiento</b> en el <a href="{P_MED}">consultorio de El Poblado, Medellín</a>. Si vives fuera de Colombia: <a href="{P_INT}">un solo viaje de mínimo 4 días</a>.</li></ol></section>
 <section><h2>Tu odontóloga</h2>{DOCTOR_ES}<p>¿Estás comparando opciones? Mira <a href="{P_MEJOR}">cómo elegir dónde hacerte el diseño de sonrisa en Medellín</a>.</p></section>
-<section><h2>Pacientes</h2><p>Calificación de 5,0 en Google.</p>{PATIENTS_ES}</section>
 <section><h2>Consultorio</h2><p>{ADDRESS}. <a href="{P_CONT}">Ver mapa y contacto</a>.</p></section>""",
     related=[("Diseño de sonrisa en Medellín", P_MED), ("Precios", P_PRICE), ("Pacientes internacionales", P_INT)]))
 
@@ -163,7 +164,7 @@ PAGES.append(dict(path=T, lang="es", crumb="Diseño de sonrisa", schema_type="Me
 <tr><td><a href="{P_BLANQ}">Blanqueamiento</a></td><td>Solo el color de dientes naturales</td><td>Dientes sanos con manchas</td></tr></tbody></table>
 <p>Precios: {PRICE_LINE}</p></section>
 <section><h2>¿Cómo se hacen las carillas de un diseño de sonrisa?</h2>
-<p>Las carillas son láminas ultradelgadas que cubren el diente completo. Primero se toma un escáner 3D de tu boca y, con esa imagen, un laboratorio las fabrica con equipos CNC, en porcelana E-max (disilicato de litio) o en resina. Con la Dra. Catalina Beltrán, en cerca del 90 % de los casos se colocan sin desgastar tus dientes naturales; la excepción es un diente que ya tiene desgaste por un diseño anterior.</p>
+<p>Las carillas son láminas ultradelgadas que cubren el diente completo. Primero se toma un escáner 3D de tu boca y, con esa imagen, un laboratorio las fabrica con equipos CNC, en porcelana E-max (disilicato de litio) o en resina. Con la Dra. Catalina Beltrán se colocan sin desgastar tus dientes naturales. Si un diente ya fue desgastado en un diseño anterior o tu caso necesita ortodoncia primero, la doctora te lo explica en la valoración.</p>
 <p>El <a href="{P_MICRO}">microdiseño</a> se hace de otra forma: la doctora lo hace a mano, solo en los bordes de cada diente y siempre en resina. Por eso es más rápido y más económico que las carillas.</p></section>
 <section><h2>¿Las carillas se manchan?</h2>
 <p>Depende del material. Las carillas de resina pueden pigmentarse con los años, igual que el diente natural, sobre todo con bebidas oscuras como el café o el vino. Las <a href="{P_EMAX}">carillas de porcelana E-max</a>, hechas en disilicato de litio, no se manchan, son más resistentes y cuestan más: USD 380 por diente frente a USD 145 de las <a href="{P_RES}">carillas de resina</a>.</p></section>
@@ -191,7 +192,7 @@ PAGES.append(dict(path=T, lang="es", crumb="Diseño de sonrisa", schema_type="Me
 <ul>
 <li><strong>Caries o encías inflamadas:</strong> se tratan primero; el diseño se hace después.</li>
 <li><strong>Bruxismo fuerte (apretar o rechinar los dientes):</strong> la doctora suele elegir carillas de zirconio en lugar de <a href="{P_EMAX}">E-max</a>.</li>
-<li><strong>Dientes ya desgastados por un diseño anterior:</strong> es el único caso en que no se puede trabajar sin desgaste; en cerca del 90 % de los pacientes sí se puede.</li>
+<li><strong>Dientes ya desgastados por un diseño anterior:</strong> la doctora no desgasta, pero ese esmalte ya se perdió, así que el plan se adapta a cómo llegan tus dientes. Si el caso no es viable para carillas, primero va a ortodoncia.</li>
 <li><strong>Dientes muy desalineados:</strong> no son candidatos para <a href="{P_MICRO}">microdiseño</a>, que solo trabaja los bordes.</li>
 <li><strong>Solo manchas en dientes sanos:</strong> puede bastar un <a href="{P_BLANQ}">blanqueamiento</a>, sin carillas.</li>
 </ul>
@@ -200,17 +201,17 @@ PAGES.append(dict(path=T, lang="es", crumb="Diseño de sonrisa", schema_type="Me
 
 # ---------------- E-MAX ----------------
 EMAX_FAQS = [
-    ("¿Las carillas E-max requieren desgastar los dientes?", "En cerca del 90 % de los casos, no. La excepción es un diente que ya tiene desgaste por un diseño anterior."),
+    ("¿Las carillas E-max requieren desgastar los dientes?", "No. La Dra. Catalina coloca las carillas sin desgastar tus dientes. Si un diente ya fue desgastado en un diseño anterior o tu caso necesita ortodoncia primero, te lo explica en la valoración."),
     ("¿Las carillas E-max se manchan?", "No. La porcelana E-max no absorbe pigmentos como el café o el vino, por eso conserva su color."),
     ("¿Las carillas pudren los dientes?", "No. Lo que daña un diente es la caries por mala higiene debajo o alrededor de la carilla. Con higiene diaria y controles, el diente se mantiene sano."),
     ("¿Cuándo no se pueden poner carillas?", "Cuando hay caries o enfermedad de encías sin tratar, o un bruxismo fuerte sin control (cuando hay bruxismo fuerte, la doctora suele usar zirconio). La doctora lo revisa en la valoración y, si hace falta, lo trata antes."),
 ]
 PAGES.append(dict(path=P_EMAX, lang="es", crumb="Carillas de porcelana E-max", parents=[TRAT], schema_type="MedicalWebPage",
     title="Carillas de porcelana E-max en Medellín: precio y duración",
-    desc="Carillas E-max, casi siempre sin desgaste, en Medellín: USD 380 por diente, 20 carillas por USD 5.900 y duran de 10 a 20 años. Ventajas y desventajas.",
+    desc="Carillas E-max sin desgaste en Medellín: USD 380 por diente, 20 carillas por USD 5.900 y duran de 10 a 20 años. Ventajas, desventajas y casos reales.",
     h1="Carillas de porcelana E-max",
     lead=("Las carillas E-max son láminas ultradelgadas de porcelana de disilicato de litio que cubren el diente completo para cambiar su forma, tamaño y color. Las fabrica un laboratorio con equipos CNC a partir de un escáner 3D de tu boca. "
-          "Con la Dra. Catalina Beltrán en Medellín en la mayoría de los casos se colocan sin desgaste dental y cuestan USD 380 por diente; la sonrisa completa de 20 carillas cuesta USD 5.900."),
+          "Con la Dra. Catalina Beltrán en Medellín se colocan sin desgaste dental y cuestan USD 380 por diente; la sonrisa completa de 20 carillas cuesta USD 5.900."),
     wa=wa("carillas E-max"), faqs=EMAX_FAQS, image="/img/carillas-emax-sin-desgaste-despues-caso-2.webp",
     body=f"""<section><h2>¿Qué son las carillas E-max?</h2>
 <p>E-max es una marca de porcelana de disilicato de litio. Es resistente y deja pasar la luz de forma parecida al esmalte natural, por eso se ve real de cerca. Cada carilla se fabrica a la medida según el diseño digital de tu sonrisa.</p></section>
@@ -230,12 +231,12 @@ PAGES.append(dict(path=P_EMAX, lang="es", crumb="Carillas de porcelana E-max", p
 <section><h2>¿Cuánto duran las carillas E-max?</h2>
 <p>Las carillas de porcelana E-max duran entre 10 y 20 años, e incluso más con un mantenimiento adecuado: higiene diaria, controles, no morder objetos duros y usar placa nocturna si aprietas los dientes. Son la opción más duradera del diseño de sonrisa.</p></section>
 <section><h2>¿Se pueden quitar las carillas E-max?</h2>
-<p>Sí. Las carillas de cerámica, como las E-max, se retiran con láser, y las de resina, con láser o de forma convencional con la pieza de mano. Además, en cerca del 90 % de los casos la Dra. Catalina las coloca sin desgaste, es decir, sin tallar el diente.</p></section>
+<p>Sí. Las carillas de cerámica, como las E-max, se retiran con láser, y las de resina, con láser o de forma convencional con la pieza de mano. Además, la Dra. Catalina las coloca sin desgaste, es decir, sin tallar el diente.</p></section>
 <section><h2>Ventajas y desventajas de las carillas E-max</h2>
 <p>La principal ventaja de las carillas E-max es que conservan su color y duran más que la resina; la principal desventaja es que cuestan más.</p>
 <table><thead><tr><th>Ventajas</th><th>Desventajas</th></tr></thead><tbody>
 <tr><td>Conservan su color</td><td>Cuestan más que la resina</td></tr><tr><td>Aspecto natural de cerca</td><td>Se fabrican en laboratorio: no se hacen en una sola cita</td></tr>
-<tr><td>Más duraderas que la resina</td><td>Si una se fractura, se reemplaza la pieza</td></tr><tr><td>Sin desgaste dental en cerca del 90 % de los casos</td><td>Necesitan higiene y controles como cualquier diente</td></tr></tbody></table></section>
+<tr><td>Más duraderas que la resina</td><td>Si una se fractura, se reemplaza la pieza</td></tr><tr><td>Sin desgaste dental</td><td>Necesitan higiene y controles como cualquier diente</td></tr></tbody></table></section>
 <section><h2>¿Cuánto tiempo toma el tratamiento con carillas E-max?</h2>
 <p>Si vives fuera de Colombia, las carillas E-max se hacen en un solo viaje de mínimo 4 días a Medellín, en el <a href="{P_MED}">consultorio de El Poblado</a>. Antes de viajar ya tienes la valoración, el diseño y el precio cerrado. <a href="{P_INT}">Ver cómo funciona el viaje</a>.</p></section>
 <section><h2>¿Cómo se cuidan las carillas E-max?</h2><p>Las carillas E-max se cuidan con higiene diaria y controles, como los dientes naturales:</p><ul><li>Cepillado y seda dental todos los días.</li><li>Controles con la doctora (el primero, por videollamada).</li><li>No morder objetos duros ni abrir paquetes con los dientes.</li><li>Placa nocturna si aprietas o rechinas los dientes.</li></ul></section>
@@ -480,9 +481,9 @@ OG_ES = {
     P_MED: dict(updated="2026-11-24", og="/img/og-diseno-de-sonrisa-medellin.jpg",
                 og_alt="Antes y después de carillas de porcelana E-max sin desgaste con la Dra. Catalina Beltrán en El Poblado, Medellín",
                 image_caption="Paciente de Estados Unidos se ve por primera vez después de su diseño de sonrisa en Medellín"),
-    T: dict(updated="2026-11-28", og="/img/og-que-es-diseno-de-sonrisa.jpg", image="/img/que-es-diseno-de-sonrisa-despues.webp",
+    T: dict(updated="2026-11-30", og="/img/og-que-es-diseno-de-sonrisa.jpg", image="/img/que-es-diseno-de-sonrisa-despues.webp",
             og_alt="Antes y después de un diseño de sonrisa hecho por la Dra. Catalina Beltrán en Medellín"),
-    P_EMAX: dict(updated="2026-11-26", og="/img/og-carillas-de-porcelana-emax.jpg",
+    P_EMAX: dict(updated="2026-11-30", og="/img/og-carillas-de-porcelana-emax.jpg",
                  og_alt="Antes y después de carillas de porcelana E-max sin desgaste, caso real de la Dra. Catalina Beltrán"),
     P_PRICE: dict(updated="2026-11-24", og="/img/og-precio-diseno-de-sonrisa-colombia.jpg", image="/img/precio-carillas-emax-colombia-despues.webp",
                   og_alt="Antes y después de carillas de porcelana E-max y el precio de 20 carillas por USD 5.900"),
