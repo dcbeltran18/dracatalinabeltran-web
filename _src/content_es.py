@@ -16,6 +16,7 @@ P_CONT = "/contacto/"
 P_MEJOR = "/mejor-diseno-de-sonrisa-medellin/"
 P_MICRO = T + "microdiseno-de-sonrisa/"
 P_BLANQ = "/blanqueamiento-dental-medellin/"
+P_SD = "/carillas-sin-desgaste/"
 
 TRAT = ("Tratamientos", T)
 def wa(t): return f"Hola Dra. Catalina 👋 Vi su página web ({t}) y tengo una pregunta. Mi nombre es: "
@@ -56,7 +57,7 @@ MED_FAQS = [
     ("¿Atienden en inglés?", "Sí. La doctora atiende en español e inglés, por WhatsApp y en el consultorio."),
 ]
 PAGES.append(dict(path=P_MED, lang="es", alt="/en/veneers-medellin/", crumb="Diseño de sonrisa en Medellín", schema_type="MedicalWebPage",
-    title="Diseño de sonrisa en Medellín | Carillas sin desgaste",
+    title="Diseño de sonrisa en Medellín: precio y casos reales",
     desc="Diseño de sonrisa en Medellín sin desgaste dental: porcelana E-max USD 380 y resina USD 145 por diente, en El Poblado. Casos reales y valoración gratis.",
     h1="Diseño de sonrisa en Medellín",
     pre_h1=f"""<section class="banner"><h2 class="pre-h">Pacientes de la Dra. Catalina en Medellín</h2><p>Pacientes de Estados Unidos, Italia y Colombia en el consultorio de El Poblado, después de su diseño de sonrisa. <span class="swipe" aria-hidden="true">Desliza →</span></p>{PATIENTS_ES.replace('loading="lazy"', 'fetchpriority="high"', 2)}</section>
@@ -85,7 +86,7 @@ PAGES.append(dict(path=P_MED, lang="es", alt="/en/veneers-medellin/", crumb="Dis
 {VIDEO2_ES}
 <p>Mira el <a href="{P_EMAX}">caso de las 6 carillas E-max de frente y de perfil</a>, o <a href="{P_BA}">todos los casos de antes y después</a>.</p></section>
 <section><h2>¿Por qué elegir a la Dra. Catalina?</h2>
-<p>La Dra. Catalina Beltrán coloca las carillas sin desgaste dental, da un precio cerrado antes de empezar y atiende personalmente a cada paciente.</p>
+<p>La Dra. Catalina Beltrán coloca las <a href="{P_SD}">carillas sin desgaste dental</a>, da un precio cerrado antes de empezar y atiende personalmente a cada paciente.</p>
 <ul><li>Carillas sin desgaste dental: tus dientes naturales se conservan.</li><li>Precio cerrado antes de empezar, publicado en dólares.</li><li>Atención personal de la doctora, en español e inglés.</li>
 <li>15 años de experiencia y registro en el RETHUS desde 2011.</li><li>Consultorio en El Poblado, una de las zonas de Medellín con más hoteles y restaurantes.</li></ul>
 <p>Si estás comparando opciones, revisa <a href="{P_MEJOR}">cómo elegir el mejor diseño de sonrisa en Medellín</a>.</p>
@@ -231,7 +232,7 @@ PAGES.append(dict(path=P_EMAX, lang="es", crumb="Carillas de porcelana E-max", p
 <section><h2>¿Cuánto duran las carillas E-max?</h2>
 <p>Las carillas de porcelana E-max duran entre 10 y 20 años, e incluso más con un mantenimiento adecuado: higiene diaria, controles, no morder objetos duros y usar placa nocturna si aprietas los dientes. Son la opción más duradera del diseño de sonrisa.</p></section>
 <section><h2>¿Se pueden quitar las carillas E-max?</h2>
-<p>Sí. Las carillas de cerámica, como las E-max, se retiran con láser, y las de resina, con láser o de forma convencional con la pieza de mano. Además, la Dra. Catalina las coloca sin desgaste, es decir, sin tallar el diente.</p></section>
+<p>Sí. Las carillas de cerámica, como las E-max, se retiran con láser, y las de resina, con láser o de forma convencional con la pieza de mano. Además, la Dra. Catalina las coloca <a href="{P_SD}">sin desgaste</a>, es decir, sin tallar el diente.</p></section>
 <section><h2>Ventajas y desventajas de las carillas E-max</h2>
 <p>La principal ventaja de las carillas E-max es que conservan su color y duran más que la resina; la principal desventaja es que cuestan más.</p>
 <table><thead><tr><th>Ventajas</th><th>Desventajas</th></tr></thead><tbody>
@@ -276,7 +277,7 @@ MICRO_FAQS = [
 ]
 PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", updated="2026-12-01", parents=[TRAT], schema_type="MedicalWebPage",
     title="Microdiseño de sonrisa Medellín: sin desgaste, en 1 cita",
-    desc="Microdiseño de sonrisa en Medellín con la Dra. Catalina Beltrán: resina en los bordes, totalmente sin desgaste y en una sola cita. En promedio USD 40 por diente.",
+    desc="Microdiseño de sonrisa en Medellín con la Dra. Catalina Beltrán: resina en los bordes, sin desgaste y en una sola cita. En promedio USD 40 por diente.",
     h1="Microdiseño de sonrisa en Medellín",
     lead=("El microdiseño de sonrisa (también llamado micro diseño) mejora solo los bordes de tus dientes con resina de alta estética, sin cubrir el diente completo y sin ningún tipo de desgaste. "
           "Se tratan como mínimo los 6 dientes de arriba y los 6 de abajo que se ven al sonreír, y se hace en una sola cita. "
@@ -287,7 +288,7 @@ PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", upda
 <section><h2>¿Cuántos dientes incluye un microdiseño?</h2>
 <p>Como mínimo se tratan 6 dientes arriba y 6 abajo, que son los que se ven cuando sonríes. Si tu sonrisa es más amplia y muestra más dientes, la doctora puede incluir algunos más. Te lo dice en la valoración gratis por WhatsApp.</p></section>
 <section><h2>¿El microdiseño desgasta los dientes?</h2>
-<p>No. El microdiseño no requiere ningún tipo de desgaste: la resina se agrega sobre tus dientes naturales, que se conservan. Es el mismo principio que sigue la Dra. Catalina en sus carillas sin desgaste dental.</p></section>
+<p>No. El microdiseño no requiere ningún tipo de desgaste: la resina se agrega sobre tus dientes naturales, que se conservan. Es el mismo principio que sigue la Dra. Catalina en sus <a href="{P_SD}">carillas sin desgaste dental</a>.</p></section>
 <section><h2>¿Cuánto tiempo toma el microdiseño?</h2>
 <p>El microdiseño se hace en una sola cita, en el <a href="{P_MED}">consultorio de El Poblado, Medellín</a>. Por eso puedes hacértelo en un viaje corto: si vienes de otro país, escríbele por WhatsApp para organizar la cita dentro de tu viaje. <a href="{P_INT}">Ver cómo funciona para pacientes internacionales</a>.</p></section>
 <section><h2>¿Cuál es la diferencia entre microdiseño y carillas?</h2>
@@ -313,6 +314,61 @@ PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", upda
 <p>La Dra. Catalina Beltrán, odontóloga estética con 15 años de experiencia, hace personalmente cada microdiseño en su consultorio de El Poblado.</p>
 {DOCTOR_ES}</section>""",
     related=[("Carillas de resina", P_RES), ("Guía de diseño de sonrisa", T), ("Precios", P_PRICE)]))
+
+# ---------------- CARILLAS SIN DESGASTE ----------------
+PAGES.append(dict(path=P_SD, lang="es", crumb="Carillas sin desgaste", updated="2026-12-09", parents=[TRAT], schema_type="MedicalWebPage",
+    title="Carillas sin desgaste en Medellín: sin tallar ni anestesia",
+    desc="Carillas sin desgaste en Medellín: no se talla el diente, no duelen ni necesitan anestesia. Porcelana E-max o resina, casos reales y valoración gratis.",
+    h1="Carillas sin desgaste dental",
+    lead=("Las carillas sin desgaste son carillas que se adhieren sobre tus dientes sin tallarlos: el esmalte se conserva. "
+          "Con la Dra. Catalina Beltrán, en su consultorio de El Poblado, Medellín, no duelen, no necesitan anestesia y no tienen recuperación. "
+          "Se hacen en porcelana E-max (USD 380 por diente) o en resina (USD 145 por diente)."),
+    wa=wa("carillas sin desgaste"), image="/img/carillas-sin-desgaste-despues-caso-2.webp",
+    body=f"""<section><h2>¿Qué son las carillas sin desgaste?</h2>
+<p>Las carillas sin desgaste son láminas ultradelgadas de porcelana o de resina que se adhieren sobre la cara visible del diente sin tallarlo ni desgastarlo. En inglés se conocen como <i lang="en">no-prep veneers</i>. La Dra. Catalina Beltrán trabaja así: no talla, no desgasta ni afecta el tejido del diente, y tus dientes naturales se conservan debajo de la carilla.</p>
+<p>Cambian la forma, el tamaño y el color de los dientes que se ven al sonreír, igual que cualquier <a href="{T}">diseño de sonrisa</a>.</p></section>
+<section><h2>¿Las carillas sin desgaste duelen?</h2>
+<p>No. Con la Dra. Catalina, las carillas sin desgaste no duelen, no necesitan anestesia y no tienen recuperación. No duelen porque el diente no se talla ni se desgasta; no necesitan anestesia porque el nervio no se toca; y no tienen recuperación porque ese mismo día sigues tu vida normal.</p>
+<ul><li><b>Dolor:</b> no hay, porque no se talla el diente.</li><li><b>Anestesia:</b> no es necesaria, porque el nervio no se toca.</li><li><b>Recuperación:</b> no hay; ese día sigues tu vida normal.</li></ul></section>
+<section><h2>¿Qué diferencia hay entre carillas con desgaste y sin desgaste?</h2>
+<p>La diferencia está en qué le pasa a tu diente. En las carillas tradicionales se talla una capa del esmalte para hacerle espacio a la carilla; en las carillas sin desgaste el diente no se toca y la carilla se adhiere sobre él. Con la Dra. Catalina todas las carillas se colocan sin desgaste.</p>
+<table><thead><tr><th></th><th>Carillas tradicionales</th><th>Carillas sin desgaste (Dra. Catalina)</th></tr></thead><tbody>
+<tr><td>Qué pasa con el diente</td><td>Se talla una capa del esmalte</td><td>No se talla ni se desgasta</td></tr>
+<tr><td>Tus dientes naturales</td><td>Pierden una capa de esmalte</td><td>Se conservan debajo de la carilla</td></tr>
+<tr><td>Anestesia</td><td>Según el caso</td><td>No es necesaria</td></tr>
+<tr><td>Recuperación</td><td>Según el caso</td><td>No tiene: sigues tu vida normal ese día</td></tr>
+</tbody></table>
+<p>Y si algún día quieres retirarlas, se pueden quitar: <a href="{P_EMAX}">así se retiran las carillas E-max y de resina</a>.</p></section>
+<section><h2>¿Carillas sin desgaste en porcelana E-max o en resina?</h2>
+<p>La Dra. Catalina hace carillas sin desgaste en los dos materiales. La porcelana E-max dura más y no se mancha; la resina cuesta menos. La doctora te recomienda el material en la valoración, según tu mordida, tus hábitos y lo que buscas.</p>
+<table><thead><tr><th></th><th><a href="{P_EMAX}">Porcelana E-max</a></th><th><a href="{P_RES}">Resina</a></th></tr></thead><tbody>
+<tr><td>Sin desgaste</td><td>Sí</td><td>Sí</td></tr>
+<tr><td>Duración</td><td>De 10 a 20 años o más con mantenimiento</td><td>De 5 a 7 años en promedio, hasta 10 con mantenimiento</td></tr>
+<tr><td>Manchas</td><td>No se mancha</td><td>Puede pigmentarse, como el diente natural</td></tr>
+<tr><td>Precio</td><td>USD 380 por diente</td><td>USD 145 por diente</td></tr>
+</tbody></table>
+<p>Si solo quieres mejorar los bordes de tus dientes, el <a href="{P_MICRO}">microdiseño de sonrisa</a> también se hace sin ningún tipo de desgaste.</p></section>
+<section><h2>Caso real de carillas sin desgaste</h2>
+<p>Un caso real de la Dra. Catalina: 6 carillas superiores de porcelana E-max colocadas sin desgaste dental en su consultorio de El Poblado, Medellín. El paciente viajó desde Francia.</p>
+{ba_page("caso2", "carillas-sin-desgaste-antes-caso-2.webp", "carillas-sin-desgaste-despues-caso-2.webp",
+ "Sonrisa antes de las carillas sin desgaste, caso real en Medellín",
+ "La misma sonrisa con 6 carillas de porcelana E-max colocadas sin desgaste dental, El Poblado, Medellín",
+ "Caso real de la Dra. Catalina Beltrán: 6 carillas superiores de porcelana E-max sin desgaste dental. El paciente viajó desde Francia.")}
+<p><a href="{P_BA}">Ver más casos de antes y después</a></p></section>
+<section><h2>¿Cuánto cuestan las carillas sin desgaste?</h2>
+<p>Con la Dra. Catalina Beltrán, las carillas sin desgaste cuestan USD 380 por diente en porcelana E-max y USD 145 por diente en resina. Diez carillas E-max cuestan USD 3.800 y la sonrisa completa de 20 carillas E-max, USD 5.900. El precio se cierra antes de empezar. Si vives en Colombia, pide tu precio en pesos por WhatsApp. <a href="{P_PRICE}">Ver precios y qué incluyen</a>.</p></section>
+<section><h2>¿Cómo es el proceso de las carillas sin desgaste?</h2>
+<p>El proceso empieza por WhatsApp y termina con un control por videollamada:</p>
+<ol><li>Envías 3 fotos de tu sonrisa por WhatsApp y recibes la valoración gratis.</li>
+<li>La doctora hace el diseño digital de tu sonrisa y te da el precio cerrado.</li>
+<li>En el <a href="{P_MED}">consultorio de El Poblado, Medellín</a>, se toma un escáner 3D de tu boca y el laboratorio fabrica las carillas a la medida.</li>
+<li>La doctora coloca las carillas sobre tus dientes, sin tallarlos.</li>
+<li>El primer control es por videollamada.</li></ol>
+<p>Si vives fuera de Colombia, <a href="{P_INT}">así se organiza el viaje</a>.</p></section>
+<section><h2>¿Quién coloca las carillas sin desgaste?</h2>
+<p>La Dra. Catalina Beltrán, odontóloga estética con 15 años de experiencia, coloca personalmente cada carilla en su consultorio de El Poblado y atiende en español e inglés.</p>
+{DOCTOR_ES}</section>""",
+    related=[("Carillas de porcelana E-max", P_EMAX), ("Carillas de resina", P_RES), ("Antes y después", P_BA)]))
 
 # ---------------- BLANQUEAMIENTO (BORRADOR) ----------------
 BLANQ_FAQS = [
