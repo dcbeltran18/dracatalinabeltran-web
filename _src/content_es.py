@@ -38,9 +38,9 @@ PAGES.append(dict(path="/", lang="es", byline=False,
     body=f"""<div class="cards stats"><div class="card"><b>5,0</b><span>Calificación en Google</span></div><div class="card"><b>15 años</b><span>de experiencia</span></div>
 <div class="card"><b>Sin desgaste</b><span>Tus dientes naturales se conservan</span></div><div class="card"><b>USD 295</b><span>por diente en sonrisa completa de porcelana</span></div></div>
 <section><h2>Resultados reales</h2><p>Casos de la Dra. Catalina Beltrán en su consultorio de El Poblado, publicados con autorización de los pacientes.</p>
-<h3>Sonrisa completa con 20 carillas E-max</h3>{ba("caso5")}
-<h3>6 carillas E-max sin desgaste, paciente de Francia</h3>{ba("caso2")}
-<p><a href="{P_BA}">Ver todos los casos de antes y después</a></p></section>
+<h3>Diseño de sonrisa en resina, paciente de Estados Unidos</h3>{ba_slider("caso3")}
+<h3>Otro caso real de la Dra. Catalina</h3>{ba("caso1")}
+<p><a href="{P_BA}">Ver todos los casos de antes y después</a>, o los <a href="{P_MED}">precios, el proceso y más casos de diseño de sonrisa en Medellín</a>.</p></section>
 <section><h2>El momento en que se ve por primera vez</h2><p>Este paciente viajó desde Estados Unidos a Medellín para su diseño de sonrisa. Así reaccionó al mirarse al terminar el tratamiento.</p>
 {VIDEO_ES}</section>
 <section><h2>Lo que cuenta un paciente</h2>{VIDEO2_ES}</section>
