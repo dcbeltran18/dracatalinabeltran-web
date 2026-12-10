@@ -98,6 +98,8 @@ a.card:hover{border-color:var(--gold)}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:14px 0}.gallery img{border-radius:12px}
 .banner .gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}.banner .gallery::-webkit-scrollbar{display:none}.banner figure{flex:0 0 62%;margin:0;scroll-snap-align:start}.banner .swipe{white-space:nowrap;opacity:.7}
 @media(min-width:760px){.banner figure{flex-basis:calc(25% - 8px)}.banner .swipe{display:none}}
+.hero-dra{position:relative;margin:18px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--line)}.hero-dra img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:top}.hero-dra figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 16px;text-align:left;background:linear-gradient(transparent,rgba(0,0,0,.88));color:#fff;font-size:14px}.hero-dra figcaption b{display:block;font-family:var(--display);font-weight:400;font-size:26px;color:var(--gold)}.hero-dra figcaption span{display:block;color:#eee}
+@media(min-width:760px){.hero-dra{max-width:420px}}
 .doc{display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:start}.doc img{border-radius:14px}
 @media(max-width:640px){.doc{grid-template-columns:1fr}.doc img{max-width:220px}}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:500;color:#fff}details p{margin:8px 0 0}
