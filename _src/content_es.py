@@ -316,7 +316,7 @@ PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", upda
     related=[("Carillas de resina", P_RES), ("Guía de diseño de sonrisa", T), ("Precios", P_PRICE)]))
 
 # ---------------- CARILLAS SIN DESGASTE ----------------
-PAGES.append(dict(path=P_SD, lang="es", crumb="Carillas sin desgaste", updated="2026-12-09", parents=[TRAT], schema_type="MedicalWebPage",
+PAGES.append(dict(path=P_SD, lang="es", alt="/en/no-prep-veneers/", crumb="Carillas sin desgaste", updated="2026-12-09", parents=[TRAT], schema_type="MedicalWebPage",
     title="Carillas sin desgaste en Medellín: sin tallar ni anestesia",
     desc="Carillas sin desgaste en Medellín: no se talla el diente, no duelen ni necesitan anestesia. Porcelana E-max o resina, casos reales y valoración gratis.",
     h1="Carillas sin desgaste dental",
