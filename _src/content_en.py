@@ -4,6 +4,7 @@ from common import *
 E_VEN = "/en/veneers-medellin/"
 E_COST = "/en/cost-of-veneers-colombia/"
 E_DRA = "/en/dr-catalina-beltran/"
+E_NP = "/en/no-prep-veneers/"
 
 def wa_en(t): return f"Hi Dr. Catalina 👋 I saw your website ({t}) and I have a question. My name is: "
 
@@ -13,7 +14,6 @@ VEN_FAQS = [
     ("How many days do I need in Medellín?", "One trip of at least 4 days. You know your fixed price before you book your flight."),
     ("Does the doctor speak English?", "Yes. Dr. Catalina treats patients in English and Spanish, on WhatsApp and in person."),
     ("Do I need X-rays to get a quote?", "No. For an exact price you send 3 photos taken with your phone, and the doctor shows you how."),
-    ("Do you need to shave down your teeth for veneers?", "No. Dr. Catalina places veneers with no tooth reduction, so your natural teeth are preserved. Daily brushing, flossing and check-ups keep them healthy."),
     ("Where is the office?", f"At {ADDRESS}, Colombia, in El Poblado. The Ibis Medellín hotel is 300 m away."),
 ]
 PAGES.append(dict(path=E_VEN, lang="en", alt="/diseno-de-sonrisa-medellin/", schema_type="MedicalWebPage",
@@ -47,12 +47,63 @@ PAGES.append(dict(path=E_VEN, lang="en", alt="/diseno-de-sonrisa-medellin/", sch
 <tr><td>Natural look up close</td><td>Made in a lab: not done in a single visit</td></tr>
 <tr><td>Last longer than composite</td><td>If one fractures, the piece is replaced</td></tr>
 <tr><td>No tooth reduction with Dr. Catalina</td><td>Need hygiene and check-ups like any tooth</td></tr></tbody></table>
-<p><a href="{E_COST}">Compare all veneer prices</a>.</p></section>
+<p><a href="{E_COST}">Compare all veneer prices</a>, or see <a href="{E_NP}">how no-prep veneers work</a>.</p></section>
 <section><h2>Real results</h2><p>These are real results of smile design by Dr. Catalina Beltrán at her office in El Poblado, Medellín, published with the patients' permission. The video shows a patient from the United States seeing his new smile for the first time.</p>{ba("caso1", False)}{VIDEO_EN}</section>
 <section><h2>Patients who flew to Medellín</h2><p>Patients from the United States, Italy and other parts of Colombia have had their smile design with Dr. Catalina Beltrán in Medellín.</p>{PATIENTS_EN}</section>
 <section><h2>Your dentist</h2>{DOCTOR_EN}</section>
 <section><h2>Where to stay</h2><p>The office is in El Poblado, one of the areas of Medellín with the most hotels and restaurants. We recommend the Ibis Medellín, 300 m from the office.</p></section>""",
     related=[("Cost of veneers in Colombia", E_COST), ("About Dr. Catalina", E_DRA), ("Español", "/diseno-de-sonrisa-medellin/")]))
+
+# ---------------- NO-PREP VENEERS ----------------
+NP_FAQS = [
+    ("Do I need days off after no-prep veneers?", "No. No-prep veneers have no recovery time: you go back to your normal life the same day."),
+    ("Can no-prep veneers be removed?", "Yes. Ceramic veneers such as E-max are removed with a laser, and composite veneers with a laser or with a dental handpiece."),
+    ("Do no-prep veneers stain?", "E-max porcelain veneers do not stain. Composite veneers can pick up stains over time."),
+]
+PAGES.append(dict(path=E_NP, lang="en", alt="/carillas-sin-desgaste/", crumb="No-prep veneers", updated="2026-12-11", schema_type="MedicalWebPage",
+    title="No-Prep Veneers in Medellín: No Drilling, No Anesthesia",
+    desc="No-prep veneers in Medellín, Colombia: your teeth are not shaved down, no pain and no anesthesia. E-max USD 380 or composite USD 145 per tooth.",
+    h1="No-prep veneers in Medellín",
+    lead=("No-prep veneers are bonded onto your teeth without shaving them down, so your natural enamel is preserved. "
+          "With Dr. Catalina Beltrán, at her office in El Poblado, Medellín, they don't hurt, need no anesthesia and have no recovery time. "
+          "They come in E-max porcelain (USD 380 per tooth) or composite (USD 145 per tooth)."),
+    wa=wa_en("no-prep veneers"), faqs=NP_FAQS, image="/img/carillas-sin-desgaste-despues-caso-2.webp",
+    body=f"""<section><h2>What are no-prep veneers?</h2>
+<p>No-prep veneers are porcelain or composite veneers bonded to the front of your teeth without drilling or shaving them down. Dr. Catalina Beltrán works this way: she does not shave, grind or affect the tooth tissue, and your natural teeth stay underneath the veneer.</p>
+<p>They change the shape, size and color of the teeth you show when you smile, just like any <a href="{E_VEN}">veneers in Medellín</a>.</p></section>
+<section><h2>Do no-prep veneers hurt?</h2>
+<p>No. With Dr. Catalina, no-prep veneers don't hurt, need no anesthesia and have no recovery time. They don't hurt because the tooth is not drilled or shaved; they need no anesthesia because the nerve is not touched; and there is no recovery because you go back to your normal life the same day.</p>
+<ul><li><b>Pain:</b> none, because the tooth is not drilled.</li><li><b>Anesthesia:</b> not needed, because the nerve is not touched.</li><li><b>Recovery:</b> none; you go back to your normal life that day.</li></ul></section>
+<section><h2>What is the difference between traditional and no-prep veneers?</h2>
+<p>The difference is what happens to your tooth. With traditional veneers a layer of enamel is shaved off to make room for the veneer; with no-prep veneers the tooth is not touched and the veneer is bonded on top. Dr. Catalina places all her veneers with no tooth reduction.</p>
+<table><thead><tr><th></th><th>Traditional veneers</th><th>No-prep veneers (Dr. Catalina)</th></tr></thead><tbody>
+<tr><td>What happens to the tooth</td><td>A layer of enamel is shaved off</td><td>Not drilled or shaved</td></tr>
+<tr><td>Your natural teeth</td><td>Lose a layer of enamel</td><td>Stay underneath the veneer</td></tr>
+</tbody></table></section>
+<section><h2>No-prep veneers in E-max porcelain or composite?</h2>
+<p>Dr. Catalina places no-prep veneers in both materials. E-max porcelain lasts longer and keeps its color; composite costs less. The doctor recommends the material at your assessment, based on your bite, your habits and what you are looking for.</p>
+<table><thead><tr><th></th><th>E-max porcelain</th><th>Composite</th></tr></thead><tbody>
+<tr><td>No tooth reduction</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Durability</td><td>10 to 20 years or more with care</td><td>5 to 7 years on average, up to 10 with care</td></tr>
+<tr><td>Color over time</td><td>Keeps its color</td><td>Can stain</td></tr>
+<tr><td>Price</td><td>USD 380 per tooth</td><td>USD 145 per tooth</td></tr>
+</tbody></table></section>
+<section><h2>A real no-prep veneer case</h2>
+<p>A real case by Dr. Catalina: 6 upper E-max porcelain veneers placed with no tooth reduction at her office in El Poblado, Medellín. The patient traveled from France.</p>
+{ba("caso2", False)}</section>
+<section><h2>How much do no-prep veneers cost?</h2>
+<p>With Dr. Catalina Beltrán, no-prep veneers are USD 380 per tooth in E-max porcelain and USD 145 per tooth in composite. Ten E-max veneers are USD 3,800 and a full smile of 20 E-max veneers is USD 5,900. You get a fixed price before any work starts. <a href="{E_COST}">See prices and what's included</a>.</p></section>
+<section><h2>How does the process work?</h2>
+<p>Everything starts on WhatsApp and ends with a video follow-up:</p>
+<ol><li>Send 3 photos of your smile on WhatsApp and get a free assessment.</li>
+<li>The doctor designs your smile digitally and gives you a fixed price.</li>
+<li>At the office in El Poblado, Medellín, your mouth is scanned in 3D and the lab makes your veneers to measure. Plan one trip of at least 4 days.</li>
+<li>The doctor bonds the veneers onto your teeth, without drilling them.</li>
+<li>Your first follow-up is by video call.</li></ol></section>
+<section><h2>Who places the veneers?</h2>
+<p><a href="{E_DRA}">Dr. Catalina Beltrán</a>, a cosmetic dentist with 15 years of experience, places every veneer herself at her office in El Poblado and treats patients in English and Spanish.</p>
+{DOCTOR_EN}</section>""",
+    related=[("Veneers in Medellín", E_VEN), ("Cost of veneers in Colombia", E_COST), ("Español", "/carillas-sin-desgaste/")]))
 
 COST_FAQS = [
     ("How much is 20 veneers in Colombia?", "With Dr. Catalina Beltrán in Medellín, a full smile of 20 E-max porcelain veneers is USD 5,900, about USD 295 per tooth. Bought one by one, 20 veneers would be USD 7,600."),
@@ -74,7 +125,7 @@ PAGES.append(dict(path=E_COST, lang="en", alt="/precio-diseno-de-sonrisa-colombi
 <table><thead><tr><th>Treatment</th><th>US (published range)</th><th>Dr. Catalina, Medellín</th></tr></thead><tbody>
 <tr><td>Porcelain veneer</td><td>USD 925–2,500</td><td>USD 380</td></tr><tr><td>Composite veneer</td><td>USD 250–1,500</td><td>USD 145</td></tr></tbody></table>
 <p class="muted">US ranges: <a href="https://www.medicinenet.com/how_much_do_teeth_veneers_cost/article.htm" rel="noopener">MedicineNet, “How Much Do Teeth Veneers Cost?”</a>, accessed {fecha_en(UPDATED)}.</p></section>
-<section><h2>What's included?</h2><p>The price includes assessment and digital design, veneers with no tooth reduction, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p>{INCLUDES_EN}<p>We recommend the Ibis Medellín, 300 m from the office.</p></section>
+<section><h2>What's included?</h2><p>The price includes assessment and digital design, <a href="{E_NP}">veneers with no tooth reduction</a>, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p>{INCLUDES_EN}<p>We recommend the Ibis Medellín, 300 m from the office.</p></section>
 <section><h2>How long does the trip take?</h2><p>One trip of at least 4 days. <a href="{E_VEN}">See how the process works</a>.</p></section>""",
     related=[("Veneers in Medellín", E_VEN), ("About Dr. Catalina", E_DRA), ("Español", "/precio-diseno-de-sonrisa-colombia/")]))
 
