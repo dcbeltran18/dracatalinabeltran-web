@@ -438,6 +438,19 @@ PAGES.append(dict(path=P_PRICE, lang="es", alt="/en/cost-of-veneers-colombia/", 
 {ba_page("caso2", "precio-carillas-emax-colombia-antes.webp", "precio-carillas-emax-colombia-despues.webp",
  "Sonrisa antes de carillas de porcelana E-max cotizadas con precio cerrado", "Resultado de carillas de porcelana E-max sin desgaste con precio cerrado en dólares, Medellín, Colombia",
  "Resultado real de carillas E-max sin desgaste en Medellín, con precio cerrado antes de empezar.")}</section>
+<section><h2>¿Cuánto cuesta un diseño de sonrisa de 6, 8 o 10 dientes?</h2>
+<p>Con la Dra. Catalina Beltrán en Medellín, el diseño de sonrisa se cobra por diente: USD 145 en <a href="{P_RES}">carillas de resina</a> y USD 380 en porcelana E-max. Con 6 dientes son USD 870 en resina o USD 2.280 en porcelana; con 10, USD 1.450 o USD 3.800. El número exacto lo define ella al ver tus fotos.</p>
+<table><thead><tr><th>Dientes</th><th>Resina (USD 145 por diente)</th><th>Porcelana E-max (USD 380 por diente)</th></tr></thead><tbody>
+<tr><td>6</td><td>USD 870</td><td>USD 2.280</td></tr>
+<tr><td>8</td><td>USD 1.160</td><td>USD 3.040</td></tr>
+<tr><td>10</td><td>USD 1.450</td><td>USD 3.800</td></tr></tbody></table>
+<p class="muted">Cálculo con los precios por diente vigentes al {fecha_es(UPDATED)}. La sonrisa completa de 20 carillas de porcelana tiene precio especial: USD 5.900.</p></section>
+<section><h2>¿Resina o porcelana: cuál rinde más por cada año de duración?</h2>
+<p>Por cada año de duración, la resina y la porcelana quedan en rangos parecidos: la resina, de USD 14,50 a 29 por año; la porcelana E-max, de USD 19 a 38. La resina (USD 145) dura de 5 a 7 años en promedio, hasta 10 con mantenimiento; la porcelana (USD 380), de 10 a 20 años o más con mantenimiento.</p>
+<table><thead><tr><th>Material</th><th>Precio por diente</th><th>Duración</th><th>Costo aproximado por año</th></tr></thead><tbody>
+<tr><td><a href="{P_EMAX}">Porcelana E-max</a></td><td>USD 380</td><td>10 a 20 años o más, con mantenimiento</td><td>USD 19 a 38</td></tr>
+<tr><td><a href="{P_RES}">Resina</a></td><td>USD 145</td><td>5 a 7 años en promedio, hasta 10 con mantenimiento</td><td>USD 14,50 a 29</td></tr></tbody></table>
+<p>La resina es la opción de menor inversión inicial. Son promedios: la duración real depende del cuidado y de los controles, y la doctora te dice qué material conviene en tu caso.</p></section>
 <section><h2>¿Cuánto cuesta en Colombia frente a Estados Unidos?</h2>
 <p>Una carilla de porcelana cuesta USD 380 con la Dra. Catalina en Medellín, frente a USD 925 a 2.500 en Estados Unidos según MedicineNet. La de resina cuesta USD 145, frente a USD 250 a 1.500.</p>
 <table><thead><tr><th>Tratamiento</th><th>EE. UU. (rango publicado)</th><th>Dra. Catalina, Medellín</th></tr></thead><tbody>
@@ -541,7 +554,7 @@ OG_ES = {
             og_alt="Antes y después de un diseño de sonrisa hecho por la Dra. Catalina Beltrán en Medellín"),
     P_EMAX: dict(updated="2026-11-30", og="/img/og-carillas-de-porcelana-emax.jpg",
                  og_alt="Antes y después de carillas de porcelana E-max sin desgaste, caso real de la Dra. Catalina Beltrán"),
-    P_PRICE: dict(updated="2026-11-24", og="/img/og-precio-diseno-de-sonrisa-colombia.jpg", image="/img/precio-carillas-emax-colombia-despues.webp",
+    P_PRICE: dict(updated="2026-12-12", og="/img/og-precio-diseno-de-sonrisa-colombia.jpg", image="/img/precio-carillas-emax-colombia-despues.webp",
                   og_alt="Antes y después de carillas de porcelana E-max y el precio de 20 carillas por USD 5.900"),
     P_DRA: dict(og="/img/og-dra-catalina-beltran.jpg", og_alt="Dra. Catalina Beltrán, odontóloga estética en Medellín"),
     P_BA: dict(updated="2026-11-23", og="/img/og-antes-y-despues-diseno-de-sonrisa.jpg", image="/img/diseno-de-sonrisa-medellin-despues-caso-1.webp",
