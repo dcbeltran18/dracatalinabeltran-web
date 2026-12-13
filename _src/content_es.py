@@ -158,12 +158,22 @@ PAGES.append(dict(path=T, lang="es", crumb="Diseño de sonrisa", schema_type="Me
     wa=wa("diseño de sonrisa"), faqs=PILAR_FAQS,
     body=f"""<section><h2>¿Qué tipos de diseño de sonrisa hay?</h2>
 <p>Hay cuatro tipos de diseño de sonrisa: carillas de porcelana E-max, carillas de resina, microdiseño y blanqueamiento. Se diferencian en qué cambian y en cuándo conviene cada uno.</p>
-<table><thead><tr><th>Opción</th><th>Qué cambia</th><th>Cuándo conviene</th></tr></thead><tbody>
-<tr><td><a href="{P_EMAX}">Carillas de porcelana E-max</a></td><td>Forma, tamaño y color</td><td>Cambio completo y duradero</td></tr>
-<tr><td><a href="{P_RES}">Carillas de resina</a></td><td>Forma, tamaño y color</td><td>Cambio completo con menor inversión</td></tr>
-<tr><td><a href="{P_MICRO}">Microdiseño</a></td><td>Solo los bordes de los dientes, en resina</td><td>Mejorar bordes y textura con la menor inversión</td></tr>
-<tr><td><a href="{P_BLANQ}">Blanqueamiento</a></td><td>Solo el color de dientes naturales</td><td>Dientes sanos con manchas</td></tr></tbody></table>
+<table><thead><tr><th>Opción</th><th>Precio</th><th>Duración</th></tr></thead><tbody>
+<tr><td><a href="{P_EMAX}">Carillas de porcelana E-max</a></td><td>USD 380 por diente</td><td>10 a 20 años o más con mantenimiento</td></tr>
+<tr><td><a href="{P_RES}">Carillas de resina</a></td><td>USD 145 por diente</td><td>5 a 7 años; hasta 10 con mantenimiento</td></tr>
+<tr><td><a href="{P_MICRO}">Microdiseño</a></td><td>En promedio USD 40 por diente</td><td>Hasta 3 años aprox.</td></tr>
+<tr><td><a href="{P_BLANQ}">Blanqueamiento</a></td><td>COP 650.000</td><td>1 a 3 años en promedio</td></tr></tbody></table>
+<p>Las carillas E-max y de resina cambian forma, tamaño y color; el microdiseño solo trabaja los bordes, en resina, y el blanqueamiento solo aclara el color de los dientes naturales.</p>
 <p>Precios: {PRICE_LINE}</p></section>
+<section><h2>¿Cuál es el diseño de sonrisa más recomendable?</h2>
+<p>Depende de cuánto quieras cambiar: la porcelana E-max es la más recomendable si buscas un cambio completo de forma y color que dure muchos años; la resina, si quieres ese mismo cambio con menor inversión, y el microdiseño, si solo quieres mejorar los bordes. La doctora lo define al ver tus fotos.</p>
+<h3>Carillas de porcelana E-max: USD 380 por diente</h3>
+<p>Son la opción más duradera y no se manchan. Convienen cuando quieres cambiar forma, tamaño y color de forma estable. Con bruxismo fuerte, la doctora suele elegir zirconio.</p>
+<h3>Carillas de resina: USD 145 por diente</h3>
+<p>Logran el mismo tipo de cambio que la porcelana, con menor inversión inicial. Con los años pueden necesitar pulido o retoques.</p>
+<h3>Microdiseño: en promedio USD 40 por diente</h3>
+<p>Trabaja solo los bordes, en resina y sin desgaste. No sirve si los dientes están muy desalineados.</p>
+<p>Si lo que quieres es saber cómo elegir a la odontóloga, revisa <a href="{P_MEJOR}">los 6 criterios para elegir dónde hacerte el diseño de sonrisa</a>.</p></section>
 <section><h2>¿Cómo se hacen las carillas de un diseño de sonrisa?</h2>
 <p>Las carillas son láminas ultradelgadas que cubren el diente completo. Primero se toma un escáner 3D de tu boca y, con esa imagen, un laboratorio las fabrica con equipos CNC, en porcelana E-max (disilicato de litio) o en resina. Con la Dra. Catalina Beltrán se colocan sin desgastar tus dientes naturales. Si un diente ya fue desgastado en un diseño anterior o tu caso necesita ortodoncia primero, la doctora te lo explica en la valoración.</p>
 <p>El <a href="{P_MICRO}">microdiseño</a> se hace de otra forma: la doctora lo hace a mano, solo en los bordes de cada diente y siempre en resina. Por eso es más rápido y de menor inversión que las carillas.</p></section>
@@ -182,7 +192,7 @@ PAGES.append(dict(path=T, lang="es", crumb="Diseño de sonrisa", schema_type="Me
 <p><a href="{P_BA}">Ver todos los casos de antes y después</a></p></section>
 <section><h2>¿Qué es mejor, carillas o microdiseño?</h2>
 <p>Depende de cuánto quieres cambiar: el microdiseño solo trabaja los bordes de cada diente, mientras que las carillas cubren el diente completo. Ordenadas de mayor a menor inversión: carillas de porcelana E-max (disilicato de litio), carillas de resina y microdiseño. En los tres casos se suelen tratar los 6 dientes de arriba y los 6 de abajo que se ven al sonreír. <a href="{P_MICRO}">Ver qué es el microdiseño</a>.</p></section>
-<section><h2>¿Blanqueamiento o carillas?</h2>
+<section><h2>¿Cuándo basta un blanqueamiento en vez de carillas?</h2>
 <p>El blanqueamiento aclara el color de los dientes naturales, pero no cambia su forma ni se puede aplicar sobre una carilla. Si solo te molesta el color y tus dientes están sanos, empieza por un <a href="{P_BLANQ}">blanqueamiento dental</a>. Si vas a hacerte carillas, conviene blanquear antes para elegir el tono final. Mira el <a href="{P_BLANQ}">precio y cuánto dura el blanqueamiento</a>.</p></section>
 <section><h2>¿Cómo se hace un diseño de sonrisa?</h2>
 <p>La doctora revisa tus fotos y la salud de tus dientes y encías. Luego diseña digitalmente tu sonrisa según tu cara, tu tono de piel y tu mordida, y te muestra el plan con el precio cerrado. Solo cuando lo apruebas se hace la limpieza previa y el tratamiento en el <a href="{P_MED}">consultorio de El Poblado, Medellín</a>. El control posterior es por videollamada.</p></section>
@@ -550,7 +560,7 @@ OG_ES = {
     P_MED: dict(updated="2026-11-24", og="/img/og-diseno-de-sonrisa-medellin.jpg",
                 og_alt="Antes y después de carillas de porcelana E-max sin desgaste con la Dra. Catalina Beltrán en El Poblado, Medellín",
                 image_caption="Paciente de Estados Unidos se ve por primera vez después de su diseño de sonrisa en Medellín"),
-    T: dict(updated="2026-11-30", og="/img/og-que-es-diseno-de-sonrisa.jpg", image="/img/que-es-diseno-de-sonrisa-despues.webp",
+    T: dict(updated="2026-12-13", og="/img/og-que-es-diseno-de-sonrisa.jpg", image="/img/que-es-diseno-de-sonrisa-despues.webp",
             og_alt="Antes y después de un diseño de sonrisa hecho por la Dra. Catalina Beltrán en Medellín"),
     P_EMAX: dict(updated="2026-11-30", og="/img/og-carillas-de-porcelana-emax.jpg",
                  og_alt="Antes y después de carillas de porcelana E-max sin desgaste, caso real de la Dra. Catalina Beltrán"),
