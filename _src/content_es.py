@@ -40,7 +40,7 @@ PAGES.append(dict(path="/", lang="es", byline=False,
 <p>La Dra. Catalina Beltrán hace diseños de sonrisa con carillas de porcelana E-max y carillas de resina, sin desgaste dental.</p>
 <div class="cards">
 <a class="card" href="{P_EMAX}"><b>Porcelana E-max</b><span>Carillas de porcelana a la medida. USD 380 por diente.</span></a>
-<a class="card" href="{P_RES}"><b>Resina</b><span>La forma más económica de un diseño completo. USD 145 por diente.</span></a>
+<a class="card" href="{P_RES}"><b>Resina</b><span>La opción de menor inversión para un diseño completo. USD 145 por diente.</span></a>
 <a class="card" href="{T}"><b>Guía de diseño de sonrisa</b><span>Tipos, microdiseño, blanqueamiento y cómo elegir.</span></a></div></section>
 <section><h2>Precios</h2><p>{PRICE_LINE}</p></section>
 <section><h2>Resultados</h2><p>Estos son resultados reales de diseño de sonrisa de la Dra. Catalina Beltrán en Medellín, publicados con autorización de los pacientes.</p>{ba("caso1")}<p><a href="{P_BA}">Ver más casos de antes y después</a></p></section>
@@ -70,7 +70,7 @@ PAGES.append(dict(path=P_MED, lang="es", alt="/en/veneers-medellin/", crumb="Dis
 <section><h2>¿Cuánto cuesta un diseño de sonrisa en Medellín?</h2>
 <p>Con la Dra. Catalina, una sonrisa completa de 20 carillas de porcelana E-max cuesta USD 5.900 (USD 295 por diente) y una sonrisa superior de 10 carillas, USD 3.800. En resina, cada diente cuesta USD 145. El precio incluye valoración y diseño digital, limpieza previa y control por videollamada. <a href="{P_PRICE}">Ver todos los precios</a>.</p></section>
 <section><h2>¿Qué opciones de diseño de sonrisa hay en Medellín?</h2>
-<p>Las dos formas de hacer un diseño completo son las <a href="{P_EMAX}">carillas de porcelana E-max</a>, más duraderas, y las <a href="{P_RES}">carillas de resina</a>, más económicas. Si solo quieres mejorar los bordes de tus dientes, el <a href="{P_MICRO}">microdiseño</a> es más rápido y económico; para aclarar el color, <a href="{T}">compara las opciones en la guía de diseño de sonrisa</a>.</p></section>
+<p>Las dos formas de hacer un diseño completo son las <a href="{P_EMAX}">carillas de porcelana E-max</a>, más duraderas, y las <a href="{P_RES}">carillas de resina</a>, de menor inversión. Si solo quieres mejorar los bordes de tus dientes, el <a href="{P_MICRO}">microdiseño</a> es más rápido y de menor inversión; para aclarar el color, <a href="{T}">compara las opciones en la guía de diseño de sonrisa</a>.</p></section>
 <section><h2>¿Cómo es el proceso en el consultorio?</h2>
 <p>Le escribes a la doctora por WhatsApp y le envías 3 fotos con tu celular. Ella te dice qué opción te conviene, cuántos dientes tratar y el precio cerrado; si prefieres, por videollamada. Antes de tocar un diente, planifica tu diseño digital. En el consultorio hace la limpieza previa y el tratamiento, y el control posterior es por videollamada.</p></section>
 <section><h2>Resultados en Medellín</h2>
@@ -166,7 +166,7 @@ PAGES.append(dict(path=T, lang="es", crumb="Diseño de sonrisa", schema_type="Me
 <p>Precios: {PRICE_LINE}</p></section>
 <section><h2>¿Cómo se hacen las carillas de un diseño de sonrisa?</h2>
 <p>Las carillas son láminas ultradelgadas que cubren el diente completo. Primero se toma un escáner 3D de tu boca y, con esa imagen, un laboratorio las fabrica con equipos CNC, en porcelana E-max (disilicato de litio) o en resina. Con la Dra. Catalina Beltrán se colocan sin desgastar tus dientes naturales. Si un diente ya fue desgastado en un diseño anterior o tu caso necesita ortodoncia primero, la doctora te lo explica en la valoración.</p>
-<p>El <a href="{P_MICRO}">microdiseño</a> se hace de otra forma: la doctora lo hace a mano, solo en los bordes de cada diente y siempre en resina. Por eso es más rápido y más económico que las carillas.</p></section>
+<p>El <a href="{P_MICRO}">microdiseño</a> se hace de otra forma: la doctora lo hace a mano, solo en los bordes de cada diente y siempre en resina. Por eso es más rápido y de menor inversión que las carillas.</p></section>
 <section><h2>¿Las carillas se manchan?</h2>
 <p>Depende del material. Las carillas de resina pueden pigmentarse con los años, igual que el diente natural, sobre todo con bebidas oscuras como el café o el vino. Las <a href="{P_EMAX}">carillas de porcelana E-max</a>, hechas en disilicato de litio, no se manchan, son más resistentes y cuestan más: USD 380 por diente frente a USD 145 de las <a href="{P_RES}">carillas de resina</a>.</p></section>
 <section><h2>¿Cómo se ve un diseño de sonrisa antes y después?</h2>
@@ -241,7 +241,7 @@ PAGES.append(dict(path=P_EMAX, lang="es", crumb="Carillas de porcelana E-max", p
 <section><h2>¿Cuánto tiempo toma el tratamiento con carillas E-max?</h2>
 <p>Si vives fuera de Colombia, las carillas E-max se hacen en un solo viaje de mínimo 4 días a Medellín, en el <a href="{P_MED}">consultorio de El Poblado</a>. Antes de viajar ya tienes la valoración, el diseño y el precio cerrado. <a href="{P_INT}">Ver cómo funciona el viaje</a>.</p></section>
 <section><h2>¿Cómo se cuidan las carillas E-max?</h2><p>Las carillas E-max se cuidan con higiene diaria y controles, como los dientes naturales:</p><ul><li>Cepillado y seda dental todos los días.</li><li>Controles con la doctora (el primero, por videollamada).</li><li>No morder objetos duros ni abrir paquetes con los dientes.</li><li>Placa nocturna si aprietas o rechinas los dientes.</li></ul></section>
-<section><h2>¿Qué alternativas hay?</h2><p>Si buscas menor inversión, las <a href="{P_RES}">carillas de resina</a> cuestan USD 145 por diente. Si solo quieres mejorar los bordes de tus dientes, el <a href="{P_MICRO}">microdiseño</a> es la opción más económica; para aclarar el color, revisa el <a href="{P_BLANQ}">blanqueamiento dental</a>.</p></section>""",
+<section><h2>¿Qué alternativas hay?</h2><p>Si buscas menor inversión, las <a href="{P_RES}">carillas de resina</a> cuestan USD 145 por diente. Si solo quieres mejorar los bordes de tus dientes, el <a href="{P_MICRO}">microdiseño</a> es la opción de menor inversión; para aclarar el color, revisa el <a href="{P_BLANQ}">blanqueamiento dental</a>.</p></section>""",
     related=[("Carillas de resina", P_RES), ("Antes y después", P_BA), ("Precios", P_PRICE)]))
 
 # ---------------- RESINA ----------------
@@ -254,7 +254,7 @@ PAGES.append(dict(path=P_RES, lang="es", crumb="Carillas de resina", updated="20
     desc="Diseño de sonrisa en resina en Medellín: USD 145 por diente y una duración de 5 a 7 años, hasta 10 con mantenimiento. Diferencias con la porcelana E-max.",
     h1="Carillas de resina",
     lead=("Las carillas de resina son láminas ultradelgadas del color del diente que cubren cada pieza completa para cambiar su forma, tamaño y color. Las fabrica un laboratorio con equipos CNC a partir de un escáner 3D de tu boca. "
-          f"Con la Dra. Catalina Beltrán en <a href='{P_MED}'>Medellín</a> cuestan USD 145 por diente, sin desgaste dental, y son la forma más económica de hacer un diseño de sonrisa completo."),
+          f"Con la Dra. Catalina Beltrán en <a href='{P_MED}'>Medellín</a> cuestan USD 145 por diente, sin desgaste dental, y son la opción de menor inversión para hacer un diseño de sonrisa completo."),
     wa=wa("carillas de resina"), faqs=RES_FAQS,
     body=f"""<section><h2>Un caso real en resina</h2><p>Este paciente viajó desde Estados Unidos para su diseño de sonrisa en resina con la Dra. Catalina Beltrán: 12 dientes, 6 superiores y 6 inferiores.</p>{ba_slider("caso3")}<p><a href="{P_BA}">Ver todos los casos de antes y después</a></p></section>
 <section><h2>¿Cuánto cuesta un diseño de sonrisa en resina?</h2>
@@ -281,7 +281,7 @@ PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", upda
     h1="Microdiseño de sonrisa en Medellín",
     lead=("El microdiseño de sonrisa (también llamado micro diseño) mejora solo los bordes de tus dientes con resina de alta estética, sin cubrir el diente completo y sin ningún tipo de desgaste. "
           "Se tratan como mínimo los 6 dientes de arriba y los 6 de abajo que se ven al sonreír, y se hace en una sola cita. "
-          "Con la Dra. Catalina Beltrán en Medellín es más rápido y más económico que las carillas."),
+          "Con la Dra. Catalina Beltrán en Medellín es más rápido y de menor inversión que las carillas."),
     wa=wa("microdiseño de sonrisa"), faqs=MICRO_FAQS,
     body=f"""<section><h2>¿Qué es el microdiseño de sonrisa?</h2>
 <p>El microdiseño de sonrisa es un tratamiento en el que la doctora agrega resina de alta estética solo en los bordes de cada diente, a mano y directamente en el consultorio. A diferencia de las carillas, no cubre el diente completo. Con la resina se logran texturas muy naturales y, si lo deseas, un borde translúcido como el de un diente natural.</p></section>
@@ -292,7 +292,7 @@ PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", upda
 <section><h2>¿Cuánto tiempo toma el microdiseño?</h2>
 <p>El microdiseño se hace en una sola cita, en el <a href="{P_MED}">consultorio de El Poblado, Medellín</a>. Por eso puedes hacértelo en un viaje corto: si vienes de otro país, escríbele por WhatsApp para organizar la cita dentro de tu viaje. <a href="{P_INT}">Ver cómo funciona para pacientes internacionales</a>.</p></section>
 <section><h2>¿Cuál es la diferencia entre microdiseño y carillas?</h2>
-<p>Las carillas son láminas ultradelgadas que cubren el diente completo y las fabrica un laboratorio con equipos CNC a partir de un escáner 3D de tu boca. El microdiseño solo trabaja los bordes y lo hace la doctora a mano, por eso es más rápido y más económico.</p>
+<p>Las carillas son láminas ultradelgadas que cubren el diente completo y las fabrica un laboratorio con equipos CNC a partir de un escáner 3D de tu boca. El microdiseño solo trabaja los bordes y lo hace la doctora a mano, por eso es más rápido y de menor inversión.</p>
 <table><thead><tr><th></th><th>Microdiseño</th><th><a href="{P_RES}">Carillas de resina</a></th><th><a href="{P_EMAX}">Carillas de porcelana E-max</a></th></tr></thead><tbody>
 <tr><td>Qué cubre</td><td>Solo los bordes de cada diente</td><td>El diente completo</td><td>El diente completo</td></tr>
 <tr><td>Cómo se hace</td><td>A mano, por la doctora</td><td>En laboratorio, con escáner 3D</td><td>En laboratorio, con escáner 3D</td></tr>
@@ -308,7 +308,7 @@ PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", upda
 <section><h2>¿Cuánto dura un microdiseño?</h2>
 <p>Un microdiseño dura aproximadamente hasta 3 años. Cuánto dura en tu caso depende de los cuidados y de tus hábitos de alimentación: al ser resina, las bebidas oscuras pueden pigmentarlo, como al diente natural. Si buscas un resultado más duradero, pregúntale a la doctora por las <a href="{P_EMAX}">carillas de porcelana E-max</a>.</p></section>
 <section><h2>¿Cuáles son las desventajas del microdiseño de sonrisa?</h2>
-<p>El microdiseño tiene tres desventajas: dura aproximadamente hasta 3 años, puede pigmentarse con bebidas oscuras porque es de resina, y solo mejora los bordes de los dientes, así que no cambia por completo su forma, tamaño o color. A cambio, no requiere ningún desgaste y es más rápido y económico que las carillas.</p>
+<p>El microdiseño tiene tres desventajas: dura aproximadamente hasta 3 años, puede pigmentarse con bebidas oscuras porque es de resina, y solo mejora los bordes de los dientes, así que no cambia por completo su forma, tamaño o color. A cambio, no requiere ningún desgaste y es más rápido y de menor inversión que las carillas.</p>
 <p>Si buscas un resultado que dure más y no se manche, las carillas E-max duran de 10 a 20 años o más.</p></section>
 <section><h2>¿Quién hace el microdiseño?</h2>
 <p>La Dra. Catalina Beltrán, odontóloga estética con 15 años de experiencia, hace personalmente cada microdiseño en su consultorio de El Poblado.</p>
