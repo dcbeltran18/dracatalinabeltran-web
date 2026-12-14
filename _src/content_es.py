@@ -285,36 +285,37 @@ MICRO_FAQS = [
     ("¿Se puede hacer el microdiseño en porcelana?", "No. El microdiseño solo se hace en resina de alta estética, porque la doctora lo hace a mano directamente sobre tus dientes. Las carillas, en cambio, las fabrica un laboratorio."),
     ("¿Quién no es candidato para un microdiseño?", "Las personas con dientes muy desalineados. Las manchas, en cambio, se pueden corregir. La doctora te dice si eres candidato al ver 3 fotos de tu sonrisa."),
 ]
-PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", updated="2026-12-01", parents=[TRAT], schema_type="MedicalWebPage",
-    title="Microdiseño de sonrisa Medellín: sin desgaste, en 1 cita",
-    desc="Microdiseño de sonrisa en Medellín con la Dra. Catalina Beltrán: resina en los bordes, sin desgaste y en una sola cita. En promedio USD 40 por diente.",
+PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", updated="2026-12-14", parents=[TRAT], schema_type="MedicalWebPage",
+    title="Microdiseño de sonrisa: qué es, precio y cuánto dura",
+    desc="Microdiseño de sonrisa en Medellín: resina en los bordes, sin desgaste y en 1 cita. En promedio USD 40 por diente y dura hasta 3 años. Valoración gratis.",
     h1="Microdiseño de sonrisa en Medellín",
-    lead=("El microdiseño de sonrisa (también llamado micro diseño) mejora solo los bordes de tus dientes con resina de alta estética, sin cubrir el diente completo y sin ningún tipo de desgaste. "
+    lead=("El microdiseño de sonrisa (también llamado micro diseño o mini diseño de sonrisa) mejora solo los bordes de tus dientes con resina de alta estética, sin cubrir el diente completo y sin ningún tipo de desgaste. "
           "Se tratan como mínimo los 6 dientes de arriba y los 6 de abajo que se ven al sonreír, y se hace en una sola cita. "
           "Con la Dra. Catalina Beltrán en Medellín es más rápido y de menor inversión que las carillas."),
     wa=wa("microdiseño de sonrisa"), faqs=MICRO_FAQS,
     body=f"""<section><h2>¿Qué es el microdiseño de sonrisa?</h2>
 <p>El microdiseño de sonrisa es un tratamiento en el que la doctora agrega resina de alta estética solo en los bordes de cada diente, a mano y directamente en el consultorio. A diferencia de las carillas, no cubre el diente completo. Con la resina se logran texturas muy naturales y, si lo deseas, un borde translúcido como el de un diente natural.</p></section>
-<section><h2>¿Cuántos dientes incluye un microdiseño?</h2>
-<p>Como mínimo se tratan 6 dientes arriba y 6 abajo, que son los que se ven cuando sonríes. Si tu sonrisa es más amplia y muestra más dientes, la doctora puede incluir algunos más. Te lo dice en la valoración gratis por WhatsApp.</p></section>
+<section><h2>¿Qué incluye un microdiseño de sonrisa?</h2>
+<p>Un microdiseño incluye como mínimo 6 dientes arriba y 6 abajo, que son los que se ven cuando sonríes, trabajados con resina de alta estética en una sola cita. Antes, la valoración es gratis: envías 3 fotos de tu sonrisa por WhatsApp y la doctora te dice si eres candidato y cuántos dientes conviene incluir.</p>
+<p>Si tu sonrisa es más amplia y muestra más dientes, la doctora puede incluir algunos más.</p></section>
 <section><h2>¿El microdiseño desgasta los dientes?</h2>
 <p>No. El microdiseño no requiere ningún tipo de desgaste: la resina se agrega sobre tus dientes naturales, que se conservan. Es el mismo principio que sigue la Dra. Catalina en sus <a href="{P_SD}">carillas sin desgaste dental</a>.</p></section>
 <section><h2>¿Cuánto tiempo toma el microdiseño?</h2>
 <p>El microdiseño se hace en una sola cita, en el <a href="{P_MED}">consultorio de El Poblado, Medellín</a>. Por eso puedes hacértelo en un viaje corto: si vienes de otro país, escríbele por WhatsApp para organizar la cita dentro de tu viaje. <a href="{P_INT}">Ver cómo funciona para pacientes internacionales</a>.</p></section>
-<section><h2>¿Cuál es la diferencia entre microdiseño y carillas?</h2>
-<p>Las carillas son láminas ultradelgadas que cubren el diente completo y las fabrica un laboratorio con equipos CNC a partir de un escáner 3D de tu boca. El microdiseño solo trabaja los bordes y lo hace la doctora a mano, por eso es más rápido y de menor inversión.</p>
-<table><thead><tr><th></th><th>Microdiseño</th><th><a href="{P_RES}">Carillas de resina</a></th><th><a href="{P_EMAX}">Carillas de porcelana E-max</a></th></tr></thead><tbody>
+<section><h2>¿Cuál es la diferencia entre microdiseño y diseño de sonrisa con carillas?</h2>
+<p>El diseño de sonrisa con carillas cubre el diente completo y puede cambiar su forma, tamaño y color; el microdiseño solo trabaja los bordes. Las carillas las fabrica un laboratorio con equipos CNC a partir de un escáner 3D de tu boca; el microdiseño lo hace la doctora a mano, por eso es más rápido y de menor inversión.</p>
+<table><thead><tr><th></th><th>Microdiseño</th><th><a href="{P_RES}">Resina</a></th><th><a href="{P_EMAX}">E-max</a></th></tr></thead><tbody>
 <tr><td>Qué cubre</td><td>Solo los bordes de cada diente</td><td>El diente completo</td><td>El diente completo</td></tr>
 <tr><td>Cómo se hace</td><td>A mano, por la doctora</td><td>En laboratorio, con escáner 3D</td><td>En laboratorio, con escáner 3D</td></tr>
 <tr><td>Material</td><td>Resina de alta estética</td><td>Resina</td><td>Disilicato de litio</td></tr>
-<tr><td>Manchas</td><td>Es resina: puede pigmentarse con bebidas oscuras, como el diente natural</td><td>Puede pigmentarse, como el diente natural</td><td>No se mancha</td></tr>
+<tr><td>Manchas</td><td>Puede pigmentarse con bebidas oscuras, como el diente natural</td><td>Puede pigmentarse, como el diente natural</td><td>No se mancha</td></tr>
 <tr><td>Precio</td><td>En promedio USD 40 por diente; te lo confirma la doctora</td><td>USD 145 por diente</td><td>USD 380 por diente</td></tr>
 </tbody></table>
 <p>Ordenados de mayor a menor inversión: carillas de porcelana E-max, carillas de resina y microdiseño. Si quieres cambiar por completo la forma, el tamaño y el color de tus dientes, conviene una carilla; si solo quieres mejorar los bordes, el microdiseño puede ser suficiente.</p></section>
 <section><h2>¿Quién puede hacerse un microdiseño?</h2>
 <p>El microdiseño es para quien quiere mejorar los bordes, la forma y la textura de sus dientes sin cubrirlos por completo. No es una opción si los dientes están muy desalineados. Las manchas no son un impedimento, porque se pueden corregir. La doctora te dice si eres candidato después de ver 3 fotos de tu sonrisa por WhatsApp.</p></section>
-<section><h2>¿Cuánto cuesta un microdiseño de sonrisa?</h2>
-<p>Como referencia, el microdiseño cuesta en promedio USD 40 por diente, menos que las carillas de resina, que valen USD 145 por diente. El precio exacto depende de cada paciente; la Dra. Catalina te lo confirma gratis por WhatsApp después de ver 3 fotos de tu sonrisa. Si vives en Colombia, pide tu precio en pesos. <a href="{P_PRICE}">Ver todos los precios</a>.</p></section>
+<section><h2>¿Cuánto vale un microdiseño de sonrisa en Colombia?</h2>
+<p>Con la Dra. Catalina, el microdiseño cuesta en promedio USD 40 por diente, menos que las carillas de resina (USD 145 por diente). Como se tratan mínimo 12 dientes, 6 arriba y 6 abajo, la referencia es desde unos USD 480; la doctora te confirma el precio exacto gratis por WhatsApp al ver 3 fotos de tu sonrisa. Si vives en Colombia, pide tu precio en pesos. <a href="{P_PRICE}">Ver todos los precios</a>.</p></section>
 <section><h2>¿Cuánto dura un microdiseño?</h2>
 <p>Un microdiseño dura aproximadamente hasta 3 años. Cuánto dura en tu caso depende de los cuidados y de tus hábitos de alimentación: al ser resina, las bebidas oscuras pueden pigmentarlo, como al diente natural. Si buscas un resultado más duradero, pregúntale a la doctora por las <a href="{P_EMAX}">carillas de porcelana E-max</a>.</p></section>
 <section><h2>¿Cuáles son las desventajas del microdiseño de sonrisa?</h2>
