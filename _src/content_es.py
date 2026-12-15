@@ -221,16 +221,23 @@ PAGES.append(dict(path=P_EMAX, lang="es", crumb="Carillas de porcelana E-max", p
     title="Carillas de porcelana E-max en Medellín: precio y duración",
     desc="Carillas E-max sin desgaste en Medellín: USD 380 por diente, 20 carillas por USD 5.900 y duran de 10 a 20 años. Ventajas, desventajas y casos reales.",
     h1="Carillas de porcelana E-max",
-    lead=("Las carillas E-max son láminas ultradelgadas de porcelana de disilicato de litio que cubren el diente completo para cambiar su forma, tamaño y color. Las fabrica un laboratorio con equipos CNC a partir de un escáner 3D de tu boca. "
+    lead=("Las carillas E-max son láminas ultradelgadas de porcelana de disilicato de litio que cubren el diente completo para cambiar su forma, tamaño y color; es lo que muchos llaman diseño de sonrisa en cerámica o lentes cerámicos. Las fabrica un laboratorio con equipos CNC a partir de un escáner 3D de tu boca. "
           "Con la Dra. Catalina Beltrán en Medellín se colocan sin desgaste dental y cuestan USD 380 por diente; la sonrisa completa de 20 carillas cuesta USD 5.900."),
     wa=wa("carillas E-max"), faqs=EMAX_FAQS, image="/img/carillas-emax-sin-desgaste-despues-caso-2.webp",
     body=f"""<section><h2>¿Qué son las carillas E-max?</h2>
 <p>E-max es una marca de porcelana de disilicato de litio. Es resistente y deja pasar la luz de forma parecida al esmalte natural, por eso se ve real de cerca. Cada carilla se fabrica a la medida según el diseño digital de tu sonrisa.</p></section>
+<section><h2>¿Diseño de sonrisa en cerámica, lentes cerámicos y carillas E-max son lo mismo?</h2>
+<p>Casi siempre sí. Un diseño de sonrisa en cerámica se hace con carillas de porcelana, y la Dra. Catalina usa porcelana E-max de disilicato de litio, fabricada con CAD-CAM. “Lentes cerámicos” o “lentes de contacto dental” es como se les dice a esas carillas cuando son muy delgadas.</p>
+<table><thead><tr><th>Cómo lo buscas</th><th>Qué es</th></tr></thead><tbody>
+<tr><td>Diseño de sonrisa en cerámica</td><td>Diseño de sonrisa hecho con carillas de porcelana</td></tr>
+<tr><td>Lentes cerámicos o lentes de contacto dental</td><td>Carillas de porcelana muy delgadas, que suelen ir sin desgaste</td></tr>
+<tr><td>Carillas de disilicato de litio</td><td>El material de las carillas E-max</td></tr></tbody></table>
+<p>La diferencia real está en el material y en si se desgasta o no el diente. La Dra. Catalina las coloca <a href="{P_SD}">sin desgaste</a>. Si lo que comparas es cerámica contra resina, revisa las <a href="{P_RES}">carillas de resina</a>.</p></section>
 <section><h2>Resultados con carillas E-max</h2>
 <p>Este es un caso real de la Dra. Catalina: 6 carillas superiores de porcelana E-max colocadas sin desgaste dental, en su consultorio de El Poblado, Medellín, a un paciente que viajó desde Francia. Arriba, la sonrisa de frente; abajo, el mismo paciente de perfil.</p>
 {ba("caso2")}{ba("caso2b")}<p><a href="{P_BA}">Ver más casos de antes y después</a></p></section>
 <section><h2>¿Cuánto cuestan las carillas E-max en Medellín?</h2>
-<p>Las carillas E-max cuestan USD 380 por diente con la Dra. Catalina Beltrán en Medellín. Diez carillas para la sonrisa superior cuestan USD 3.800 y la sonrisa completa de 20 carillas, USD 5.900, es decir, USD 295 por diente. <a href="{P_PRICE}">Ver qué incluye y la comparación con Estados Unidos</a>.</p></section>
+<p>Las carillas E-max cuestan USD 380 por diente con la Dra. Catalina Beltrán en Medellín. Diez carillas para la sonrisa superior cuestan USD 3.800 y la sonrisa completa de 20 carillas, USD 5.900, es decir, USD 295 por diente. Si vives en Colombia, pide tu precio en pesos por WhatsApp. <a href="{P_PRICE}">Ver qué incluye y la comparación con Estados Unidos</a>.</p></section>
 <section><h2>¿Para quién son las carillas E-max?</h2>
 <p>Las carillas E-max son para quien quiere un cambio completo y duradero: dientes manchados que no mejoran con blanqueamiento, desgastados, con espacios, de formas irregulares o pequeños. También para quien tiene carillas viejas de resina y quiere pasar a porcelana.</p></section>
 <section><h2>¿Carillas E-max o de zirconio?</h2>
@@ -563,7 +570,7 @@ OG_ES = {
                 image_caption="Paciente de Estados Unidos se ve por primera vez después de su diseño de sonrisa en Medellín"),
     T: dict(updated="2026-12-13", og="/img/og-que-es-diseno-de-sonrisa.jpg", image="/img/que-es-diseno-de-sonrisa-despues.webp",
             og_alt="Antes y después de un diseño de sonrisa hecho por la Dra. Catalina Beltrán en Medellín"),
-    P_EMAX: dict(updated="2026-11-30", og="/img/og-carillas-de-porcelana-emax.jpg",
+    P_EMAX: dict(updated="2026-12-15", og="/img/og-carillas-de-porcelana-emax.jpg",
                  og_alt="Antes y después de carillas de porcelana E-max sin desgaste, caso real de la Dra. Catalina Beltrán"),
     P_PRICE: dict(updated="2026-12-12", og="/img/og-precio-diseno-de-sonrisa-colombia.jpg", image="/img/precio-carillas-emax-colombia-despues.webp",
                   og_alt="Antes y después de carillas de porcelana E-max y el precio de 20 carillas por USD 5.900"),
