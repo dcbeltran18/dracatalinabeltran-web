@@ -17,6 +17,7 @@ P_MEJOR = "/mejor-diseno-de-sonrisa-medellin/"
 P_MICRO = T + "microdiseno-de-sonrisa/"
 P_BLANQ = "/blanqueamiento-dental-medellin/"
 P_SD = "/carillas-sin-desgaste/"
+P_NAT = T + "diseno-de-sonrisa-natural/"
 
 TRAT = ("Tratamientos", T)
 def wa(t): return f"Hola Dra. Catalina 👋 Vi su página web ({t}) y tengo una pregunta. Mi nombre es: "
@@ -110,7 +111,7 @@ PAGES.append(dict(path=P_MEJOR, lang="es", updated="2026-11-19", crumb="Cómo el
           "Aquí te explicamos cómo comprobar cada uno y cómo los cumple la Dra. Catalina Beltrán."),
     wa=wa("cómo elegir diseño de sonrisa"), faqs=MEJOR_FAQS,
     body=f"""<section><h2>¿Qué hace que un diseño de sonrisa sea el mejor?</h2>
-<p>Un buen diseño de sonrisa se planifica según tu cara, tu tono de piel y tu mordida, para que el resultado se vea natural y no exagerado. Conserva la mayor cantidad posible de diente natural, empieza por revisar la salud de dientes y encías, y usa un material que dure lo que esperas. Si un tratamiento solo promete dientes muy blancos y parejos, sin hablar de nada de esto, no es la mejor opción aunque sea la más rápida o la más barata.</p>
+<p>Un buen diseño de sonrisa se planifica según tu cara, tu tono de piel y tu mordida, para que el resultado se vea <a href="{P_NAT}">natural y no exagerado</a>. Conserva la mayor cantidad posible de diente natural, empieza por revisar la salud de dientes y encías, y usa un material que dure lo que esperas. Si un tratamiento solo promete dientes muy blancos y parejos, sin hablar de nada de esto, no es la mejor opción aunque sea la más rápida o la más barata.</p>
 <p>Además, no todas las personas necesitan carillas. Si tus dientes tienen buena forma y solo quieres aclarar el color o mejorar los bordes, un <a href="{P_BLANQ}">blanqueamiento</a> o un <a href="{P_MICRO}">microdiseño</a> puede ser suficiente; <a href="{T}">compara las opciones en la guía de diseño de sonrisa</a>. Y si hay caries o encías inflamadas, se tratan primero: una buena odontóloga te lo dice en la valoración, aunque eso signifique no hacer carillas.</p></section>
 <section><h2>6 criterios para elegir dónde hacerte el diseño de sonrisa en Medellín</h2>
 <p>Estos son los puntos que conviene revisar con cualquier odontóloga antes de pagar, y lo que encontrarás con la Dra. Catalina Beltrán.</p>
@@ -195,7 +196,7 @@ PAGES.append(dict(path=T, lang="es", crumb="Diseño de sonrisa", schema_type="Me
 <section><h2>¿Cuándo basta un blanqueamiento en vez de carillas?</h2>
 <p>El blanqueamiento aclara el color de los dientes naturales, pero no cambia su forma ni se puede aplicar sobre una carilla. Si solo te molesta el color y tus dientes están sanos, empieza por un <a href="{P_BLANQ}">blanqueamiento dental</a>. Si vas a hacerte carillas, conviene blanquear antes para elegir el tono final. Mira el <a href="{P_BLANQ}">precio y cuánto dura el blanqueamiento</a>.</p></section>
 <section><h2>¿Cómo se hace un diseño de sonrisa?</h2>
-<p>La doctora revisa tus fotos y la salud de tus dientes y encías. Luego diseña digitalmente tu sonrisa según tu cara, tu tono de piel y tu mordida, y te muestra el plan con el precio cerrado. Solo cuando lo apruebas se hace la limpieza previa y el tratamiento en el <a href="{P_MED}">consultorio de El Poblado, Medellín</a>. El control posterior es por videollamada.</p></section>
+<p>La doctora revisa tus fotos y la salud de tus dientes y encías. Luego diseña digitalmente tu sonrisa según tu cara, tu tono de piel y tu mordida, para un <a href="{P_NAT}">diseño de sonrisa natural</a>, y te muestra el plan con el precio cerrado. Solo cuando lo apruebas se hace la limpieza previa y el tratamiento en el <a href="{P_MED}">consultorio de El Poblado, Medellín</a>. El control posterior es por videollamada.</p></section>
 <section><h2>¿Cuánto dura un diseño de sonrisa?</h2>
 <p>Depende del material y de tus cuidados. La porcelana E-max es la opción más duradera: entre 10 y 20 años, e incluso más con un mantenimiento adecuado, y conserva su color. La resina dura en promedio de 5 a 7 años y, con mantenimiento, puede llegar hasta 10 años; con los años puede necesitar pulido o retoques. En ambos casos influyen la higiene diaria, los controles y hábitos como morder objetos duros o apretar los dientes.</p></section>
 <section><h2>¿El diseño de sonrisa es para todos?</h2>
@@ -225,7 +226,7 @@ PAGES.append(dict(path=P_EMAX, lang="es", crumb="Carillas de porcelana E-max", p
           "Con la Dra. Catalina Beltrán en Medellín se colocan sin desgaste dental y cuestan USD 380 por diente; la sonrisa completa de 20 carillas cuesta USD 5.900."),
     wa=wa("carillas E-max"), faqs=EMAX_FAQS, image="/img/carillas-emax-sin-desgaste-despues-caso-2.webp",
     body=f"""<section><h2>¿Qué son las carillas E-max?</h2>
-<p>E-max es una marca de porcelana de disilicato de litio. Es resistente y deja pasar la luz de forma parecida al esmalte natural, por eso se ve real de cerca. Cada carilla se fabrica a la medida según el diseño digital de tu sonrisa.</p></section>
+<p>E-max es una marca de porcelana de disilicato de litio. Es resistente y deja pasar la luz de forma parecida al esmalte natural, por eso se ve real de cerca (<a href="{P_NAT}">así se logra un diseño de sonrisa natural</a>). Cada carilla se fabrica a la medida según el diseño digital de tu sonrisa.</p></section>
 <section><h2>¿Diseño de sonrisa en cerámica, lentes cerámicos y carillas E-max son lo mismo?</h2>
 <p>Casi siempre sí. Un diseño de sonrisa en cerámica se hace con carillas de porcelana, y la Dra. Catalina usa porcelana E-max de disilicato de litio, fabricada con CAD-CAM. “Lentes cerámicos” o “lentes de contacto dental” es como se les dice a esas carillas cuando son muy delgadas.</p>
 <table><thead><tr><th>Cómo lo buscas</th><th>Qué es</th></tr></thead><tbody>
@@ -387,6 +388,49 @@ PAGES.append(dict(path=P_SD, lang="es", alt="/en/no-prep-veneers/", crumb="Caril
 <p>La Dra. Catalina Beltrán, odontóloga estética con 15 años de experiencia, coloca personalmente cada carilla en su consultorio de El Poblado y atiende en español e inglés.</p>
 {DOCTOR_ES}</section>""",
     related=[("Carillas de porcelana E-max", P_EMAX), ("Carillas de resina", P_RES), ("Antes y después", P_BA)]))
+
+# ---------------- DISEÑO DE SONRISA NATURAL ----------------
+NAT_FAQS = [
+    ("¿Puedo pedir un tono más blanco y que se siga viendo natural?", "Sí. Se puede escoger un tono más claro y que la sonrisa se siga viendo estética y muy natural."),
+    ("¿La valoración tiene costo?", "No. La valoración es gratis por WhatsApp: envías 3 fotos de tu sonrisa y la Dra. Catalina te dice qué opción te conviene y el precio de tu caso."),
+    ("¿Cuántos días tengo que estar en Medellín?", "Si vives fuera de Colombia, el diseño de sonrisa con carillas se hace en un solo viaje de mínimo 4 días a Medellín."),
+]
+PAGES.append(dict(path=P_NAT, lang="es", crumb="Diseño de sonrisa natural", updated="2026-12-16", parents=[TRAT], schema_type="MedicalWebPage",
+    title="Diseño de sonrisa natural: cómo se logra y cuánto cuesta",
+    desc="Diseño de sonrisa natural en Medellín: planeado según tu cara, sin desgaste dental, en porcelana E-max o resina. Casos reales, precios y valoración gratis.",
+    h1="Diseño de sonrisa natural",
+    lead=("Un diseño de sonrisa natural es el que se planea según tu cara, tu tono de piel y tu mordida, para que el resultado se vea tuyo y no exagerado. "
+          "La Dra. Catalina Beltrán lo hace en su consultorio de El Poblado, Medellín, con carillas sin desgaste en porcelana E-max (USD 380 por diente) o en resina (USD 145 por diente)."),
+    wa=wa("sonrisa natural"), faqs=NAT_FAQS, image="/img/carillas-emax-20-dientes-despues-caso-5.webp",
+    body=f"""<section><h2>¿Qué es un diseño de sonrisa natural?</h2>
+<p>Es un diseño de sonrisa que cambia la forma, el tamaño o el color de tus dientes sin que se note que son carillas. Se planea de forma digital según tu cara, tu tono de piel y tu mordida. Con la Dra. Catalina se hace sin desgastar tus dientes en la mayoría de los casos, en porcelana E-max o en resina, o con microdiseño si solo necesitas los bordes.</p></section>
+<section><h2>¿Cómo se logra que una sonrisa se vea natural?</h2>
+<p>Con un plan hecho a la medida y un material que imite al diente. Estos son los pasos que sigue la Dra. Catalina para que el resultado se vea natural:</p>
+<ol><li><strong>Diseño digital según tu cara:</strong> la sonrisa se planea con tu cara, tu tono de piel y tu mordida, no con un modelo igual para todos.</li>
+<li><strong>Carillas a la medida:</strong> se toma un escáner 3D de tu boca y un laboratorio fabrica cada carilla con equipos CNC.</li>
+<li><strong>Sin desgaste:</strong> en cerca del 90 % de los casos, las carillas se colocan <a href="{P_SD}">sin tallar tus dientes</a>, que se conservan debajo.</li>
+<li><strong>Un tono a tu gusto:</strong> se puede escoger un tono más claro sin que la sonrisa pierda naturalidad.</li>
+<li><strong>Un material que imite al diente:</strong> la porcelana E-max deja pasar la luz de forma parecida al esmalte; en el microdiseño, la resina de alta estética logra texturas muy naturales.</li></ol></section>
+<section><h2>Resultados de diseño de sonrisa natural</h2>
+<p>Estos son casos reales de la Dra. Catalina Beltrán en Medellín, publicados con autorización de los pacientes. Arriba, una sonrisa completa con 20 carillas de porcelana E-max; abajo, un diseño en resina en 12 dientes de un paciente que viajó desde Estados Unidos.</p>
+{ba("caso5")}{ba("caso3")}<p><a href="{P_BA}">Ver todos los casos de antes y después</a></p></section>
+<section><h2>¿Qué carillas se ven más naturales?</h2>
+<p>La porcelana E-max deja pasar la luz de forma parecida al esmalte y no se mancha, por eso se ve real de cerca. La resina también logra un resultado estético, pero puede pigmentarse con el tiempo con bebidas oscuras. La doctora te recomienda el material en la valoración, según tu caso.</p>
+<table><thead><tr><th>Opción</th><th>Qué cambia</th><th>Precio</th><th>Duración</th></tr></thead><tbody>
+<tr><td><a href="{P_EMAX}">Porcelana E-max</a></td><td>Forma, tamaño y color</td><td>USD 380 por diente</td><td>10 a 20 años o más con mantenimiento</td></tr>
+<tr><td><a href="{P_RES}">Resina</a></td><td>Forma, tamaño y color</td><td>USD 145 por diente</td><td>5 a 7 años; hasta 10 con mantenimiento</td></tr>
+<tr><td><a href="{P_MICRO}">Microdiseño</a></td><td>Solo los bordes</td><td>En promedio USD 40 por diente</td><td>Hasta 3 años aprox.</td></tr></tbody></table></section>
+<section><h2>¿Se puede hacer un diseño de sonrisa natural sin carillas?</h2>
+<p>Sí, cuando tus dientes ya tienen buena forma. El <a href="{P_MICRO}">microdiseño</a> agrega resina de alta estética solo en los bordes, sin desgaste, con texturas naturales y borde translúcido si lo deseas. Si solo te molesta el color, el <a href="{P_BLANQ}">blanqueamiento dental</a> aclara tus dientes naturales sin cambiar su forma.</p></section>
+<section><h2>¿Cuánto cuesta un diseño de sonrisa natural en Colombia?</h2>
+<p>Con la Dra. Catalina Beltrán, las carillas de porcelana E-max cuestan USD 380 por diente y las de resina, USD 145 por diente. La sonrisa completa de 20 carillas E-max cuesta USD 5.900. Si vives en Colombia, pide tu precio en pesos por WhatsApp. <a href="{P_PRICE}">Ver todos los precios y qué incluyen</a>.</p></section>
+<section><h2>¿Cómo empiezo mi diseño de sonrisa natural?</h2>
+<p>Empiezas con una valoración gratis por WhatsApp, sin viajar:</p>
+<ol><li>Envías 3 fotos de tu sonrisa por WhatsApp.</li><li>La Dra. Catalina te dice qué opción te conviene y el precio de tu caso.</li><li>Si vives fuera de Colombia, planeas un solo viaje de mínimo 4 días a Medellín. <a href="{P_INT}">Ver cómo funciona el viaje</a>.</li></ol></section>
+<section><h2>¿Quién hace tu diseño de sonrisa?</h2>
+<p>La Dra. Catalina Beltrán, odontóloga estética con 15 años de experiencia, planea y hace personalmente cada diseño de sonrisa en su consultorio de El Poblado, Medellín.</p>
+{DOCTOR_ES}</section>""",
+    related=[("Carillas sin desgaste", P_SD), ("Antes y después", P_BA), ("Cómo elegir diseño de sonrisa", P_MEJOR)]))
 
 # ---------------- BLANQUEAMIENTO (BORRADOR) ----------------
 BLANQ_FAQS = [
