@@ -267,11 +267,11 @@ RES_FAQS = [
     ("¿Las carillas de resina se manchan?", "Pueden pigmentarse con los años, sobre todo con bebidas oscuras como el café o el vino. Un pulido en el control ayuda a mantener el brillo."),
     ("¿Se pueden cambiar después a porcelana?", "Sí. Muchas personas empiezan con resina y luego pasan a porcelana E-max. La doctora te dice cuándo conviene."),
 ]
-PAGES.append(dict(path=P_RES, lang="es", crumb="Carillas de resina", updated="2026-11-13", og="/img/og-diseno-de-sonrisa-en-resina-caso-3.jpg", og_alt="Sonrisa después del diseño de sonrisa en resina en 12 dientes con la Dra. Catalina Beltrán en Medellín", image_obj=("/img/diseno-de-sonrisa-en-resina-despues-caso-3-910.webp", 910, 556, "Diseño de sonrisa en resina en 12 dientes de un paciente de Estados Unidos, hecho por la Dra. Catalina Beltrán en Medellín"), parents=[TRAT], schema_type="MedicalWebPage",
-    title="Carillas de resina en Medellín: precio y duración",
-    desc="Diseño de sonrisa en resina en Medellín: USD 145 por diente y una duración de 5 a 7 años, hasta 10 con mantenimiento. Diferencias con la porcelana E-max.",
+PAGES.append(dict(path=P_RES, lang="es", crumb="Carillas de resina", updated="2026-12-17", og="/img/og-diseno-de-sonrisa-en-resina-caso-3.jpg", og_alt="Sonrisa después del diseño de sonrisa en resina en 12 dientes con la Dra. Catalina Beltrán en Medellín", image_obj=("/img/diseno-de-sonrisa-en-resina-despues-caso-3-910.webp", 910, 556, "Diseño de sonrisa en resina en 12 dientes de un paciente de Estados Unidos, hecho por la Dra. Catalina Beltrán en Medellín"), parents=[TRAT], schema_type="MedicalWebPage",
+    title="Diseño de sonrisa en resina: precio, duración y desventajas",
+    desc="Diseño de sonrisa en resina en Medellín: USD 145 por diente y dura de 5 a 7 años. Ventajas, desventajas y diferencias con la porcelana E-max.",
     h1="Carillas de resina",
-    lead=("Las carillas de resina son láminas ultradelgadas del color del diente que cubren cada pieza completa para cambiar su forma, tamaño y color. Las fabrica un laboratorio con equipos CNC a partir de un escáner 3D de tu boca. "
+    lead=("Las carillas de resina, con las que se hace el diseño de sonrisa en resina, son láminas ultradelgadas del color del diente que cubren cada pieza completa para cambiar su forma, tamaño y color. Las fabrica un laboratorio con equipos CNC a partir de un escáner 3D de tu boca. "
           f"Con la Dra. Catalina Beltrán en <a href='{P_MED}'>Medellín</a> cuestan USD 145 por diente, sin desgaste dental, y son la opción de menor inversión para hacer un diseño de sonrisa completo."),
     wa=wa("carillas de resina"), faqs=RES_FAQS,
     body=f"""<section><h2>Un caso real en resina</h2><p>Este paciente viajó desde Estados Unidos para su diseño de sonrisa en resina con la Dra. Catalina Beltrán: 12 dientes, 6 superiores y 6 inferiores.</p>{ba_slider("caso3")}<p><a href="{P_BA}">Ver todos los casos de antes y después</a></p></section>
@@ -282,6 +282,14 @@ PAGES.append(dict(path=P_RES, lang="es", crumb="Carillas de resina", updated="20
 <table><thead><tr><th></th><th>Resina</th><th><a href="{P_EMAX}">Porcelana E-max</a></th></tr></thead><tbody>
 <tr><td>Precio por diente</td><td>USD 145</td><td>USD 380</td></tr><tr><td>Color con los años</td><td>Puede pigmentarse</td><td>Lo conserva</td></tr>
 <tr><td>Duración</td><td>De 5 a 7 años en promedio, hasta 10 con mantenimiento</td><td>Entre 10 y 20 años, o más</td></tr><tr><td>Si se daña</td><td>Se puede retocar</td><td>Se reemplaza la pieza</td></tr></tbody></table></section>
+<section><h2>¿Cuáles son las ventajas y desventajas del diseño de sonrisa en resina?</h2>
+<p>Las ventajas de la resina son que cuesta menos de la mitad que la porcelana, casi siempre se coloca sin desgaste y se puede retocar. Sus desventajas son que dura menos, es menos resistente y puede pigmentarse con bebidas oscuras, por lo que necesita pulidos en los controles.</p>
+<table><thead><tr><th>Ventajas</th><th>Desventajas</th></tr></thead><tbody>
+<tr><td>Menor inversión: USD 145 por diente</td><td>Dura menos: de 5 a 7 años, hasta 10 con mantenimiento</td></tr>
+<tr><td>Sin desgaste dental en la mayoría de los casos</td><td>Es menos resistente que la porcelana</td></tr>
+<tr><td>Si se daña, se puede retocar</td><td>Se pigmenta como el diente natural, con café o vino</td></tr>
+<tr><td>Se puede retirar con láser o con pieza de mano, y pasar después a porcelana</td><td>Necesita pulidos en los controles</td></tr></tbody></table>
+<p>Si para ti pesa más la duración que el precio, revisa las <a href="{P_EMAX}">carillas de porcelana E-max</a>.</p></section>
 <section><h2>¿Cuánto dura un diseño de sonrisa en resina?</h2>
 <p>Un diseño de sonrisa en resina dura en promedio de 5 a 7 años y, con un buen mantenimiento, puede llegar hasta los 10 años. Dura menos que la porcelana y con los años puede necesitar pulido o retoques. La duración depende sobre todo de la higiene, los controles y hábitos como el café o el cigarrillo. La doctora te dice qué esperar en tu caso.</p></section>
 <section><h2>¿Para quién es el diseño de sonrisa en resina?</h2><p>El diseño de sonrisa en resina es para quien quiere un cambio completo con menor inversión, o quiere probar un diseño antes de pasar a porcelana. Si solo quieres mejorar los bordes de tus dientes, el <a href="{P_MICRO}">microdiseño</a> cuesta menos porque no cubre el diente completo.</p></section>
