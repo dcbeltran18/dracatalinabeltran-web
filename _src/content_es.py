@@ -191,6 +191,14 @@ PAGES.append(dict(path=T, lang="es", crumb="Diseño de sonrisa", schema_type="Me
  "Sonrisa antes de un diseño de sonrisa con carillas de porcelana", "La misma sonrisa después de un diseño de sonrisa con carillas de porcelana E-max sin desgaste",
  "Uno de los tipos de diseño de sonrisa: 6 carillas superiores de porcelana E-max, colocadas sin desgaste dental.")}
 <p><a href="{P_BA}">Ver todos los casos de antes y después</a></p></section>
+<section><h2>¿Cuál es la diferencia entre carillas y diseño de sonrisa?</h2>
+<p>El diseño de sonrisa es el plan completo para cambiar tu sonrisa: la forma, el tamaño y el color de los dientes, planeados en digital según tu cara, tu tono de piel y tu mordida. Las carillas son una de las formas de llevar ese plan a tus dientes, pero no la única.</p>
+<table><thead><tr><th></th><th>Diseño de sonrisa</th><th>Carillas</th></tr></thead><tbody>
+<tr><td>Qué es</td><td>El plan y el resultado: cómo quedará tu sonrisa</td><td>Láminas ultradelgadas que cubren el diente completo</td></tr>
+<tr><td>Cómo se hace</td><td>Fotos, escáner 3D y diseño digital antes de empezar</td><td>Un laboratorio las fabrica con equipos CNC a partir del escáner</td></tr>
+<tr><td>Con qué se logra</td><td>Carillas, <a href="{P_MICRO}">microdiseño</a> o <a href="{P_BLANQ}">blanqueamiento</a>, según tu caso</td><td><a href="{P_EMAX}">Porcelana E-max</a> o <a href="{P_RES}">resina</a></td></tr>
+<tr><td>Precio con la Dra. Catalina</td><td>Depende de la técnica y de cuántos dientes</td><td>USD 380 por diente en E-max; USD 145 en resina</td></tr></tbody></table>
+<p>En la práctica, muchas personas llaman "diseño de sonrisa" a ponerse carillas en varios dientes, pero también puede hacerse con microdiseño o blanqueamiento. La doctora te dice qué técnica conviene en tu caso al ver 3 fotos de tu sonrisa por WhatsApp.</p></section>
 <section><h2>¿Qué es mejor, carillas o microdiseño?</h2>
 <p>Depende de cuánto quieres cambiar: el microdiseño solo trabaja los bordes de cada diente, mientras que las carillas cubren el diente completo. Ordenadas de mayor a menor inversión: carillas de porcelana E-max (disilicato de litio), carillas de resina y microdiseño. En los tres casos se suelen tratar los 6 dientes de arriba y los 6 de abajo que se ven al sonreír. <a href="{P_MICRO}">Ver qué es el microdiseño</a>.</p></section>
 <section><h2>¿Cuándo basta un blanqueamiento en vez de carillas?</h2>
@@ -640,7 +648,7 @@ OG_ES = {
     P_MED: dict(updated="2026-11-24", og="/img/og-diseno-de-sonrisa-medellin.jpg",
                 og_alt="Antes y después de carillas de porcelana E-max sin desgaste con la Dra. Catalina Beltrán en El Poblado, Medellín",
                 image_caption="Paciente de Estados Unidos se ve por primera vez después de su diseño de sonrisa en Medellín"),
-    T: dict(updated="2026-12-13", og="/img/og-que-es-diseno-de-sonrisa.jpg", image="/img/que-es-diseno-de-sonrisa-despues.webp",
+    T: dict(updated="2026-12-18", og="/img/og-que-es-diseno-de-sonrisa.jpg", image="/img/que-es-diseno-de-sonrisa-despues.webp",
             og_alt="Antes y después de un diseño de sonrisa hecho por la Dra. Catalina Beltrán en Medellín"),
     P_EMAX: dict(updated="2026-12-15", og="/img/og-carillas-de-porcelana-emax.jpg",
                  og_alt="Antes y después de carillas de porcelana E-max sin desgaste, caso real de la Dra. Catalina Beltrán"),
