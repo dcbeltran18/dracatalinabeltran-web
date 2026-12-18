@@ -640,7 +640,7 @@ for _p in PAGES:
 
 for _p in PAGES:
     if _p["path"] in (P_RES,):
-        _p["updated"] = "2026-11-16"
+        _p["updated"] = "2026-12-17"
 
 for _p in PAGES:
     if _p["path"] in ("/", P_DRA):
