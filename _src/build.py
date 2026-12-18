@@ -143,6 +143,33 @@ def layout(p):
 <script src="/site.js?v={ASSET_V}" defer></script>
 </body></html>"""
 
+def tpl_layout(p):
+    """Página con plantilla propia (p. ej. la nueva home interactiva): el diseño viene del archivo
+    de plantilla y el build le pone la cabecera SEO, los datos estructurados y el WhatsApp acordado."""
+    es = p["lang"] == "es"
+    alt = ""
+    if p.get("alt"):
+        es_url, en_url = (p.get("canon", p["path"]), p["alt"])
+        alt = (f'<link rel="alternate" hreflang="es" href="{DOMAIN}{es_url}"><link rel="alternate" hreflang="en" href="{DOMAIN}{en_url}">'
+               f'<link rel="alternate" hreflang="x-default" href="{DOMAIN}{es_url}">')
+    robots = '<meta name="robots" content="noindex,nofollow">' if p.get("noindex") else '<meta name="robots" content="index,follow,max-image-preview:large">'
+    canon = "" if p.get("noindex") else f'<link rel="canonical" href="{DOMAIN}{p["path"]}">'
+    ld = json.dumps(schema_graph(p), ensure_ascii=False)
+    head = (f'<title>{p["title"]}</title>\n<meta name="description" content="{p["desc"]}">\n{robots}\n{canon}{alt}\n'
+            f'<meta property="og:title" content="{p["title"]}"><meta property="og:description" content="{p["desc"]}">'
+            f'<meta property="og:image" content="{DOMAIN}{p.get("og", "/img/og.jpg")}"><meta property="og:url" content="{DOMAIN}{p["path"]}">'
+            f'<meta property="og:type" content="website"><meta property="og:locale" content="{"es_CO" if es else "en_US"}"><meta name="twitter:card" content="summary_large_image">\n'
+            f'<link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/icon-180.png">\n'
+            f'<script type="application/ld+json">{ld}</script>')
+    name = re.search(r"\(([^)]*)\)", p["wa"]).group(1)
+    with open(os.path.join(ROOT, "_src", p["tpl"]), encoding="utf-8") as f:
+        t = f.read()
+    t = t.replace("<!--SEO_HEAD-->", head).replace("__WA_TEXT__", p["wa"].replace("'", "\\'")).replace("__WA_NAME__", name).replace("__ASSET_V__", ASSET_V)
+    return t
+
+def render(p):
+    return tpl_layout(p) if p.get("tpl") else layout(p)
+
 def _asset_v():
     import hashlib
     h = hashlib.md5(CSS.strip().encode())
@@ -162,7 +189,7 @@ def main():
         if not os.path.exists(os.path.join(ROOT, "img", new)):
             shutil.copy(os.path.join(ROOT, "img", base), os.path.join(ROOT, "img", new))
     for p in pages:
-        out = layout(p)
+        out = render(p)
         # control de enlaces internos rotos
         for href in re.findall(r'href="(/[^"#?]*)"', out):
             if href.endswith("/") and href not in paths:
@@ -182,7 +209,7 @@ def main():
     for p in pages:
         if p.get("noindex"):
             continue
-        html_out = layout(p)
+        html_out = render(p)
         imgs = sorted(set(re.findall(r'<img src="(/img/[^"]+)"', html_out)))
         ix = "".join(f"<image:image><image:loc>{DOMAIN}{i}</image:loc></image:image>" for i in imgs)
         vx = ""

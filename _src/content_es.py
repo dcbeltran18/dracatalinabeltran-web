@@ -440,6 +440,26 @@ PAGES.append(dict(path=P_NAT, lang="es", crumb="Diseño de sonrisa natural", upd
 {DOCTOR_ES}</section>""",
     related=[("Carillas sin desgaste", P_SD), ("Antes y después", P_BA), ("Cómo elegir diseño de sonrisa", P_MEJOR)]))
 
+
+# ---------------- NUEVA HOME (vista previa, noindex) ----------------
+# Diseño interactivo de /borrador/ integrado al sitio: plantilla _src/tpl_inicio.html.
+# Al lanzarla: path="/", quitar noindex, wa=wa("inicio"), og del inicio actual.
+NH_FAQS = [
+    ('¿Me van a tallar los dientes?', 'No. Las carillas de porcelana E-max y de resina van sobre tu diente, sin desgastarlo. Por eso no duelen ni necesitan anestesia.'),
+    ('¿Cuánto cuesta?', 'Porcelana E-max USD 380 por diente, resina USD 145 por diente y sonrisa completa de 20 carillas de porcelana USD 5.900. Incluye valoración, diseño digital, limpieza previa y control por videollamada. El precio exacto lo confirma la doctora tras ver tus fotos.'),
+    ('¿Cuánto duran las carillas?', 'La porcelana E-max dura entre 10 y 20 años, o más con buen mantenimiento, y conserva su color. La resina dura de 5 a 7 años en promedio y hasta 10 con mantenimiento.'),
+    ('¿Necesito radiografías para la valoración?', 'No. Escribes por WhatsApp, cuentas qué te gustaría cambiar y envías 3 fotos con tu celular. La respuesta llega el mismo día.'),
+    ('Vivo fuera de Colombia, ¿cómo funciona?', 'La valoración es por WhatsApp y el tratamiento se hace en un solo viaje de mínimo 4 días al consultorio de El Poblado, Medellín. El control posterior es por videollamada.'),
+    ('¿Atienden en inglés?', 'Sí. La doctora atiende en español e inglés, por WhatsApp y en el consultorio.'),
+    ('¿Puedo ver cómo quedaría antes de empezar?', 'Sí. Con el escáner 3D y el diseño digital ves cómo quedaría tu sonrisa y escogen juntos forma, tamaño y tono antes de tocar un diente.'),
+    ('¿Se va a ver natural?', 'Esa es la meta: que nadie note las carillas, que solo noten que sonríes más. El diseño parte de las proporciones de tu cara.'),
+    ('¿Cómo empiezo?', 'Escribe por WhatsApp al +57 320 311 8517 con 3 fotos de tu sonrisa. La valoración es gratis y sin compromiso.'),
+]
+PAGES.append(dict(path="/nueva-home/", lang="es", byline=False, noindex=True, tpl="tpl_inicio.html", canon="/",
+    title="Vista previa · Dra. Catalina Beltrán | Odontóloga estética en Medellín",
+    desc="Odontóloga estética en El Poblado, Medellín. Carillas sin desgaste en porcelana E-max y resina, con precio cerrado. 15 años de experiencia, 5,0 en Google.",
+    h1="Dra. Catalina Beltrán, odontóloga estética en Medellín", body="", faqs=NH_FAQS, wa=wa("inicio nuevo")))
+
 # ---------------- BLANQUEAMIENTO (BORRADOR) ----------------
 BLANQ_FAQS = [
     ("¿El blanqueamiento funciona sobre carillas o coronas?", "No. El blanqueamiento solo aclara dientes naturales libres de otros materiales; no cambia el color de coronas, carillas, lentes ni otras restauraciones."),
