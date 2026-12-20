@@ -13,7 +13,7 @@ PAGES = []
 VEN_FAQS = [
     ("How many days do I need in Medellín?", "One trip of at least 4 days. You know your fixed price before you book your flight."),
     ("Does the doctor speak English?", "Yes. Dr. Catalina treats patients in English and Spanish, on WhatsApp and in person."),
-    ("Do I need X-rays to get a quote?", "No. For an exact price you send 3 photos taken with your phone, and the doctor shows you how."),
+    ("Do I need X-rays to get a quote?", "Rarely. For an exact price you send 3 photos taken with your phone, and the doctor shows you how. Only in very specific cases does she ask for an X-ray."),
     ("Where is the office?", f"At {ADDRESS}, Colombia, in El Poblado. The Ibis Medellín hotel is 300 m away."),
 ]
 PAGES.append(dict(path=E_VEN, lang="en", alt="/diseno-de-sonrisa-medellin/", schema_type="MedicalWebPage",
@@ -26,7 +26,7 @@ PAGES.append(dict(path=E_VEN, lang="en", alt="/diseno-de-sonrisa-medellin/", sch
     body=f"""<div class="cards"><div class="card"><b>USD 295</b><span>per tooth on a 20-veneer porcelain smile</span></div><div class="card"><b>4 days</b><span>one trip to Medellín</span></div>
 <div class="card"><b>5.0</b><span>Google rating</span></div><div class="card"><b>15 years</b><span>of experience</span></div></div>
 <section><h2>How does it work?</h2><p>Everything is arranged on WhatsApp before you travel, and treatment is done in one trip of at least 4 days to Medellín.</p><ol>
-<li><b>Message us on WhatsApp.</b> Tell us what you'd like to change. For an exact price, send 3 photos with your phone. No X-rays needed.</li>
+<li><b>Message us on WhatsApp.</b> Tell us what you'd like to change. For an exact price, send 3 photos with your phone. X-rays are needed only in very specific cases.</li>
 <li><b>Get your assessment and fixed price.</b> The doctor tells you which option fits and how many teeth to treat. By video call if you prefer.</li>
 <li><b>Travel once.</b> Your design is planned before any work starts. Plan at least 4 days in Medellín.</li>
 <li><b>Fly home smiling.</b> Follow-up is by video call.</li></ol></section>

@@ -46,7 +46,7 @@ PAGES.append(dict(path="/", lang="es", byline=False,
 <section><h2>Precios</h2><p>{PRICE_LINE}</p></section>
 <section><h2>Resultados</h2><p>Estos son resultados reales de diseño de sonrisa de la Dra. Catalina Beltrán en Medellín, publicados con autorización de los pacientes.</p>{ba("caso1")}<p><a href="{P_BA}">Ver más casos de antes y después</a></p></section>
 <section><h2>Cómo funciona</h2><p>Todo empieza por WhatsApp: la doctora revisa tus fotos, te da un precio cerrado y luego haces el tratamiento en su consultorio de El Poblado.</p><ol>
-<li><b>Escríbele por WhatsApp.</b> Cuéntale qué te gustaría cambiar y envía 3 fotos con tu celular; no necesitas radiografías.</li>
+<li><b>Escríbele por WhatsApp.</b> Cuéntale qué te gustaría cambiar y envía 3 fotos con tu celular. Solo en casos muy puntuales la doctora pide una radiografía.</li>
 <li><b>Recibe tu valoración.</b> La doctora te dice qué opción te conviene, cuántos dientes tratar y el precio cerrado.</li>
 <li><b>Haz tu tratamiento</b> en el <a href="{P_MED}">consultorio de El Poblado, Medellín</a>. Si vives fuera de Colombia: <a href="{P_INT}">un solo viaje de mínimo 4 días</a>.</li></ol></section>
 <section><h2>Tu odontóloga</h2>{DOCTOR_ES}<p>¿Estás comparando opciones? Mira <a href="{P_MEJOR}">cómo elegir dónde hacerte el diseño de sonrisa en Medellín</a>.</p></section>
@@ -289,10 +289,10 @@ PAGES.append(dict(path=P_RES, lang="es", crumb="Carillas de resina", updated="20
 <tr><td>Precio por diente</td><td>USD 145</td><td>USD 380</td></tr><tr><td>Color con los años</td><td>Puede pigmentarse</td><td>Lo conserva</td></tr>
 <tr><td>Duración</td><td>De 5 a 7 años en promedio, hasta 10 con mantenimiento</td><td>Entre 10 y 20 años, o más</td></tr><tr><td>Si se daña</td><td>Se puede retocar</td><td>Se reemplaza la pieza</td></tr></tbody></table></section>
 <section><h2>¿Cuáles son las ventajas y desventajas del diseño de sonrisa en resina?</h2>
-<p>Las ventajas de la resina son que cuesta menos de la mitad que la porcelana, casi siempre se coloca sin desgaste y se puede retocar. Sus desventajas son que dura menos, es menos resistente y puede pigmentarse con bebidas oscuras, por lo que necesita pulidos en los controles.</p>
+<p>Las ventajas de la resina son que cuesta menos de la mitad que la porcelana, se coloca sin desgaste y se puede retocar. Sus desventajas son que dura menos, es menos resistente y puede pigmentarse con bebidas oscuras, por lo que necesita pulidos en los controles.</p>
 <table><thead><tr><th>Ventajas</th><th>Desventajas</th></tr></thead><tbody>
 <tr><td>Menor inversión: USD 145 por diente</td><td>Dura menos: de 5 a 7 años, hasta 10 con mantenimiento</td></tr>
-<tr><td>Sin desgaste dental en la mayoría de los casos</td><td>Es menos resistente que la porcelana</td></tr>
+<tr><td>Se coloca sin desgaste dental</td><td>Es menos resistente que la porcelana</td></tr>
 <tr><td>Si se daña, se puede retocar</td><td>Se pigmenta como el diente natural, con café o vino</td></tr>
 <tr><td>Se puede retirar con láser o con pieza de mano, y pasar después a porcelana</td><td>Necesita pulidos en los controles</td></tr></tbody></table>
 <p>Si para ti pesa más la duración que el precio, revisa las <a href="{P_EMAX}">carillas de porcelana E-max</a>.</p></section>
@@ -421,7 +421,7 @@ PAGES.append(dict(path=P_NAT, lang="es", crumb="Diseño de sonrisa natural", upd
 <p>Con un plan hecho a la medida y un material que imite al diente. Estos son los pasos que sigue la Dra. Catalina para que el resultado se vea natural:</p>
 <ol><li><strong>Diseño digital según tu cara:</strong> la sonrisa se planea con tu cara, tu tono de piel y tu mordida, no con un modelo igual para todos.</li>
 <li><strong>Carillas a la medida:</strong> se toma un escáner 3D de tu boca y un laboratorio fabrica cada carilla con equipos CNC.</li>
-<li><strong>Sin desgaste:</strong> en cerca del 90 % de los casos, las carillas se colocan <a href="{P_SD}">sin tallar tus dientes</a>, que se conservan debajo.</li>
+<li><strong>Sin desgaste:</strong> las carillas se colocan <a href="{P_SD}">sin tallar tus dientes</a>, que se conservan debajo.</li>
 <li><strong>Un tono a tu gusto:</strong> se puede escoger un tono más claro sin que la sonrisa pierda naturalidad.</li>
 <li><strong>Un material que imite al diente:</strong> la porcelana E-max deja pasar la luz de forma parecida al esmalte; en el microdiseño, la resina de alta estética logra texturas muy naturales.</li></ol></section>
 <section><h2>Resultados de diseño de sonrisa natural</h2>
@@ -453,7 +453,7 @@ NH_FAQS = [
     ('¿Me van a tallar los dientes?', 'No. Las carillas de porcelana E-max y de resina van sobre tu diente, sin desgastarlo. Por eso no duelen ni necesitan anestesia.'),
     ('¿Cuánto cuesta?', 'Porcelana E-max USD 380 por diente, resina USD 145 por diente y sonrisa completa de 20 carillas de porcelana USD 5.900. Incluye valoración, diseño digital, limpieza previa y control por videollamada. El precio exacto lo confirma la doctora tras ver tus fotos.'),
     ('¿Cuánto duran las carillas?', 'La porcelana E-max dura entre 10 y 20 años, o más con buen mantenimiento, y conserva su color. La resina dura de 5 a 7 años en promedio y hasta 10 con mantenimiento.'),
-    ('¿Necesito radiografías para la valoración?', 'No. Escribes por WhatsApp, cuentas qué te gustaría cambiar y envías 3 fotos con tu celular. La respuesta llega el mismo día.'),
+    ('¿Necesito radiografías para la valoración?', 'Casi nunca. Escribes por WhatsApp, cuentas qué te gustaría cambiar y envías 3 fotos con tu celular; solo en casos muy puntuales la doctora pide una radiografía. La respuesta llega el mismo día.'),
     ('Vivo fuera de Colombia, ¿cómo funciona?', 'La valoración es por WhatsApp y el tratamiento se hace en un solo viaje de mínimo 4 días al consultorio de El Poblado, Medellín. El control posterior es por videollamada.'),
     ('¿Atienden en inglés?', 'Sí. La doctora atiende en español e inglés, por WhatsApp y en el consultorio.'),
     ('¿Puedo ver cómo quedaría antes de empezar?', 'Sí. Con el escáner 3D y el diseño digital ves cómo quedaría tu sonrisa y escogen juntos forma, tamaño y tono antes de tocar un diente.'),
@@ -602,7 +602,7 @@ PAGES.append(dict(path=P_BA, lang="es", crumb="Antes y después", schema_type="W
 # ---------------- INTERNACIONALES ----------------
 INT_FAQS = [
     ("¿Cuántos días necesito en Medellín?", "Mínimo 4 días, en un solo viaje."),
-    ("¿Necesito radiografías para la cotización?", "No. Para el precio exacto bastan 3 fotos tomadas con tu celular; la doctora te indica cómo."),
+    ("¿Necesito radiografías para la cotización?", "Casi nunca. Para el precio exacto bastan 3 fotos tomadas con tu celular; la doctora te indica cómo. Solo en casos muy puntuales pide una radiografía."),
     ("¿El precio puede cambiar al llegar?", "No. El precio es cerrado y lo conoces antes de comprar el vuelo."),
 ]
 PAGES.append(dict(path=P_INT, lang="es", crumb="Pacientes internacionales", schema_type="WebPage",
