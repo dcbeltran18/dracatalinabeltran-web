@@ -119,7 +119,7 @@ PAGES.append(dict(path=E_COST, lang="en", alt="/precio-diseno-de-sonrisa-colombi
     lead=("In Medellín, with Dr. Catalina Beltrán, a full smile of 20 E-max porcelain veneers costs USD 5,900, about USD 295 per tooth. "
           "A single porcelain veneer is USD 380 and a composite veneer USD 145, with a fixed price before you travel."),
     wa=wa_en("prices"), faqs=COST_FAQS,
-    body=f"""<section><h2>2026 reference prices</h2><p>In 2026, with Dr. Catalina Beltrán in Medellín, an E-max porcelain veneer costs USD 380 per tooth, a composite veneer USD 145 and a full smile of 20 porcelain veneers USD 5,900.</p>{PRICE_TABLE_EN}<p class="muted">Prices as of {fecha_en(UPDATED)}. Your exact price depends on how many teeth you need; the doctor confirms it for free on WhatsApp.</p></section>
+    body=f"""<section><h2>2026 reference prices</h2><p>In 2026, with Dr. Catalina Beltrán in Medellín, an E-max porcelain veneer costs USD 380 per tooth, a composite veneer USD 145 and a full smile of 20 porcelain veneers USD 5,900.</p>{PRICE_TABLE_EN}<p class="muted">Prices as of December 2026. Your exact price depends on how many teeth you need; the doctor confirms it for free on WhatsApp.</p></section>
 <section><h2>How do prices in Colombia compare with the US?</h2>
 <p>A porcelain veneer costs USD 380 with Dr. Catalina in Medellín, compared with USD 925–2,500 in the US according to MedicineNet. A composite veneer costs USD 145, compared with USD 250–1,500.</p>
 <table><thead><tr><th>Treatment</th><th>US (published range)</th><th>Dr. Catalina, Medellín</th></tr></thead><tbody>
@@ -141,7 +141,7 @@ PAGES.append(dict(path=E_DRA, lang="en", alt="/dra-catalina-beltran/", crumb="Dr
 <tr><td>Specialist in Cosmetic Dentistry</td><td>Federación Odontológica Colombiana</td></tr>
 <tr><td>Postgraduate degree in Healthcare Auditing and Quality Assurance</td><td>Universidad EAN</td></tr>
 <tr><td>License</td><td>RETHUS (Colombia), since 2011</td></tr></tbody></table></section>
-<section><h2>How she works</h2><p>She reviews each patient's photos herself, designs the smile around the face, skin tone and bite, and gives a fixed price before any work starts. She places veneers with no tooth reduction and speaks English and Spanish.</p></section>
+<section><h2>How she works</h2><p>She reviews each patient's photos herself, designs the smile around the face, skin tone and bite, and gives a fixed price before any work starts. She places <a href="/en/no-prep-veneers/">veneers with no tooth reduction</a> and speaks English and Spanish.</p></section>
 <section><h2>Patients</h2><p>Patients from the United States, Italy and other parts of Colombia have had their smile design with Dr. Catalina Beltrán in Medellín.</p>{PATIENTS_EN}</section>""",
     related=[("Veneers in Medellín", E_VEN), ("Cost of veneers in Colombia", E_COST)]))
 

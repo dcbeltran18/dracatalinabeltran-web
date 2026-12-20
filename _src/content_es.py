@@ -119,7 +119,7 @@ PAGES.append(dict(path=P_MEJOR, lang="es", updated="2026-11-19", crumb="Cómo el
 <tr><td><b>1. Registro profesional</b></td><td>Que esté registrada en el RETHUS y que tenga formación en estética dental.</td><td>Registrada en el RETHUS desde 2011, 15 años de experiencia y especialista en Estética Dental. <a href="{P_DRA}">Ver su formación</a>.</td></tr>
 <tr><td><b>2. Que conserve tus dientes</b></td><td>Pregunta si las carillas requieren desgastar tus dientes y cuánto.</td><td>Carillas sin desgaste dental: tus dientes naturales se conservan.</td></tr>
 <tr><td><b>3. Casos reales</b></td><td>Fotos de antes y después de pacientes reales, no imágenes de catálogo.</td><td>Casos publicados con autorización, entre ellos pacientes que viajaron desde Francia y Estados Unidos. <a href="{P_BA}">Ver antes y después</a>.</td></tr>
-<tr><td><b>4. Opiniones verificables</b></td><td>Reseñas en Google con nombre, no testimonios anónimos.</td><td>Calificación de 5,0 en Google con 23 reseñas (noviembre de 2026). <a href="https://www.google.com/maps/search/?api=1&amp;query=Dra.%20Catalina%20Beltr%C3%A1n%20-%20Dise%C3%B1o%20de%20Sonrisa%20en%20Medellin&amp;query_place_id=ChIJ5UxszfqDRo4R-RxohnoXKdA" rel="noopener" target="_blank">Ver las opiniones en Google</a>.</td></tr>
+<tr><td><b>4. Opiniones verificables</b></td><td>Reseñas en Google con nombre, no testimonios anónimos.</td><td>Calificación de 5,0 en Google (diciembre de 2026). <a href="https://www.google.com/maps/search/?api=1&amp;query=Dra.%20Catalina%20Beltr%C3%A1n%20-%20Dise%C3%B1o%20de%20Sonrisa%20en%20Medellin&amp;query_place_id=ChIJ5UxszfqDRo4R-RxohnoXKdA" rel="noopener" target="_blank">Ver las opiniones en Google</a>.</td></tr>
 <tr><td><b>5. Precio claro y cerrado</b></td><td>Que el precio esté publicado, que diga qué incluye y que no cambie después de empezar.</td><td>Porcelana E-max USD 380 por diente, resina USD 145 por diente y sonrisa completa de 20 carillas de porcelana USD 5.900, con precio cerrado antes de empezar. <a href="{P_PRICE}">Ver precios</a>. Si vives en Colombia, pide tu precio en pesos por WhatsApp.</td></tr>
 <tr><td><b>6. Material y duración</b></td><td>Que te explique la diferencia entre porcelana y resina, y cuánto dura cada una.</td><td>Porcelana E-max: de 10 a 20 años o más con mantenimiento. Resina: de 5 a 7 años en promedio, hasta 10 con mantenimiento.</td></tr>
 </tbody></table></section>
@@ -147,8 +147,6 @@ PAGES.append(dict(path=P_MEJOR, lang="es", updated="2026-11-19", crumb="Cómo el
 PILAR_FAQS = [
     ("¿El diseño de sonrisa es bueno o malo?",
      "Es un tratamiento seguro cuando lo hace una odontóloga calificada después de revisar la salud de dientes y encías. Los problemas suelen venir de tratamientos sin valoración previa o de desgastar dientes sanos sin necesidad."),
-    ("¿El diseño de sonrisa es lo mismo que las carillas?",
-     "No exactamente. El diseño de sonrisa es el plan (forma, tamaño, color y proporción de los dientes según tu cara); las carillas son una de las formas de llevarlo a cabo."),
 ]
 PAGES.append(dict(path=T, lang="es", crumb="Diseño de sonrisa", schema_type="MedicalWebPage",
     title="¿Qué es el diseño de sonrisa? Tipos, duración y cómo elegir",
@@ -310,7 +308,7 @@ MICRO_FAQS = [
     ("¿Quién no es candidato para un microdiseño?", "Las personas con dientes muy desalineados. Las manchas, en cambio, se pueden corregir. La doctora te dice si eres candidato al ver 3 fotos de tu sonrisa."),
 ]
 PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", updated="2026-12-14", parents=[TRAT], schema_type="MedicalWebPage",
-    title="Microdiseño de sonrisa: qué es, precio y cuánto dura",
+    title="Micro diseño de sonrisa: qué es, precio y cuánto dura",
     desc="Microdiseño de sonrisa en Medellín: resina en los bordes, sin desgaste y en 1 cita. En promedio USD 40 por diente y dura hasta 3 años. Valoración gratis.",
     h1="Microdiseño de sonrisa en Medellín",
     lead=("El microdiseño de sonrisa (también llamado micro diseño o mini diseño de sonrisa) mejora solo los bordes de tus dientes con resina de alta estética, sin cubrir el diente completo y sin ningún tipo de desgaste. "
@@ -409,7 +407,6 @@ PAGES.append(dict(path=P_SD, lang="es", alt="/en/no-prep-veneers/", crumb="Caril
 NAT_FAQS = [
     ("¿Puedo pedir un tono más blanco y que se siga viendo natural?", "Sí. Se puede escoger un tono más claro y que la sonrisa se siga viendo estética y muy natural."),
     ("¿La valoración tiene costo?", "No. La valoración es gratis por WhatsApp: envías 3 fotos de tu sonrisa y la Dra. Catalina te dice qué opción te conviene y el precio de tu caso."),
-    ("¿Cuántos días tengo que estar en Medellín?", "Si vives fuera de Colombia, el diseño de sonrisa con carillas se hace en un solo viaje de mínimo 4 días a Medellín."),
 ]
 PAGES.append(dict(path=P_NAT, lang="es", crumb="Diseño de sonrisa natural", updated="2026-12-16", parents=[TRAT], schema_type="MedicalWebPage",
     title="Diseño de sonrisa natural: cómo se logra y cuánto cuesta",
@@ -494,7 +491,7 @@ PAGES.append(dict(path=P_BLANQ, lang="es", crumb="Blanqueamiento dental", update
 <tr><td>Manchas genéticas o por medicamentos</td><td>El blanqueamiento no tiene efecto</td></tr>
 </tbody></table></section>
 <section><h2>¿Cómo es el procedimiento y cuánto tiempo toma?</h2>
-<p>El blanqueamiento se hace en 2 sesiones el mismo día en el consultorio de El Poblado, e incluye una limpieza dental. Antes, la doctora hace la valoración para confirmar que eres candidato y qué resultado puedes esperar según el color de tus dientes.</p></section>
+<p>El blanqueamiento se hace en 2 sesiones el mismo día en el <a href="{P_CONT}">consultorio de El Poblado</a>, e incluye una limpieza dental. Antes, la doctora hace la valoración para confirmar que eres candidato y qué resultado puedes esperar según el color de tus dientes.</p></section>
 <section><h2>¿Cuánto dura un blanqueamiento dental?</h2>
 <p>El resultado de un blanqueamiento dura en promedio entre 1 y 3 años. No es un tratamiento permanente: cuánto se mantiene depende de tus hábitos.</p></section>
 <section><h2>¿Quién puede hacerse un blanqueamiento dental?</h2>
@@ -528,7 +525,7 @@ PAGES.append(dict(path=P_PRICE, lang="es", alt="/en/cost-of-veneers-colombia/", 
           "La carilla de porcelana suelta cuesta USD 380 y la de resina USD 145. El precio es cerrado y lo sabes antes de empezar."),
     wa=wa("precios"), faqs=PRICE_FAQS,
     body=f"""<section><h2>Precios de referencia 2026</h2><p>En 2026, con la Dra. Catalina Beltrán en Medellín, la carilla de porcelana E-max cuesta USD 380 por diente, la de resina USD 145 y la sonrisa completa de 20 carillas de porcelana USD 5.900.</p>{PRICE_TABLE_ES}
-<p class="muted">Precios vigentes al {fecha_es(UPDATED)}. Tu precio exacto depende de cuántos dientes necesitas: la doctora te lo confirma gratis por WhatsApp.</p>
+<p class="muted">Precios vigentes en diciembre de 2026. Tu precio exacto depende de cuántos dientes necesitas: la doctora te lo confirma gratis por WhatsApp.</p>
 <p>Otros tratamientos: el <a href="{P_BLANQ}">blanqueamiento dental</a> cuesta COP 650.000 con limpieza incluida, y el <a href="{P_MICRO}">microdiseño de sonrisa</a> cuesta en promedio USD 40 por diente; el precio exacto lo confirma la doctora en cada caso.</p></section>
 <section><h2>¿Qué incluye el precio?</h2><p>El precio incluye la valoración y el diseño digital, las carillas sin desgaste dental, la limpieza previa y el control por videollamada. No incluye vuelos ni hotel.</p>{INCLUDES_ES}<p>Si vives fuera de Colombia, <a href="{P_INT}">así funciona el viaje</a>.</p></section>
 <section><h2>¿Qué resultado obtienes por ese precio?</h2>
@@ -573,7 +570,7 @@ PAGES.append(dict(path=P_DRA, lang="es", alt="/en/dr-catalina-beltran/", crumb="
 <tr><td>Especialización en Auditoría y Garantía de Calidad en Salud</td><td>Universidad EAN</td></tr>
 <tr><td>Registro profesional</td><td>RETHUS, desde 2011</td></tr></tbody></table></section>
 <p>Si estás eligiendo odontóloga, revisa <a href="{P_MEJOR}">qué conviene verificar antes de un diseño de sonrisa en Medellín</a>.</p>
-<section><h2>Cómo trabaja</h2><p>Revisa personalmente las fotos de cada paciente, diseña la sonrisa según la cara, el tono de piel y la mordida, y da un precio cerrado antes de empezar. Trabaja carillas sin desgaste dental y atiende en español e inglés.</p></section>
+<section><h2>Cómo trabaja</h2><p>Revisa personalmente las fotos de cada paciente, diseña la sonrisa según la cara, el tono de piel y la mordida, y da un precio cerrado antes de empezar. Trabaja <a href="{P_SD}">carillas sin desgaste dental</a> y atiende en español e inglés.</p></section>
 <section><h2>Pacientes</h2><p>Calificación de 5,0 en Google.</p>{PATIENTS_ES}</section>
 <section><h2>Tratamientos</h2><p>La Dra. Catalina Beltrán hace diseños de sonrisa con carillas de porcelana E-max y carillas de resina, sin desgaste dental.</p><div class="related"><a href="{P_EMAX}">Carillas de porcelana E-max</a><a href="{P_RES}">Carillas de resina</a><a href="{T}">Guía de diseño de sonrisa</a></div></section>
 <section><h2>Consultorio</h2><p>{ADDRESS}. <a href="{P_CONT}">Contacto y mapa</a> · <a href="{INSTAGRAM}">Instagram</a></p></section>""",
@@ -622,7 +619,7 @@ PAGES.append(dict(path=P_INT, lang="es", crumb="Pacientes internacionales", sche
 <li><b>Viaja a Medellín</b> mínimo 4 días. La doctora ya tiene tu diseño planificado.</li>
 <li><b>Vuelve a casa</b> con tu sonrisa terminada. El control es por videollamada.</li></ol></section>
 <section><h2>¿Cuánto cuesta un diseño de sonrisa para pacientes del exterior?</h2><p>Con la Dra. Catalina Beltrán, el precio es cerrado y en dólares. {PRICE_LINE}</p>{INCLUDES_ES}</section>
-<section><h2>¿Dónde hospedarse en Medellín durante el tratamiento?</h2><p>Lo más práctico es hospedarse en El Poblado, donde queda el consultorio. Recomendamos el hotel Ibis Medellín, a 300 m del consultorio.</p></section>
+<section><h2>¿Dónde hospedarse en Medellín durante el tratamiento?</h2><p>Lo más práctico es hospedarse en El Poblado, donde queda <a href="{P_CONT}">el consultorio</a>. Recomendamos el hotel Ibis Medellín, a 300 m del consultorio.</p></section>
 <section><h2>¿Cómo es el control después de volver a tu país?</h2><p>El control posterior se hace por videollamada con la Dra. Catalina Beltrán.</p></section>
 <section><h2>Un paciente de Estados Unidos al ver su nueva sonrisa</h2><p>Este paciente viajó desde Estados Unidos a Medellín para su diseño de sonrisa con la Dra. Catalina. El video lo muestra en el consultorio de El Poblado, al terminar el tratamiento, cuando se mira por primera vez.</p>{VIDEO_ES}</section>""",
     related=[("Precios", P_PRICE), ("Diseño de sonrisa en Medellín", P_MED), ("Veneers in Medellín (English)", "/en/veneers-medellin/")]))
@@ -634,6 +631,7 @@ PAGES.append(dict(path=P_CONT, lang="es", crumb="Contacto", schema_type="Contact
     h1="Contacto", lead=f"Escríbele a la Dra. Catalina por WhatsApp al {PHONE}. El consultorio queda en {ADDRESS}.",
     wa=wa("contacto"),
     body=f"""<section><h2>Consultorio en Medellín</h2><p>{ADDRESS}, Antioquia, Colombia.</p>{MAP}</section>
+<section><h2>Horario</h2><p>Lunes a viernes de 7:00 a 21:00, sábados de 7:00 a 17:30 y domingos de 7:00 a 14:00.</p></section>
 <section><h2>Otros canales</h2><ul><li>WhatsApp: <a href="{{WA}}">{PHONE}</a></li><li>Correo: <a href="mailto:{EMAIL}">{EMAIL}</a></li><li><a href="{INSTAGRAM}">Instagram @dracatalinabeltran</a></li></ul></section>""",
     related=[("Diseño de sonrisa en Medellín", P_MED), ("Pacientes internacionales", P_INT)]))
 
