@@ -307,7 +307,7 @@ MICRO_FAQS = [
     ("¿Se puede hacer el microdiseño en porcelana?", "No. El microdiseño solo se hace en resina de alta estética, porque la doctora lo hace a mano directamente sobre tus dientes. Las carillas, en cambio, las fabrica un laboratorio."),
     ("¿Quién no es candidato para un microdiseño?", "Las personas con dientes muy desalineados. Las manchas, en cambio, se pueden corregir. La doctora te dice si eres candidato al ver 3 fotos de tu sonrisa."),
 ]
-PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", updated="2026-12-14", parents=[TRAT], schema_type="MedicalWebPage",
+PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", updated="2026-12-21", parents=[TRAT], schema_type="MedicalWebPage",
     title="Micro diseño de sonrisa: qué es, precio y cuánto dura",
     desc="Microdiseño de sonrisa en Medellín: resina en los bordes, sin desgaste y en 1 cita. En promedio USD 40 por diente y dura hasta 3 años. Valoración gratis.",
     h1="Microdiseño de sonrisa en Medellín",
@@ -317,6 +317,9 @@ PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", upda
     wa=wa("microdiseño de sonrisa"), faqs=MICRO_FAQS,
     body=f"""<section><h2>¿Qué es el microdiseño de sonrisa?</h2>
 <p>El microdiseño de sonrisa es un tratamiento en el que la doctora agrega resina de alta estética solo en los bordes de cada diente, a mano y directamente en el consultorio. A diferencia de las carillas, no cubre el diente completo. Con la resina se logran texturas muy naturales y, si lo deseas, un borde translúcido como el de un diente natural.</p></section>
+<section><h2>¿Mini diseño, semi diseño y micro diseño de sonrisa son lo mismo?</h2>
+<p>Son nombres que se usan para buscar un tratamiento más sencillo que el diseño de sonrisa completo. En el consultorio de la Dra. Catalina, esa opción es el microdiseño: resina de alta estética en los bordes de mínimo 12 dientes, sin desgaste y en una sola cita, por un promedio de USD 40 por diente.</p>
+<p>Si lo que quieres es cambiar por completo la forma, el tamaño y el color de tus dientes, lo que buscas es un diseño de sonrisa con <a href="{P_RES}">carillas de resina</a> o de <a href="{P_EMAX}">porcelana E-max</a>.</p></section>
 <section><h2>¿Qué incluye un microdiseño de sonrisa?</h2>
 <p>Un microdiseño incluye como mínimo 6 dientes arriba y 6 abajo, que son los que se ven cuando sonríes, trabajados con resina de alta estética en una sola cita. Antes, la valoración es gratis: envías 3 fotos de tu sonrisa por WhatsApp y la doctora te dice si eres candidato y cuántos dientes conviene incluir.</p>
 <p>Si tu sonrisa es más amplia y muestra más dientes, la doctora puede incluir algunos más.</p></section>
