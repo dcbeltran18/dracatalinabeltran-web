@@ -161,8 +161,10 @@ nav .btn{padding:12px 20px;font-size:13px}
 
 /* sedes */
 .sedes{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
-.sede{padding:28px;display:flex;flex-direction:column;gap:10px;min-height:220px}
+.sede{padding:28px;overflow:hidden;display:flex;flex-direction:column;gap:10px;min-height:220px}
 .sede h3{font-size:26px;margin-top:auto}
+.sede .sph{margin:-28px -28px 14px;aspect-ratio:16/9;overflow:hidden;border-radius:inherit;border-bottom-left-radius:0;border-bottom-right-radius:0}
+.sede .sph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.sede:hover .sph img{transform:scale(1.04)}
 .sede p{color:var(--muted);font-size:14px}
 .sede a{font-size:14px;font-weight:600;margin-top:6px}
 
@@ -245,7 +247,7 @@ h3{font-weight:700;letter-spacing:-.02em}
 /* why */
 .whygrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center}
 .whyvis{position:relative;aspect-ratio:4/5;overflow:hidden;background:#000}
-.whyvis img{position:absolute;width:260%;max-width:none;left:50%;top:50%;transform:translate(-50%,-40%)}
+.whyvis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .badge{position:absolute;left:18px;right:18px;bottom:18px;display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:14px;background:rgba(10,10,10,.85);border:1px solid var(--line);}
 .badge b{font-size:15px;font-weight:800;white-space:nowrap}.badge span{font-size:13px;color:var(--muted)}
 .feats{display:grid;gap:12px}
@@ -387,6 +389,13 @@ nav{background:rgba(10,10,10,.96);border-bottom:1px solid rgba(255,255,255,.08)}
 .incl span{border:1px solid var(--bord);background:#fff;border-radius:999px;padding:9px 16px;font-size:14px;color:#333}
 .drpic{border-radius:18px;overflow:hidden;aspect-ratio:3/4;max-width:340px;margin-top:28px;background:#eee}
 .drpic img{width:100%;height:100%;object-fit:cover}
+.abic{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px}
+.abic>div{border:1px solid var(--bord);border-radius:16px;padding:20px 20px 22px;background:#faf8f5;display:flex;flex-direction:column;gap:6px}
+.abic i{width:44px;height:44px;border-radius:12px;background:#111;color:#e9dcc6;display:grid;place-items:center;margin-bottom:8px}
+.abic b{font-size:16px;color:#111}.abic span{font-size:13.5px;color:#666;line-height:1.5}
+.abq{margin-top:30px;padding:22px 0 0;border-top:1px solid var(--bord);font-size:clamp(22px,2.2vw,30px);line-height:1.25;letter-spacing:-.02em;color:#111;font-weight:500}
+.abq cite{display:block;margin-top:10px;font-style:normal;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8f7d63}
+@media (max-width:520px){.abic{grid-template-columns:1fr}}
 .creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .creds span{border:1px solid var(--bord);border-radius:999px;padding:8px 14px;font-size:13.5px;color:#333;background:#faf8f5}
 @media (max-width:760px){.vids,.prices{grid-template-columns:1fr}.vid.tall{max-width:380px}}
@@ -524,7 +533,7 @@ nav{background:rgba(10,10,10,.96);border-bottom:1px solid rgba(255,255,255,.08)}
   <div><h2 class="reveal">Sobre la Dra.<br><span class="mut">Catalina Beltrán</span></h2><div class="drpic reveal"><img src="dra.webp" alt="Dra. Catalina Beltrán, odontóloga estética en Medellín" loading="lazy"></div></div>
   <div>
     <p class="lead reveal">La Dra. Catalina Beltrán es odontóloga con 15 años de experiencia, registrada en el RETHUS desde 2011 y especialista en Estética Dental. Trabaja con una regla: cuidar la integridad de cada diente.</p>
-    <p class="reveal ptx">Revisa personalmente tus fotos, diseña tu sonrisa y te atiende en su consultorio de El Poblado, Medellín, en español o en inglés. Sus carillas de porcelana E-max y de resina van sobre el diente, sin desgastarlo.</p><div class="creds reveal"><span>5,0 en Google</span><span>15 años de experiencia</span><span>RETHUS desde 2011</span><span>Especialista en Estética Dental</span><span>Español e inglés</span></div>
+    <p class="reveal ptx">Revisa personalmente tus fotos, diseña tu sonrisa y te atiende en su consultorio de El Poblado, Medellín, en español o en inglés. Sus carillas de porcelana E-max y de resina van sobre el diente, sin desgastarlo.</p><div class="creds reveal"><span>5,0 en Google</span><span>15 años de experiencia</span><span>RETHUS desde 2011</span><span>Especialista en Estética Dental</span><span>Español e inglés</span></div><div class="abic reveal"><div><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></i><b>Revisa tus fotos</b><span>Ella misma estudia tu caso antes de la valoración.</span></div><div><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 13l3-3 2 2 4-4"/></svg></i><b>Diseño digital</b><span>Ves cómo quedaría tu sonrisa antes de empezar.</span></div><div><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></i><b>Sin desgastar</b><span>Los lentes van sobre el diente. El diente se queda.</span></div><div><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.3-6-11a6 6 0 1 1 12 0c0 5.7-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg></i><b>Dos sedes</b><span>El Poblado, Medellín y Santa Bárbara, Bogotá.</span></div></div><blockquote class="abq reveal">“Cuidar la integridad de cada diente.”<cite>Dra. Catalina Beltrán</cite></blockquote>
   </div>
 </div></section>
 
@@ -533,7 +542,7 @@ nav{background:rgba(10,10,10,.96);border-bottom:1px solid rgba(255,255,255,.08)}
   <div class="cards">
     <div class="panel card reveal"><div class="cim"><img src="paso5.jpg" alt="Carillas de porcelana en bandeja" loading="lazy"><span class="pill">USD 380 por diente</span></div><div class="ctx"><h3>Carillas de porcelana E-max</h3><p>Porcelana a la medida de cada diente. Dura entre 10 y 20 años, o más, y conserva su color.</p><a href="#precios">Ver precios →</a></div></div>
     <div class="panel card reveal"><div class="cim"><img src="paso4.jpg" alt="Modelo digital de los dientes" loading="lazy"><span class="pill">Escáner 3D</span></div><div class="ctx"><h3>Diseño digital de sonrisa</h3><p>Ves cómo quedaría tu sonrisa en pantalla antes de tocar un solo diente.</p><a href="#proceso">Ver el proceso →</a></div></div>
-    <div class="panel card reveal"><div class="cim"><img src="c3_despues.webp" alt="Diseño de sonrisa en resina" loading="lazy"><span class="pill">USD 145 por diente</span></div><div class="ctx"><h3>Carillas de resina</h3><p>Un cambio completo con menor inversión. Duran de 5 a 7 años en promedio, hasta 10 con mantenimiento, y se pueden retocar.</p><a href="#precios">Ver precios →</a></div></div>
+    <div class="panel card reveal"><div class="cim"><img src="resina.jpg" alt="Carillas a la medida, ilustración" loading="lazy"><span class="pill">USD 145 por diente</span></div><div class="ctx"><h3>Carillas de resina</h3><p>Un cambio completo con menor inversión. Duran de 5 a 7 años en promedio, hasta 10 con mantenimiento, y se pueden retocar.</p><a href="#precios">Ver precios →</a></div></div>
   </div>
 </div></section>
 
@@ -549,7 +558,7 @@ nav{background:rgba(10,10,10,.96);border-bottom:1px solid rgba(255,255,255,.08)}
 </div></section>
 
 <section class="light"><div class="wrap whygrid">
-  <div class="whyvis panel reveal"><img src="d2w.jpg" alt=""><div class="badge"><b>Sin desgaste</b><span>Carillas hechas a la medida de cada diente</span></div></div>
+  <div class="whyvis panel reveal"><img src="sindesgaste.webp" alt="Paciente de la Dra. Catalina Beltrán con carillas E-max"><div class="badge"><b>Sin desgaste</b><span>Carillas hechas a la medida de cada diente</span></div></div>
   <div>
     <div class="eyebrow tick reveal">Por qué elegirnos</div>
     <h2 class="reveal" style="margin:16px 0 30px">Cuidamos tu diente,<br><span class="mut">no solo tu sonrisa</span></h2>
@@ -565,8 +574,8 @@ nav{background:rgba(10,10,10,.96);border-bottom:1px solid rgba(255,255,255,.08)}
 <section id="sedes" class="light cream"><div class="wrap">
   <div class="sh reveal"><div class="eyebrow tick">Sedes</div><h2>Dos ciudades,<br><span class="mut">la misma doctora</span></h2><p class="lead">Elige la sede que te quede más cerca y agenda por WhatsApp.</p></div>
   <div class="sedes">
-    <div class="panel sede reveal"><div class="eyebrow">01</div><h3>Medellín · El Poblado</h3><p>El Poblado, Medellín</p><a class="wa-link" data-sede="Medellín" href="#">Agendar aquí →</a></div>
-    <div class="panel sede reveal"><div class="eyebrow">02</div><h3>Bogotá · Santa Bárbara</h3><p>Santa Bárbara, Bogotá</p><a class="wa-link" data-sede="Bogotá" href="#">Agendar aquí →</a></div>
+    <div class="panel sede reveal"><div class="sph"><img src="sede-medellin.webp" alt="El Poblado, Medellín" loading="lazy"></div><div class="eyebrow">01</div><h3>Medellín · El Poblado</h3><p>El Poblado, Medellín</p><a class="wa-link" data-sede="Medellín" href="#">Agendar aquí →</a></div>
+    <div class="panel sede reveal"><div class="sph"><img src="sede-bogota.webp" alt="Bogotá" loading="lazy"></div><div class="eyebrow">02</div><h3>Bogotá · Santa Bárbara</h3><p>Santa Bárbara, Bogotá</p><a class="wa-link" data-sede="Bogotá" href="#">Agendar aquí →</a></div>
   </div>
 </div></section>
 
