@@ -474,9 +474,9 @@ BLANQ_FAQS = [
     ("¿Puedo blanquearme los dientes en casa sin supervisión?", "No es recomendable. Usado de forma inadecuada, el producto puede causar hipersensibilidad y dañar el esmalte; por eso la Dra. Catalina hace una valoración previa y acompaña el proceso antes, durante y después."),
     ("¿Sirve para manchas por medicamentos o de origen genético?", "No. El blanqueamiento no tiene efecto en manchas de origen genético ni en las causadas por medicamentos."),
 ]
-PAGES.append(dict(path=P_BLANQ, lang="es", crumb="Blanqueamiento dental", updated="2026-11-21", parents=[TRAT], schema_type="MedicalWebPage",
-    title="Blanqueamiento dental en Medellín: precio y cuánto dura",
-    desc="Blanqueamiento dental en Medellín con la Dra. Catalina Beltrán: COP 650.000 con limpieza, 2 sesiones el mismo día. Cuántos tonos aclara y cuánto dura.",
+PAGES.append(dict(path=P_BLANQ, lang="es", crumb="Blanqueamiento dental", updated="2026-12-22", parents=[TRAT], schema_type="MedicalWebPage",
+    title="Blanqueamiento dental en Medellín: precio COP 650.000",
+    desc="¿Cuánto vale un blanqueamiento dental en Medellín? COP 650.000 con limpieza y 2 sesiones el mismo día. Valoración gratis por WhatsApp. Qué incluye.",
     h1="Blanqueamiento dental en Medellín",
     lead=("El blanqueamiento dental en consultorio, o aclaramiento dental, aclara el color de tus dientes naturales con supervisión profesional. "
           "El resultado depende del color de base: en los dientes amarillos es muy probable un resultado excelente, en los marrones el cambio es menor y los grisáceos rara vez mejoran. "
@@ -485,6 +485,22 @@ PAGES.append(dict(path=P_BLANQ, lang="es", crumb="Blanqueamiento dental", update
     body=f"""<section><h2>¿Qué es el blanqueamiento dental en consultorio?</h2>
 <p>Es un tratamiento que rompe las manchas del diente en fragmentos más pequeños, de modo que el color se ve más claro. La Dra. Catalina lo llama aclaramiento dental. Se hace con diagnóstico previo y con acompañamiento antes, durante y después.</p>
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/bUBDaLC4lJk?rel=0" title="Blanqueamiento dental en consultorio con la Dra. Catalina Beltrán" width="560" height="315" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div></section>
+<section><h2>¿Cuánto cuesta un blanqueamiento dental en Medellín?</h2>
+<p>El blanqueamiento dental en consultorio con la Dra. Catalina Beltrán cuesta COP 650.000 en diciembre de 2026. Ese valor incluye la limpieza dental previa y las 2 sesiones de aclaramiento, que se hacen el mismo día en El Poblado. La valoración inicial con 3 fotos por WhatsApp es gratis.</p>
+<table><thead><tr><th>Concepto</th><th>Detalle</th></tr></thead><tbody>
+<tr><td>Precio</td><td>COP 650.000</td></tr>
+<tr><td>Incluye</td><td>Limpieza dental y 2 sesiones de aclaramiento</td></tr>
+<tr><td>Tiempo</td><td>Una sola visita: las 2 sesiones se hacen el mismo día</td></tr>
+<tr><td>Valoración previa</td><td>Gratis, con 3 fotos de tu sonrisa por WhatsApp</td></tr>
+<tr><td>Formas de pago</td><td>Efectivo, transferencia o tarjeta</td></tr>
+</tbody></table>
+<p class="muted">Precio vigente en diciembre de 2026. Antes de agendar, la doctora revisa tus fotos y te dice si eres candidato y qué resultado puedes esperar según el color de tus dientes. <a href="{P_PRICE}">Ver los precios de carillas y diseño de sonrisa</a>.</p></section>
+<section><h2>¿Por qué el precio del blanqueamiento cambia tanto de un consultorio a otro?</h2>
+<p>El precio cambia porque cada consultorio incluye cosas distintas en el valor. Al comparar, revisa si el valor incluye la limpieza previa, cuántas sesiones son, si la valoración se cobra aparte y si el tratamiento se hace en el consultorio con supervisión profesional o en casa.</p>
+<ul><li><strong>Limpieza:</strong> en algunos lugares se cobra aparte; aquí está incluida.</li>
+<li><strong>Sesiones:</strong> un precio por una sola sesión no es comparable con uno que incluye dos.</li>
+<li><strong>Valoración:</strong> aquí la primera revisión con fotos es gratis.</li>
+<li><strong>Restauraciones visibles:</strong> el blanqueamiento no aclara coronas, carillas ni otras restauraciones, así que conviene revisarlas en la valoración.</li></ul></section>
 <section><h2>¿Cuántos tonos se aclaran con un blanqueamiento?</h2>
 <p>Depende del color de base de tus dientes. En los dientes amarillos es muy probable un resultado excelente; en los marrones el cambio es algo menos notorio, de uno a uno y medio tonos; y en los grisáceos es muy poco frecuente que mejoren.</p>
 <table><thead><tr><th>Color de base</th><th>Qué esperar</th></tr></thead><tbody>
@@ -508,8 +524,6 @@ PAGES.append(dict(path=P_BLANQ, lang="es", crumb="Blanqueamiento dental", update
 <li>No hacer ningún blanqueamiento por tu cuenta sin supervisión profesional.</li></ul></section>
 <section><h2>¿Blanqueamiento o carillas?</h2>
 <p>El blanqueamiento aclara el color pero no cambia la forma ni el tamaño de los dientes. Si además quieres cambiar la forma, conviene un diseño de sonrisa con <a href="{P_RES}">carillas de resina</a> o <a href="{P_EMAX}">carillas de porcelana E-max</a>; y si vas a hacerte carillas, conviene blanquear antes para elegir el tono final. <a href="{T}">Compara todas las opciones en la guía de diseño de sonrisa</a>.</p></section>
-<section><h2>¿Cuánto cuesta un blanqueamiento dental en Medellín?</h2>
-<p>El blanqueamiento dental con la Dra. Catalina Beltrán cuesta COP 650.000 e incluye la limpieza y las 2 sesiones. Antes de agendar, envía 3 fotos de tu sonrisa por WhatsApp: la doctora revisa si eres candidato y qué resultado puedes esperar. Puedes pagar en efectivo, por transferencia o con tarjeta. <a href="{P_PRICE}">Ver los precios de carillas y diseño de sonrisa</a>.</p></section>
 <section><h2>¿Quién hace el blanqueamiento?</h2>
 <p>La Dra. Catalina Beltrán, odontóloga estética, en su consultorio de El Poblado, Medellín.</p>
 {DOCTOR_ES}</section>""",
