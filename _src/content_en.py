@@ -5,6 +5,7 @@ E_VEN = "/en/veneers-medellin/"
 E_COST = "/en/cost-of-veneers-colombia/"
 E_DRA = "/en/dr-catalina-beltran/"
 E_NP = "/en/no-prep-veneers/"
+E_COMP = "/en/composite-veneers-colombia/"
 
 def wa_en(t): return f"Hi Dr. Catalina 👋 I saw your website ({t}) and I have a question. My name is: "
 
@@ -32,7 +33,7 @@ PAGES.append(dict(path=E_VEN, lang="en", alt="/diseno-de-sonrisa-medellin/", sch
 <li><b>Fly home smiling.</b> Follow-up is by video call.</li></ol></section>
 <section><h2>How much do veneers cost?</h2><p>E-max porcelain USD 380 per tooth · composite USD 145 per tooth · full smile of 20 porcelain veneers USD 5,900, about USD 295 per tooth. The price includes assessment and digital design, a cleaning beforehand and video follow-up. <a href="{E_COST}">Full price details and US comparison</a>.</p></section>
 <section><h2>Porcelain or composite veneers?</h2>
-<p>E-max porcelain lasts longer and keeps its color; composite costs less than half and can be touched up.</p>
+<p>E-max porcelain lasts longer and keeps its color; <a href="{E_COMP}">composite veneers</a> cost less than half and can be touched up.</p>
 <table><thead><tr><th></th><th>Composite</th><th>E-max porcelain</th></tr></thead><tbody>
 <tr><td>Price per tooth</td><td>USD 145</td><td>USD 380</td></tr><tr><td>Color over time</td><td>Can stain</td><td>Keeps its color</td></tr><tr><td>Durability</td><td>5 to 7 years on average, up to 10 with care</td><td>10 to 20 years, or more</td></tr><tr><td>Repairs</td><td>Can be touched up</td><td>The piece is replaced</td></tr></tbody></table></section>
 <section><h2>How long do E-max veneers last?</h2><p>E-max porcelain veneers last 10 to 20 years, or even more with proper care, which makes them the most durable option for a smile makeover. Composite veneers last 5 to 7 years on average and up to 10 with care. Daily care and regular check-ups help them last.</p>
@@ -81,7 +82,7 @@ PAGES.append(dict(path=E_NP, lang="en", alt="/carillas-sin-desgaste/", crumb="No
 <tr><td>Your natural teeth</td><td>Lose a layer of enamel</td><td>Stay underneath the veneer</td></tr>
 </tbody></table></section>
 <section><h2>No-prep veneers in E-max porcelain or composite?</h2>
-<p>Dr. Catalina places no-prep veneers in both materials. E-max porcelain lasts longer and keeps its color; composite costs less. The doctor recommends the material at your assessment, based on your bite, your habits and what you are looking for.</p>
+<p>Dr. Catalina places no-prep veneers in both materials. E-max porcelain lasts longer and keeps its color; <a href="{E_COMP}">composite veneers</a> cost less. The doctor recommends the material at your assessment, based on your bite, your habits and what you are looking for.</p>
 <table><thead><tr><th></th><th>E-max porcelain</th><th>Composite</th></tr></thead><tbody>
 <tr><td>No tooth reduction</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>Durability</td><td>10 to 20 years or more with care</td><td>5 to 7 years on average, up to 10 with care</td></tr>
@@ -105,6 +106,62 @@ PAGES.append(dict(path=E_NP, lang="en", alt="/carillas-sin-desgaste/", crumb="No
 {DOCTOR_EN}</section>""",
     related=[("Veneers in Medellín", E_VEN), ("Cost of veneers in Colombia", E_COST), ("Español", "/carillas-sin-desgaste/")]))
 
+# ---------------- COMPOSITE VENEERS ----------------
+COMP_FAQS = [
+    ("How much do 4 composite veneers cost in Colombia?", "With Dr. Catalina Beltrán in Medellín, 4 composite veneers are USD 580, at USD 145 per tooth. The doctor tells you how many teeth you need after seeing 3 photos of your smile."),
+    ("Can composite veneers be removed later?", "Yes. Composite veneers can be removed with a laser or with a dental handpiece, and you can move to E-max porcelain later."),
+    ("Does Dr. Catalina speak English?", "Yes. Dr. Catalina and her team treat patients in English and Spanish, on WhatsApp and at the office."),
+]
+PAGES.append(dict(path=E_COMP, lang="en", alt="/diseno-de-sonrisa/carillas-de-resina/", crumb="Composite veneers in Colombia", updated="2026-12-23", schema_type="MedicalWebPage",
+    title="Composite Veneers in Colombia: USD 145 per Tooth (2026)",
+    desc="Composite veneers in Medellín, Colombia: USD 145 per tooth with no tooth reduction, lasting 5 to 7 years. Real case, US price comparison and trip length.",
+    h1="Composite veneers in Colombia",
+    lead=("Composite veneers are thin, tooth-colored resin veneers that cover each tooth to change its shape, size and color. "
+          "With Dr. Catalina Beltrán, at her office in El Poblado, Medellín, they cost USD 145 per tooth, are placed with no tooth reduction and are the lower-investment way to get a full smile makeover."),
+    wa=wa_en("composite veneers"), faqs=COMP_FAQS, image="/img/composite-veneers-colombia-after-case-3.webp",
+    body=f"""<section><h2>How much do composite veneers cost in Colombia?</h2>
+<p>With Dr. Catalina Beltrán in Medellín, composite veneers cost USD 145 per tooth in December 2026. The total depends on how many teeth you show when you smile: 6 veneers are USD 870 and 10 are USD 1,450. The doctor confirms your exact number of teeth for free on WhatsApp.</p>
+<table><thead><tr><th>Teeth</th><th>Composite (USD 145 per tooth)</th></tr></thead><tbody>
+<tr><td>4</td><td>USD 580</td></tr><tr><td>6</td><td>USD 870</td></tr><tr><td>8</td><td>USD 1,160</td></tr><tr><td>10</td><td>USD 1,450</td></tr><tr><td>12</td><td>USD 1,740</td></tr></tbody></table>
+<p class="muted">Calculated at the per-tooth price as of December 2026. The price includes assessment and digital design, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p></section>
+<section><h2>A real composite smile design</h2>
+<p>This patient traveled from the United States to Medellín for a composite smile design with Dr. Catalina Beltrán: 12 teeth, 6 upper and 6 lower, published with his permission.</p>
+{ba("caso3", False)}</section>
+<section><h2>How do composite veneer prices compare with the US?</h2>
+<p>A composite veneer costs USD 145 with Dr. Catalina in Medellín, compared with USD 250 to 1,500 per tooth in the US according to MedicineNet. On 10 teeth, that is USD 1,450 in Medellín versus USD 2,500 to 15,000 at published US rates, before flights and hotel.</p>
+<table><thead><tr><th>Teeth</th><th>US (published range)</th><th>Dr. Catalina, Medellín</th></tr></thead><tbody>
+<tr><td>1</td><td>USD 250–1,500</td><td>USD 145</td></tr><tr><td>10</td><td>USD 2,500–15,000</td><td>USD 1,450</td></tr></tbody></table>
+<p class="muted">US range: <a href="https://www.medicinenet.com/how_much_do_teeth_veneers_cost/article.htm" rel="noopener">MedicineNet, “How Much Do Teeth Veneers Cost?”</a>, accessed December 23, 2026. See all prices in the <a href="{E_COST}">cost of veneers in Colombia</a>.</p></section>
+<section><h2>Composite or porcelain veneers: which is better?</h2>
+<p>E-max porcelain lasts longer and keeps its color; composite costs less than half and can be touched up. Porcelain is better if durability matters most. Composite is better for a full makeover with a lower investment, or to try a design before moving to porcelain.</p>
+<table><thead><tr><th></th><th>Composite</th><th>E-max porcelain</th></tr></thead><tbody>
+<tr><td>Price per tooth</td><td>USD 145</td><td>USD 380</td></tr>
+<tr><td>Durability</td><td>5 to 7 years on average, up to 10 with care</td><td>10 to 20 years, or more with care</td></tr>
+<tr><td>Color over time</td><td>Can stain with coffee or wine</td><td>Keeps its color</td></tr>
+<tr><td>If it chips</td><td>Can be touched up</td><td>The piece is replaced</td></tr>
+<tr><td>Tooth reduction</td><td>None</td><td>None</td></tr></tbody></table>
+<p>Both are placed <a href="{E_NP}">with no tooth reduction</a>. For porcelain prices and results, see <a href="{E_VEN}">veneers in Medellín</a>.</p></section>
+<section><h2>What are the pros and cons of composite veneers?</h2>
+<p>The pros of composite veneers are that they cost less than half as much as porcelain, are placed with no tooth reduction and can be touched up. The cons are that they last less, are less resistant than porcelain and can stain with dark drinks, so they need polishing at check-ups.</p>
+<table><thead><tr><th>Pros</th><th>Cons</th></tr></thead><tbody>
+<tr><td>Lower investment: USD 145 per tooth</td><td>Last less: 5 to 7 years, up to 10 with care</td></tr>
+<tr><td>No tooth reduction</td><td>Less resistant than porcelain</td></tr>
+<tr><td>Can be touched up if damaged</td><td>Can stain like natural teeth, with coffee or wine</td></tr>
+<tr><td>Can be removed and replaced with porcelain later</td><td>Need polishing at check-ups</td></tr></tbody></table></section>
+<section><h2>How long does the trip to Medellín take?</h2>
+<p>Composite veneers with Dr. Catalina are done in one trip of at least 4 days to Medellín. Before you travel, you send 3 photos of your smile on WhatsApp, get a free assessment and know your price. X-rays are needed only in very specific cases.</p>
+<ol><li>Send 3 photos of your smile on WhatsApp and get a free assessment.</li>
+<li>The doctor tells you how many teeth to treat and confirms your price.</li>
+<li>Travel to Medellín for at least 4 days; the office is in El Poblado.</li>
+<li>Your first follow-up after you fly home is by video call.</li></ol></section>
+<section><h2>How do you care for composite veneers?</h2>
+<p>Composite veneers are cared for like natural teeth, with polishing at the check-ups the doctor recommends:</p>
+<ul><li>Brush and floss every day.</li><li>Have them polished at your check-ups.</li><li>Go easy on coffee and wine.</li><li>Do not bite hard objects.</li></ul></section>
+<section><h2>Who places your veneers?</h2>
+<p><a href="{E_DRA}">Dr. Catalina Beltrán</a>, a cosmetic dentist with 15 years of experience, places every veneer herself at her office in El Poblado, Medellín, and treats patients in English and Spanish.</p>
+{DOCTOR_EN}</section>""",
+    related=[("Veneers in Medellín", E_VEN), ("Cost of veneers in Colombia", E_COST), ("Español", "/diseno-de-sonrisa/carillas-de-resina/")]))
+
 COST_FAQS = [
     ("How much is 20 veneers in Colombia?", "With Dr. Catalina Beltrán in Medellín, a full smile of 20 E-max porcelain veneers is USD 5,900, about USD 295 per tooth. Bought one by one, 20 veneers would be USD 7,600."),
     ("Is it cheaper to get veneers in Colombia?", "Yes. Published US ranges are USD 925–2,500 per porcelain veneer (MedicineNet); in Medellín with Dr. Catalina, E-max porcelain veneers are USD 380 each."),
@@ -126,7 +183,7 @@ PAGES.append(dict(path=E_COST, lang="en", alt="/precio-diseno-de-sonrisa-colombi
 <tr><td>Porcelain veneer</td><td>USD 925–2,500</td><td>USD 380</td></tr><tr><td>Composite veneer</td><td>USD 250–1,500</td><td>USD 145</td></tr></tbody></table>
 <p class="muted">US ranges: <a href="https://www.medicinenet.com/how_much_do_teeth_veneers_cost/article.htm" rel="noopener">MedicineNet, “How Much Do Teeth Veneers Cost?”</a>, accessed {fecha_en(UPDATED)}.</p></section>
 <section><h2>What's included?</h2><p>The price includes assessment and digital design, <a href="{E_NP}">veneers with no tooth reduction</a>, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p>{INCLUDES_EN}<p>We recommend the Ibis Medellín, 300 m from the office.</p></section>
-<section><h2>How long does the trip take?</h2><p>One trip of at least 4 days. <a href="{E_VEN}">See how the process works</a>.</p></section>""",
+<section><h2>How long does the trip take?</h2><p>One trip of at least 4 days. <a href="{E_VEN}">See how the process works</a>, or see the full price table for <a href="{E_COMP}">composite veneers in Colombia</a>.</p></section>""",
     related=[("Veneers in Medellín", E_VEN), ("About Dr. Catalina", E_DRA), ("Español", "/precio-diseno-de-sonrisa-colombia/")]))
 
 PAGES.append(dict(path=E_DRA, lang="en", alt="/dra-catalina-beltran/", crumb="Dr. Catalina Beltrán", schema_type="ProfilePage", byline=False,

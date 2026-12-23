@@ -273,7 +273,7 @@ RES_FAQS = [
     ("¿Las carillas de resina se manchan?", "Pueden pigmentarse con los años, sobre todo con bebidas oscuras como el café o el vino. Un pulido en el control ayuda a mantener el brillo."),
     ("¿Se pueden cambiar después a porcelana?", "Sí. Muchas personas empiezan con resina y luego pasan a porcelana E-max. La doctora te dice cuándo conviene."),
 ]
-PAGES.append(dict(path=P_RES, lang="es", crumb="Carillas de resina", updated="2026-12-17", og="/img/og-diseno-de-sonrisa-en-resina-caso-3.jpg", og_alt="Sonrisa después del diseño de sonrisa en resina en 12 dientes con la Dra. Catalina Beltrán en Medellín", image_obj=("/img/diseno-de-sonrisa-en-resina-despues-caso-3-910.webp", 910, 556, "Diseño de sonrisa en resina en 12 dientes de un paciente de Estados Unidos, hecho por la Dra. Catalina Beltrán en Medellín"), parents=[TRAT], schema_type="MedicalWebPage",
+PAGES.append(dict(path=P_RES, lang="es", alt="/en/composite-veneers-colombia/", crumb="Carillas de resina", updated="2026-12-17", og="/img/og-diseno-de-sonrisa-en-resina-caso-3.jpg", og_alt="Sonrisa después del diseño de sonrisa en resina en 12 dientes con la Dra. Catalina Beltrán en Medellín", image_obj=("/img/diseno-de-sonrisa-en-resina-despues-caso-3-910.webp", 910, 556, "Diseño de sonrisa en resina en 12 dientes de un paciente de Estados Unidos, hecho por la Dra. Catalina Beltrán en Medellín"), parents=[TRAT], schema_type="MedicalWebPage",
     title="Diseño de sonrisa en resina: precio, duración y desventajas",
     desc="Diseño de sonrisa en resina en Medellín: USD 145 por diente y dura de 5 a 7 años. Ventajas, desventajas y diferencias con la porcelana E-max.",
     h1="Carillas de resina",
