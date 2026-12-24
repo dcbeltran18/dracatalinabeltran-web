@@ -69,7 +69,14 @@ PAGES.append(dict(path=P_MED, lang="es", alt="/en/veneers-medellin/", crumb="Dis
     body=f"""<section><p>Este paciente viajó desde Estados Unidos a Medellín para su diseño de sonrisa con la Dra. Catalina. El video lo muestra en el consultorio de El Poblado, al terminar el tratamiento, cuando se mira por primera vez.</p>
 {VIDEO_ES}</section>
 <section><h2>¿Cuánto cuesta un diseño de sonrisa en Medellín?</h2>
-<p>Con la Dra. Catalina, una sonrisa completa de 20 carillas de porcelana E-max cuesta USD 5.900 (USD 295 por diente) y una sonrisa superior de 10 carillas, USD 3.800. En resina, cada diente cuesta USD 145. El precio incluye valoración y diseño digital, limpieza previa y control por videollamada. <a href="{P_PRICE}">Ver todos los precios</a>.</p></section>
+<p>Con la Dra. Catalina Beltrán en Medellín, el precio depende del tratamiento: el microdiseño cuesta en promedio USD 40 por diente, las carillas de resina USD 145 por diente y las de porcelana E-max USD 380 por diente. Una sonrisa completa de 20 carillas E-max cuesta USD 5.900, unos USD 295 por diente.</p>
+<table><thead><tr><th>Tratamiento</th><th>Precio de referencia</th><th>Para qué sirve</th></tr></thead><tbody>
+<tr><td><a href="{P_MICRO}">Microdiseño</a></td><td>En promedio USD 40 por diente, mínimo 12 dientes</td><td>Mejorar solo los bordes de los dientes</td></tr>
+<tr><td><a href="{P_RES}">Carillas de resina</a></td><td>USD 145 por diente</td><td>Cambio completo de forma, tamaño y color con menor inversión</td></tr>
+<tr><td><a href="{P_EMAX}">Carillas de porcelana E-max</a></td><td>USD 380 por diente · 10 carillas USD 3.800 · 20 carillas USD 5.900</td><td>Cambio completo, el resultado más duradero</td></tr>
+</tbody></table>
+<p>El precio incluye valoración y diseño digital, limpieza previa y control por videollamada; no incluye vuelos ni hotel. Si vives en Colombia, pide tu precio en pesos por WhatsApp. El número exacto de dientes lo define la doctora al ver 3 fotos de tu sonrisa. <a href="{P_PRICE}">Ver todos los precios</a>.</p>
+<p class="muted">Precios vigentes en diciembre de 2026.</p></section>
 <section><h2>¿Qué opciones de diseño de sonrisa hay en Medellín?</h2>
 <p>Las dos formas de hacer un diseño completo son las <a href="{P_EMAX}">carillas de porcelana E-max</a>, más duraderas, y las <a href="{P_RES}">carillas de resina</a>, de menor inversión. Si solo quieres mejorar los bordes de tus dientes, el <a href="{P_MICRO}">microdiseño</a> es más rápido y de menor inversión; para aclarar el color, <a href="{T}">compara las opciones en la guía de diseño de sonrisa</a>.</p></section>
 <section><h2>¿Cómo es el proceso en el consultorio?</h2>
@@ -666,7 +673,7 @@ PAGES.append(dict(path="/privacidad/", lang="es", crumb="Privacidad", byline=Fal
 # Imagen para compartir (og:image) y foto principal de cada página (la convierte en ImageObject build.py)
 OG_ES = {
     "/": dict(image="/img/diseno-de-sonrisa-medellin-despues-caso-1.webp"),
-    P_MED: dict(updated="2026-11-24", og="/img/og-diseno-de-sonrisa-medellin.jpg",
+    P_MED: dict(updated="2026-12-24", og="/img/og-diseno-de-sonrisa-medellin.jpg",
                 og_alt="Antes y después de carillas de porcelana E-max sin desgaste con la Dra. Catalina Beltrán en El Poblado, Medellín",
                 image_caption="Paciente de Estados Unidos se ve por primera vez después de su diseño de sonrisa en Medellín"),
     T: dict(updated="2026-12-18", og="/img/og-que-es-diseno-de-sonrisa.jpg", image="/img/que-es-diseno-de-sonrisa-despues.webp",
