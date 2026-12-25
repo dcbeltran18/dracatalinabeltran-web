@@ -6,6 +6,7 @@ E_COST = "/en/cost-of-veneers-colombia/"
 E_DRA = "/en/dr-catalina-beltran/"
 E_NP = "/en/no-prep-veneers/"
 E_COMP = "/en/composite-veneers-colombia/"
+E_WHITE = "/en/teeth-whitening-medellin/"
 
 def wa_en(t): return f"Hi Dr. Catalina 👋 I saw your website ({t}) and I have a question. My name is: "
 
@@ -31,7 +32,7 @@ PAGES.append(dict(path=E_VEN, lang="en", alt="/diseno-de-sonrisa-medellin/", sch
 <li><b>Get your assessment and fixed price.</b> The doctor tells you which option fits and how many teeth to treat. By video call if you prefer.</li>
 <li><b>Travel once.</b> Your design is planned before any work starts. Plan at least 4 days in Medellín.</li>
 <li><b>Fly home smiling.</b> Follow-up is by video call.</li></ol></section>
-<section><h2>How much do veneers cost?</h2><p>E-max porcelain USD 380 per tooth · composite USD 145 per tooth · full smile of 20 porcelain veneers USD 5,900, about USD 295 per tooth. The price includes assessment and digital design, a cleaning beforehand and video follow-up. <a href="{E_COST}">Full price details and US comparison</a>.</p></section>
+<section><h2>How much do veneers cost?</h2><p>E-max porcelain USD 380 per tooth · composite USD 145 per tooth · full smile of 20 porcelain veneers USD 5,900, about USD 295 per tooth. The price includes assessment and digital design, a cleaning beforehand and video follow-up. <a href="{E_COST}">Full price details and US comparison</a>.</p><p>If you only want a lighter color, <a href="{E_WHITE}">teeth whitening in Medellín</a> is COP 650,000 in one visit, cleaning included.</p></section>
 <section><h2>Porcelain or composite veneers?</h2>
 <p>E-max porcelain lasts longer and keeps its color; <a href="{E_COMP}">composite veneers</a> cost less than half and can be touched up.</p>
 <table><thead><tr><th></th><th>Composite</th><th>E-max porcelain</th></tr></thead><tbody>
@@ -156,11 +157,78 @@ PAGES.append(dict(path=E_COMP, lang="en", alt="/diseno-de-sonrisa/carillas-de-re
 <li>Your first follow-up after you fly home is by video call.</li></ol></section>
 <section><h2>How do you care for composite veneers?</h2>
 <p>Composite veneers are cared for like natural teeth, with polishing at the check-ups the doctor recommends:</p>
-<ul><li>Brush and floss every day.</li><li>Have them polished at your check-ups.</li><li>Go easy on coffee and wine.</li><li>Do not bite hard objects.</li></ul></section>
+<ul><li>Brush and floss every day.</li><li>Have them polished at your check-ups.</li><li>Go easy on coffee and wine.</li><li>Do not bite hard objects.</li></ul>
+<p>Whitening does not lighten composite, so if you want whiter teeth, the best time for <a href="{E_WHITE}">teeth whitening in Medellín</a> is before your veneers, to choose the final shade.</p></section>
 <section><h2>Who places your veneers?</h2>
 <p><a href="{E_DRA}">Dr. Catalina Beltrán</a>, a cosmetic dentist with 15 years of experience, places every veneer herself at her office in El Poblado, Medellín, and treats patients in English and Spanish.</p>
 {DOCTOR_EN}</section>""",
     related=[("Veneers in Medellín", E_VEN), ("Cost of veneers in Colombia", E_COST), ("Español", "/diseno-de-sonrisa/carillas-de-resina/")]))
+
+# ---------------- TEETH WHITENING ----------------
+WHITE_FAQS = [
+    ("Can I whiten my teeth at home without supervision?", "It is not recommended. Used the wrong way, whitening products can cause sensitivity and damage the enamel. That is why Dr. Catalina assesses you first and follows the process before, during and after."),
+    ("Does whitening remove stains caused by medication?", "No. Whitening has no effect on stains caused by medication or on stains of genetic origin."),
+    ("Does Dr. Catalina speak English?", "Yes. Dr. Catalina and her team treat patients in English and Spanish, on WhatsApp and at the office in El Poblado."),
+]
+PAGES.append(dict(path=E_WHITE, lang="en", alt="/blanqueamiento-dental-medellin/", crumb="Teeth whitening in Medellín", updated="2026-12-25", schema_type="MedicalWebPage",
+    title="Teeth Whitening in Medellín: COP 650,000 in One Visit",
+    desc="In-office teeth whitening in El Poblado, Medellín: COP 650,000 with a cleaning and 2 sessions the same day. Free photo assessment on WhatsApp.",
+    h1="Teeth whitening in Medellín",
+    lead=("In-office teeth whitening lightens the color of your natural teeth under professional supervision. "
+          "With Dr. Catalina Beltrán, at her office in El Poblado, Medellín, it costs COP 650,000, includes a dental cleaning and is done in 2 sessions on the same day, so it fits into a short stay in the city."),
+    wa=wa_en("teeth whitening"), faqs=WHITE_FAQS,
+    body=f"""<section><h2>How much does teeth whitening cost in Medellín?</h2>
+<p>In-office teeth whitening with Dr. Catalina Beltrán costs COP 650,000 in December 2026. The price includes a dental cleaning beforehand and 2 whitening sessions, both done on the same day at the office in El Poblado. The first assessment, with 3 photos of your smile on WhatsApp, is free.</p>
+<table><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Price</td><td>COP 650,000</td></tr>
+<tr><td>Includes</td><td>Dental cleaning and 2 whitening sessions</td></tr>
+<tr><td>Time</td><td>One visit: both sessions are done the same day</td></tr>
+<tr><td>Assessment</td><td>Free, with 3 photos of your smile on WhatsApp</td></tr>
+<tr><td>Payment</td><td>Cash, bank transfer or card</td></tr>
+</tbody></table>
+<p class="muted">Price as of December 2026, in Colombian pesos. If you would like the amount in US dollars, ask on WhatsApp.</p></section>
+<section><h2>Can I get my teeth whitened while visiting Medellín?</h2>
+<p>Yes. The treatment takes a single visit, because the cleaning and both whitening sessions are done on the same day. Send 3 photos of your smile on WhatsApp before your trip or as soon as you arrive: the doctor tells you if you are a candidate and what result to expect, and you book your visit.</p>
+<ol><li>Send 3 photos of your smile on WhatsApp for a free assessment.</li>
+<li>The doctor confirms whether whitening suits you and what result to expect.</li>
+<li>Come to the office in El Poblado for the cleaning and the 2 sessions, all in one day.</li></ol>
+<p>The office is at {ADDRESS}, open Monday to Friday from 7:00 to 21:00, Saturday from 7:00 to 17:30 and Sunday from 7:00 to 14:00.</p></section>
+<section><h2>Why do teeth whitening prices vary so much between clinics?</h2>
+<p>Prices vary because each clinic includes different things. When you compare, check whether the price includes the cleaning, how many sessions it covers, whether the assessment is charged separately and whether the whitening is done at the office under supervision or at home.</p>
+<ul><li><strong>Cleaning:</strong> some clinics charge it separately; here it is included.</li>
+<li><strong>Sessions:</strong> a price for one session is not comparable with one that includes two.</li>
+<li><strong>Assessment:</strong> here the first review with photos is free.</li>
+<li><strong>Visible restorations:</strong> whitening does not lighten crowns, veneers or fillings, so it is worth checking them at the assessment.</li></ul></section>
+<section><h2>How does in-office teeth whitening work?</h2>
+<p>Whitening breaks the stains in the tooth into smaller fragments, so the color looks lighter. Dr. Catalina first confirms you are a candidate, then does a dental cleaning and the 2 whitening sessions, using desensitizing products before, during and after the treatment.</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/bUBDaLC4lJk?rel=0" title="In-office teeth whitening with Dr. Catalina Beltrán" width="560" height="315" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div></section>
+<section><h2>How many shades whiter will my teeth get?</h2>
+<p>It depends on the base color of your teeth. Yellow teeth are very likely to get an excellent result; brown teeth change a little less, by one to one and a half shades; and gray teeth rarely improve. The doctor tells you what to expect after seeing your photos.</p>
+<table><thead><tr><th>Base color</th><th>What to expect</th></tr></thead><tbody>
+<tr><td>Yellow</td><td>An excellent result is very likely</td></tr>
+<tr><td>Brown</td><td>A smaller change: one to one and a half shades</td></tr>
+<tr><td>Gray</td><td>Improvement is very rare</td></tr>
+<tr><td>Genetic or medication stains</td><td>Whitening has no effect</td></tr>
+</tbody></table></section>
+<section><h2>How long does teeth whitening last?</h2>
+<p>The result of teeth whitening lasts between 1 and 3 years on average. It is not a permanent treatment: how long it holds depends on your habits, especially how often you have dark drinks. Following the aftercare indications below, and avoiding whitening on your own, helps the result last longer.</p></section>
+<section><h2>Does teeth whitening cause sensitivity?</h2>
+<p>It can. Used the wrong way, the product can cause sensitivity and damage the enamel, which is why desensitizing products are used before, during and after the treatment. In some cases sensitivity means the whitening has to be stopped, although in certain situations it can be treated.</p></section>
+<section><h2>Who can get teeth whitening?</h2>
+<p>Not everyone is a candidate, so there is always an assessment first. Whitening only works on natural teeth with no other materials on them: it does not change the color of crowns, veneers or other restorations, and it has no effect on genetic or medication stains.</p></section>
+<section><h2>What should I avoid after teeth whitening?</h2>
+<p>After whitening, avoid dark drinks and any food that causes you sensitivity, and keep using the desensitizer the doctor recommends. The result lasts 1 to 3 years on average and depends on your habits, so these are the indications Dr. Catalina gives her patients after the treatment:</p>
+<ul><li>No dark drinks.</li>
+<li>Avoid food that causes sensitivity right after the procedure.</li>
+<li>Keep using the desensitizer the doctor recommends.</li>
+<li>Do not whiten on your own without professional supervision.</li></ul></section>
+<section><h2>Teeth whitening or veneers?</h2>
+<p>Whitening lightens the color but does not change the shape or size of your teeth. If you also want to change the shape, a smile design with <a href="{E_COMP}">composite veneers</a> or <a href="{E_VEN}">E-max porcelain veneers</a> is the better fit, and if you are getting veneers, it helps to whiten first so you can choose the final shade.</p>
+<p>Dr. Catalina places veneers <a href="{E_NP}">with no tooth reduction</a>. See the <a href="{E_COST}">cost of veneers in Colombia</a> to compare.</p></section>
+<section><h2>Who does the whitening?</h2>
+<p><a href="{E_DRA}">Dr. Catalina Beltrán</a>, a cosmetic dentist with 15 years of experience, licensed in Colombia since 2011, does the whitening herself at her office in El Poblado, Medellín. She reviews your photos personally, treats patients in English and Spanish, and tells you what result to expect before you book.</p>
+{DOCTOR_EN}</section>""",
+    related=[("Veneers in Medellín", E_VEN), ("Cost of veneers in Colombia", E_COST), ("Español", "/blanqueamiento-dental-medellin/")]))
 
 COST_FAQS = [
     ("How much is 20 veneers in Colombia?", "With Dr. Catalina Beltrán in Medellín, a full smile of 20 E-max porcelain veneers is USD 5,900, about USD 295 per tooth. Bought one by one, 20 veneers would be USD 7,600."),
@@ -183,7 +251,7 @@ PAGES.append(dict(path=E_COST, lang="en", alt="/precio-diseno-de-sonrisa-colombi
 <tr><td>Porcelain veneer</td><td>USD 925–2,500</td><td>USD 380</td></tr><tr><td>Composite veneer</td><td>USD 250–1,500</td><td>USD 145</td></tr></tbody></table>
 <p class="muted">US ranges: <a href="https://www.medicinenet.com/how_much_do_teeth_veneers_cost/article.htm" rel="noopener">MedicineNet, “How Much Do Teeth Veneers Cost?”</a>, accessed {fecha_en(UPDATED)}.</p></section>
 <section><h2>What's included?</h2><p>The price includes assessment and digital design, <a href="{E_NP}">veneers with no tooth reduction</a>, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p>{INCLUDES_EN}<p>We recommend the Ibis Medellín, 300 m from the office.</p></section>
-<section><h2>How long does the trip take?</h2><p>One trip of at least 4 days. <a href="{E_VEN}">See how the process works</a>, or see the full price table for <a href="{E_COMP}">composite veneers in Colombia</a>.</p></section>""",
+<section><h2>How long does the trip take?</h2><p>One trip of at least 4 days. <a href="{E_VEN}">See how the process works</a>, or see the full price table for <a href="{E_COMP}">composite veneers in Colombia</a>.</p><p>Only want a lighter color? <a href="{E_WHITE}">Teeth whitening in Medellín</a> costs COP 650,000 with a cleaning included and takes one visit.</p></section>""",
     related=[("Veneers in Medellín", E_VEN), ("About Dr. Catalina", E_DRA), ("Español", "/precio-diseno-de-sonrisa-colombia/")]))
 
 PAGES.append(dict(path=E_DRA, lang="en", alt="/dra-catalina-beltran/", crumb="Dr. Catalina Beltrán", schema_type="ProfilePage", byline=False,

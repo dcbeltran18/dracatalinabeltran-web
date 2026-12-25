@@ -481,7 +481,7 @@ BLANQ_FAQS = [
     ("¿Puedo blanquearme los dientes en casa sin supervisión?", "No es recomendable. Usado de forma inadecuada, el producto puede causar hipersensibilidad y dañar el esmalte; por eso la Dra. Catalina hace una valoración previa y acompaña el proceso antes, durante y después."),
     ("¿Sirve para manchas por medicamentos o de origen genético?", "No. El blanqueamiento no tiene efecto en manchas de origen genético ni en las causadas por medicamentos."),
 ]
-PAGES.append(dict(path=P_BLANQ, lang="es", crumb="Blanqueamiento dental", updated="2026-12-22", parents=[TRAT], schema_type="MedicalWebPage",
+PAGES.append(dict(path=P_BLANQ, lang="es", alt="/en/teeth-whitening-medellin/", crumb="Blanqueamiento dental", updated="2026-12-22", parents=[TRAT], schema_type="MedicalWebPage",
     title="Blanqueamiento dental en Medellín: precio COP 650.000",
     desc="¿Cuánto vale un blanqueamiento dental en Medellín? COP 650.000 con limpieza y 2 sesiones el mismo día. Valoración gratis por WhatsApp. Qué incluye.",
     h1="Blanqueamiento dental en Medellín",
