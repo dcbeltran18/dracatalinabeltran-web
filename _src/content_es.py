@@ -279,22 +279,32 @@ PAGES.append(dict(path=P_EMAX, lang="es", crumb="Carillas de porcelana E-max", p
 RES_FAQS = [
     ("¿Las carillas de resina se manchan?", "Pueden pigmentarse con los años, sobre todo con bebidas oscuras como el café o el vino. Un pulido en el control ayuda a mantener el brillo."),
     ("¿Se pueden cambiar después a porcelana?", "Sí. Muchas personas empiezan con resina y luego pasan a porcelana E-max. La doctora te dice cuándo conviene."),
+    ("¿Las carillas de resina dañan los dientes?", "No. Se colocan sin desgaste, así que tu diente se conserva debajo. Lo que puede dañarlo es la caries por mala higiene alrededor de la carilla; con higiene diaria y controles, el diente se mantiene sano."),
 ]
-PAGES.append(dict(path=P_RES, lang="es", alt="/en/composite-veneers-colombia/", crumb="Carillas de resina", updated="2026-12-17", og="/img/og-diseno-de-sonrisa-en-resina-caso-3.jpg", og_alt="Sonrisa después del diseño de sonrisa en resina en 12 dientes con la Dra. Catalina Beltrán en Medellín", image_obj=("/img/diseno-de-sonrisa-en-resina-despues-caso-3-910.webp", 910, 556, "Diseño de sonrisa en resina en 12 dientes de un paciente de Estados Unidos, hecho por la Dra. Catalina Beltrán en Medellín"), parents=[TRAT], schema_type="MedicalWebPage",
-    title="Diseño de sonrisa en resina: precio, duración y desventajas",
-    desc="Diseño de sonrisa en resina en Medellín: USD 145 por diente y dura de 5 a 7 años. Ventajas, desventajas y diferencias con la porcelana E-max.",
+PAGES.append(dict(path=P_RES, lang="es", alt="/en/composite-veneers-colombia/", crumb="Carillas de resina", updated="2026-12-26", og="/img/og-diseno-de-sonrisa-en-resina-caso-3.jpg", og_alt="Sonrisa después del diseño de sonrisa en resina en 12 dientes con la Dra. Catalina Beltrán en Medellín", image_obj=("/img/diseno-de-sonrisa-en-resina-despues-caso-3-910.webp", 910, 556, "Diseño de sonrisa en resina en 12 dientes de un paciente de Estados Unidos, hecho por la Dra. Catalina Beltrán en Medellín"), parents=[TRAT], schema_type="MedicalWebPage",
+    title="Carillas de resina: precio, duración y desventajas",
+    desc="Carillas y diseño de sonrisa en resina en Medellín: USD 145 por diente, sin desgaste, de 5 a 7 años. Resina o porcelana E-max: cuál elegir según tu caso.",
     h1="Carillas de resina",
     lead=("Las carillas de resina, con las que se hace el diseño de sonrisa en resina, son láminas ultradelgadas del color del diente que cubren cada pieza completa para cambiar su forma, tamaño y color. Las fabrica un laboratorio con equipos CNC a partir de un escáner 3D de tu boca. "
           f"Con la Dra. Catalina Beltrán en <a href='{P_MED}'>Medellín</a> cuestan USD 145 por diente, sin desgaste dental, y son la opción de menor inversión para hacer un diseño de sonrisa completo."),
     wa=wa("carillas de resina"), faqs=RES_FAQS,
     body=f"""<section><h2>Un caso real en resina</h2><p>Este paciente viajó desde Estados Unidos para su diseño de sonrisa en resina con la Dra. Catalina Beltrán: 12 dientes, 6 superiores y 6 inferiores.</p>{ba_slider("caso3")}<p><a href="{P_BA}">Ver todos los casos de antes y después</a></p></section>
 <section><h2>¿Cuánto cuesta un diseño de sonrisa en resina?</h2>
-<p>El diseño de sonrisa en resina cuesta USD 145 por diente con la Dra. Catalina Beltrán en Medellín. El total depende de cuántos dientes necesitas; la doctora te lo confirma gratis por WhatsApp. <a href="{P_PRICE}">Ver todos los precios</a>.</p></section>
+<p>El diseño de sonrisa en resina cuesta USD 145 por diente con la Dra. Catalina Beltrán en Medellín: 6 carillas son USD 870 y 10 son USD 1.450. El total depende de cuántos dientes necesitas; la doctora te lo confirma gratis por WhatsApp. Si vives en Colombia, pide tu precio en pesos. <a href="{P_PRICE}">Ver todos los precios</a>.</p></section>
 <section><h2>¿Qué es mejor, resina o porcelana?</h2>
 <p>La porcelana E-max dura más (entre 10 y 20 años, e incluso más con buen mantenimiento) y conserva su color; la resina cuesta menos de la mitad y se puede retocar. Si buscas el resultado más duradero, conviene porcelana; si quieres un cambio completo con menor inversión, o probar un diseño, conviene resina.</p>
 <table><thead><tr><th></th><th>Resina</th><th><a href="{P_EMAX}">Porcelana E-max</a></th></tr></thead><tbody>
 <tr><td>Precio por diente</td><td>USD 145</td><td>USD 380</td></tr><tr><td>Color con los años</td><td>Puede pigmentarse</td><td>Lo conserva</td></tr>
-<tr><td>Duración</td><td>De 5 a 7 años en promedio, hasta 10 con mantenimiento</td><td>Entre 10 y 20 años, o más</td></tr><tr><td>Si se daña</td><td>Se puede retocar</td><td>Se reemplaza la pieza</td></tr></tbody></table></section>
+<tr><td>Duración</td><td>De 5 a 7 años en promedio, hasta 10 con mantenimiento</td><td>Entre 10 y 20 años, o más</td></tr><tr><td>Si se daña</td><td>Se puede retocar</td><td>Se reemplaza la pieza</td></tr>
+<tr><td>Aspecto de cerca</td><td>Estético; con los años puede perder brillo y pigmentarse</td><td>Deja pasar la luz de forma parecida al esmalte</td></tr>
+<tr><td>Desgaste dental</td><td>Ninguno</td><td>Ninguno</td></tr></tbody></table>
+<p>Con la Dra. Catalina, las dos se colocan <a href="{P_SD}">sin desgaste dental</a>, así que la elección no depende de cuánto diente se conserva sino de la duración, el color y la inversión.</p></section>
+<section><h2>¿Resina o porcelana: cuál elegir según tu caso?</h2>
+<p>Elige porcelana E-max si lo que más te importa es la duración y que el color no cambie, por ejemplo si tomas café o vino a diario. Elige resina si quieres un diseño de sonrisa completo con menor inversión, o probar un diseño antes de pasar a porcelana. Si solo quieres mejorar los bordes de tus dientes, basta un microdiseño.</p>
+<ul><li><strong>Porcelana E-max (USD 380 por diente):</strong> dura de 10 a 20 años o más y conserva su color.</li>
+<li><strong>Resina (USD 145 por diente):</strong> cuesta menos de la mitad, se puede retocar y se puede cambiar después a porcelana.</li>
+<li><strong><a href="{P_MICRO}">Microdiseño</a> (en promedio USD 40 por diente):</strong> solo trabaja los bordes de los dientes y se hace en una cita.</li></ul>
+<p>La doctora te recomienda el material en la valoración gratis por WhatsApp, después de ver 3 fotos de tu sonrisa.</p></section>
 <section><h2>¿Cuáles son las ventajas y desventajas del diseño de sonrisa en resina?</h2>
 <p>Las ventajas de la resina son que cuesta menos de la mitad que la porcelana, se coloca sin desgaste y se puede retocar. Sus desventajas son que dura menos, es menos resistente y puede pigmentarse con bebidas oscuras, por lo que necesita pulidos en los controles.</p>
 <table><thead><tr><th>Ventajas</th><th>Desventajas</th></tr></thead><tbody>
@@ -303,6 +313,8 @@ PAGES.append(dict(path=P_RES, lang="es", alt="/en/composite-veneers-colombia/", 
 <tr><td>Si se daña, se puede retocar</td><td>Se pigmenta como el diente natural, con café o vino</td></tr>
 <tr><td>Se puede retirar con láser o con pieza de mano, y pasar después a porcelana</td><td>Necesita pulidos en los controles</td></tr></tbody></table>
 <p>Si para ti pesa más la duración que el precio, revisa las <a href="{P_EMAX}">carillas de porcelana E-max</a>.</p></section>
+<section><h2>¿Cómo quedan los dientes si se quitan las carillas de resina?</h2>
+<p>Quedan como estaban antes del tratamiento, porque la Dra. Catalina coloca las carillas de resina sin desgastar tus dientes: el diente natural se conserva debajo. Las carillas de resina se pueden retirar con láser o con pieza de mano, y después puedes dejar tus dientes así o pasar a carillas de porcelana E-max.</p></section>
 <section><h2>¿Cuánto dura un diseño de sonrisa en resina?</h2>
 <p>Un diseño de sonrisa en resina dura en promedio de 5 a 7 años y, con un buen mantenimiento, puede llegar hasta los 10 años. Dura menos que la porcelana y con los años puede necesitar pulido o retoques. La duración depende sobre todo de la higiene, los controles y hábitos como el café o el cigarrillo. La doctora te dice qué esperar en tu caso.</p></section>
 <section><h2>¿Para quién es el diseño de sonrisa en resina?</h2><p>El diseño de sonrisa en resina es para quien quiere un cambio completo con menor inversión, o quiere probar un diseño antes de pasar a porcelana. Si solo quieres mejorar los bordes de tus dientes, el <a href="{P_MICRO}">microdiseño</a> cuesta menos porque no cubre el diente completo.</p></section>
