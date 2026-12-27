@@ -34,7 +34,7 @@ DENTIST_SCHEMA = {
         {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "07:00", "closes": "14:00"},
     ],
     "areaServed": {"@type": "City", "name": "Medellín"},
-    "priceRange": "USD 145 – USD 5.900", "currenciesAccepted": "USD, COP", "paymentAccepted": "Efectivo, transferencia, tarjeta",
+    "priceRange": "USD 40 – USD 5.900", "currenciesAccepted": "USD, COP", "paymentAccepted": "Efectivo, transferencia, tarjeta",
     "knowsLanguage": ["es", "en"],
     "employee": {"@id": ID_PERSON}, "founder": {"@id": ID_PERSON},
     "sameAs": [INSTAGRAM, FACEBOOK, GBP_MAP],
@@ -43,6 +43,8 @@ DENTIST_SCHEMA = {
         {"@type": "Offer", "name": "Carilla de resina (por diente)", "price": "145", "priceCurrency": "USD"},
         {"@type": "Offer", "name": "10 carillas de porcelana E-max", "price": "3800", "priceCurrency": "USD"},
         {"@type": "Offer", "name": "Sonrisa completa: 20 carillas de porcelana E-max", "price": "5900", "priceCurrency": "USD"},
+        {"@type": "Offer", "name": "Microdiseño de sonrisa (promedio por diente)", "price": "40", "priceCurrency": "USD"},
+        {"@type": "Offer", "name": "Blanqueamiento dental en consultorio", "price": "650000", "priceCurrency": "COP"},
     ],
 }
 PERSON_SCHEMA = {

@@ -101,7 +101,8 @@ PAGES.append(dict(path=E_NP, lang="en", alt="/carillas-sin-desgaste/", crumb="No
 <li>The doctor designs your smile digitally and gives you a fixed price.</li>
 <li>At the office in El Poblado, Medellín, your mouth is scanned in 3D and the lab makes your veneers to measure. Plan one trip of at least 4 days.</li>
 <li>The doctor bonds the veneers onto your teeth, without drilling them.</li>
-<li>Your first follow-up is by video call.</li></ol></section>
+<li>Your first follow-up is by video call.</li></ol>
+<p>If you only want whiter teeth, <a href="{E_WHITE}">teeth whitening in Medellín</a> may be enough.</p></section>
 <section><h2>Who places the veneers?</h2>
 <p><a href="{E_DRA}">Dr. Catalina Beltrán</a>, a cosmetic dentist with 15 years of experience, places every veneer herself at her office in El Poblado and treats patients in English and Spanish.</p>
 {DOCTOR_EN}</section>""",
@@ -250,7 +251,7 @@ PAGES.append(dict(path=E_COST, lang="en", alt="/precio-diseno-de-sonrisa-colombi
 <table><thead><tr><th>Treatment</th><th>US (published range)</th><th>Dr. Catalina, Medellín</th></tr></thead><tbody>
 <tr><td>Porcelain veneer</td><td>USD 925–2,500</td><td>USD 380</td></tr><tr><td>Composite veneer</td><td>USD 250–1,500</td><td>USD 145</td></tr></tbody></table>
 <p class="muted">US ranges: <a href="https://www.medicinenet.com/how_much_do_teeth_veneers_cost/article.htm" rel="noopener">MedicineNet, “How Much Do Teeth Veneers Cost?”</a>, accessed {fecha_en(UPDATED)}.</p></section>
-<section><h2>What's included?</h2><p>The price includes assessment and digital design, <a href="{E_NP}">veneers with no tooth reduction</a>, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p>{INCLUDES_EN}<p>We recommend the Ibis Medellín, 300 m from the office.</p></section>
+<section><h2>What's included?</h2><p>The price includes assessment and digital design, <a href="{E_NP}">veneers with no tooth reduction</a>, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p>{INCLUDES_EN}<p>We recommend the Ibis Medellín, 300 m from the office.</p><p>Teeth whitening costs COP 650,000: <a href="{E_WHITE}">see teeth whitening in Medellín</a>.</p></section>
 <section><h2>How long does the trip take?</h2><p>One trip of at least 4 days. <a href="{E_VEN}">See how the process works</a>, or see the full price table for <a href="{E_COMP}">composite veneers in Colombia</a>.</p><p>Only want a lighter color? <a href="{E_WHITE}">Teeth whitening in Medellín</a> costs COP 650,000 with a cleaning included and takes one visit.</p></section>""",
     related=[("Veneers in Medellín", E_VEN), ("About Dr. Catalina", E_DRA), ("Español", "/precio-diseno-de-sonrisa-colombia/")]))
 

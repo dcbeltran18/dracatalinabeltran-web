@@ -147,7 +147,7 @@ PAGES.append(dict(path=P_MEJOR, lang="es", updated="2026-11-19", crumb="Cómo el
 <li>Fotos de resultados que no son de pacientes de esa misma odontóloga.</li>
 <li>Presión para pagar antes de recibir una valoración y un plan.</li></ul></section>
 <section><h2>Pacientes de la Dra. Catalina</h2><p>Pacientes de Colombia y de otros países que se hicieron su diseño de sonrisa en el consultorio de El Poblado.</p>{PATIENTS_ES}</section>
-<section><h2>¿Dónde queda el consultorio?</h2><p><b>Dra. Catalina Beltrán - Diseño de Sonrisa en Medellín</b><br>{ADDRESS} · WhatsApp <a href="{{WA}}">{PHONE}</a>. Si vives fuera de Colombia, el tratamiento se hace en <a href="{P_INT}">un solo viaje de mínimo 4 días</a>.</p></section>""",
+<section><h2>¿Dónde atiende la Dra. Catalina en Medellín?</h2><p><b>Dra. Catalina Beltrán - Diseño de Sonrisa en Medellín</b><br>{ADDRESS} · WhatsApp <a href="{{WA}}">{PHONE}</a>. Si vives fuera de Colombia, el tratamiento se hace en <a href="{P_INT}">un solo viaje de mínimo 4 días</a>.</p></section>""",
     related=[("Diseño de sonrisa en Medellín", P_MED), ("Precios", P_PRICE), ("Antes y después", P_BA)]))
 
 # ---------------- PILAR ----------------
@@ -335,7 +335,7 @@ PAGES.append(dict(path=P_MICRO, lang="es", crumb="Microdiseño de sonrisa", upda
           "Con la Dra. Catalina Beltrán en Medellín es más rápido y de menor inversión que las carillas."),
     wa=wa("microdiseño de sonrisa"), faqs=MICRO_FAQS,
     body=f"""<section><h2>¿Qué es el microdiseño de sonrisa?</h2>
-<p>El microdiseño de sonrisa es un tratamiento en el que la doctora agrega resina de alta estética solo en los bordes de cada diente, a mano y directamente en el consultorio. A diferencia de las carillas, no cubre el diente completo. Con la resina se logran texturas muy naturales y, si lo deseas, un borde translúcido como el de un diente natural.</p></section>
+<p>El microdiseño de sonrisa es un tratamiento en el que la doctora agrega resina de alta estética solo en los bordes de cada diente, a mano y directamente en el consultorio. A diferencia de las carillas, no cubre el diente completo. Con la resina se logran <a href="{P_NAT}">texturas muy naturales</a> y, si lo deseas, un borde translúcido como el de un diente natural.</p></section>
 <section><h2>¿Mini diseño, semi diseño y micro diseño de sonrisa son lo mismo?</h2>
 <p>Son nombres que se usan para buscar un tratamiento más sencillo que el diseño de sonrisa completo. En el consultorio de la Dra. Catalina, esa opción es el microdiseño: resina de alta estética en los bordes de mínimo 12 dientes, sin desgaste y en una sola cita, por un promedio de USD 40 por diente.</p>
 <p>Si lo que quieres es cambiar por completo la forma, el tamaño y el color de tus dientes, lo que buscas es un diseño de sonrisa con <a href="{P_RES}">carillas de resina</a> o de <a href="{P_EMAX}">porcelana E-max</a>.</p></section>
@@ -575,7 +575,7 @@ PAGES.append(dict(path=P_PRICE, lang="es", alt="/en/cost-of-veneers-colombia/", 
 <tr><td>6</td><td>USD 870</td><td>USD 2.280</td></tr>
 <tr><td>8</td><td>USD 1.160</td><td>USD 3.040</td></tr>
 <tr><td>10</td><td>USD 1.450</td><td>USD 3.800</td></tr></tbody></table>
-<p class="muted">Cálculo con los precios por diente vigentes al {fecha_es(UPDATED)}. La sonrisa completa de 20 carillas de porcelana tiene precio especial: USD 5.900.</p></section>
+<p class="muted">Cálculo con los precios por diente vigentes en diciembre de 2026. La sonrisa completa de 20 carillas de porcelana tiene precio especial: USD 5.900.</p></section>
 <section><h2>¿Resina o porcelana: cuál rinde más por cada año de duración?</h2>
 <p>Por cada año de duración, la resina y la porcelana quedan en rangos parecidos: la resina, de USD 14,50 a 29 por año; la porcelana E-max, de USD 19 a 38. La resina (USD 145) dura de 5 a 7 años en promedio, hasta 10 con mantenimiento; la porcelana (USD 380), de 10 a 20 años o más con mantenimiento.</p>
 <table><thead><tr><th>Material</th><th>Precio por diente</th><th>Duración</th><th>Costo aproximado por año</th></tr></thead><tbody>
@@ -593,7 +593,7 @@ PAGES.append(dict(path=P_PRICE, lang="es", alt="/en/cost-of-veneers-colombia/", 
 
 # ---------------- DRA ----------------
 PAGES.append(dict(path=P_DRA, lang="es", alt="/en/dr-catalina-beltran/", crumb="Dra. Catalina Beltrán", schema_type="ProfilePage", byline=False,
-    title="Dra. Catalina Beltrán | Odontóloga estética, RETHUS 2011",
+    title="Quién es la Dra. Catalina Beltrán: formación y RETHUS 2011",
     desc="Dra. Catalina Beltrán: odontóloga con 15 años de experiencia, especialista en Estética Dental, RETHUS desde 2011. Consultorio en El Poblado, Medellín.",
     h1="Dra. Catalina Beltrán",
     lead=("La Dra. Catalina Beltrán es odontóloga con 15 años de experiencia, registrada en el RETHUS desde 2011 y especialista en Estética Dental. "
@@ -621,7 +621,7 @@ PAGES.append(dict(path=P_BA, lang="es", crumb="Antes y después", schema_type="W
     wa=wa("antes y después"), video=True, no_top_cta=True, float_label="Pregúntale a la Dra.",
     pre_h1=f"""<section><h2 class="pre-h">Pacientes que viajaron a Medellín por su sonrisa</h2><p>Pacientes de Estados Unidos, Italia y otras ciudades de Colombia se han hecho su diseño de sonrisa con la Dra. Catalina Beltrán en Medellín.</p>{PATIENTS_ES.replace('loading="lazy"', 'fetchpriority="high"', 2)}</section>
 """,
-    body=f"""<section><h2>¿Qué cambia en un diseño de sonrisa antes y después?</h2><p>En un diseño de sonrisa cambian la forma, el tamaño y el color de los dientes, en proporción con la cara de cada paciente. Estos son casos reales de la Dra. Catalina Beltrán en Medellín, con carillas de porcelana E-max o de resina, publicados con autorización de los pacientes. Los casos 2 a 4, en resumen:</p>
+    body=f"""<section><h2>¿Qué cambia en un diseño de sonrisa antes y después?</h2><p>En un diseño de sonrisa cambian la forma, el tamaño y el color de los dientes, en proporción con la cara de cada paciente. Estos son casos reales de <a href="{P_MED}">diseño de sonrisa en Medellín</a> de la Dra. Catalina Beltrán, con carillas de porcelana E-max o de resina, publicados con autorización de los pacientes. Los casos 2 a 4, en resumen:</p>
 <table><thead><tr><th>Caso</th><th>Tratamiento</th><th>Material</th></tr></thead><tbody>
 <tr><td>Caso 2</td><td>6 carillas superiores sin desgaste; paciente de Francia</td><td><a href="{P_EMAX}">Porcelana E-max</a></td></tr>
 <tr><td>Caso 3</td><td>Sonrisa completa: 20 carillas, arriba y abajo</td><td>Porcelana E-max</td></tr>
@@ -706,9 +706,6 @@ OG_ES = {
 for _p in PAGES:
     _p.update(OG_ES.get(_p["path"], {}))
 
-for _p in PAGES:
-    if _p["path"] in (P_RES,):
-        _p["updated"] = "2026-12-17"
 
 for _p in PAGES:
     if _p["path"] in ("/", P_DRA):
