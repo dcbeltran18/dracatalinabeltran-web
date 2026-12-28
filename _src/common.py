@@ -197,7 +197,7 @@ CASES = {
     "caso5": ("carillas-emax-20-dientes-antes-caso-5.webp", "carillas-emax-20-dientes-despues-caso-5.webp", 780, 960,
               "Rostro de un paciente sonriendo antes de sus 20 carillas de porcelana E-max",
               "El mismo paciente después de 20 carillas de porcelana E-max Press con la Dra. Catalina Beltrán en Medellín",
-              "Patient smiling before his 20 E-max porcelain veneers, case 5",
+              "Patient smiling before his 20 E-max porcelain veneers",
               "The same patient after 20 E-max Press porcelain veneers with Dr. Catalina Beltrán in Medellín"),
 }
 CAPTIONS = {"caso5": ("Caso real de la Dra. Catalina Beltrán: sonrisa completa con 20 carillas de disilicato E-max Press. Publicado con autorización del paciente.",
@@ -213,7 +213,9 @@ COPIES = []  # (archivo base, archivo nuevo): build.py crea las copias con nombr
 
 # Nombres en inglés para las fotos de casos que salen en páginas en inglés
 CASES_EN_FILES = {"caso1": ("veneers-medellin-before-case-1.webp", "veneers-medellin-after-case-1.webp"),
-                  "caso3": ("composite-veneers-colombia-before-case-3.webp", "composite-veneers-colombia-after-case-3.webp")}
+                  "caso3": ("composite-veneers-colombia-before-case-3.webp", "composite-veneers-colombia-after-case-3.webp"),
+                  "caso2b": ("e-max-veneers-before-side-view-case-2.webp", "no-prep-e-max-veneers-after-side-view-case-2.webp"),
+                  "caso5": ("20-e-max-veneers-before-case-5.webp", "20-e-max-veneers-after-full-smile-case-5.webp")}
 
 def ba(n, es=True):
     fa, fd, w, h, aa, ad, ea, ed = CASES[n]

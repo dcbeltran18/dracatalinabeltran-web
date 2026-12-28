@@ -613,7 +613,7 @@ PAGES.append(dict(path=P_DRA, lang="es", alt="/en/dr-catalina-beltran/", crumb="
     related=[("Diseño de sonrisa en Medellín", P_MED), ("Antes y después", P_BA)]))
 
 # ---------------- ANTES Y DESPUÉS ----------------
-PAGES.append(dict(path=P_BA, lang="es", crumb="Antes y después", schema_type="WebPage",
+PAGES.append(dict(path=P_BA, lang="es", alt="/en/veneers-before-and-after/", crumb="Antes y después", schema_type="WebPage",
     title="Diseño de sonrisa antes y después | Casos reales en Medellín",
     desc="Fotos reales de antes y después de diseño de sonrisa en Medellín con la Dra. Catalina Beltrán, y el video de un paciente al ver su nueva sonrisa.",
     h1="Diseño de sonrisa antes y después: casos reales en Medellín",

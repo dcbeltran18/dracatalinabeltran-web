@@ -7,6 +7,7 @@ E_DRA = "/en/dr-catalina-beltran/"
 E_NP = "/en/no-prep-veneers/"
 E_COMP = "/en/composite-veneers-colombia/"
 E_WHITE = "/en/teeth-whitening-medellin/"
+E_BA = "/en/veneers-before-and-after/"
 
 def wa_en(t): return f"Hi Dr. Catalina 👋 I saw your website ({t}) and I have a question. My name is: "
 
@@ -50,7 +51,7 @@ PAGES.append(dict(path=E_VEN, lang="en", alt="/diseno-de-sonrisa-medellin/", sch
 <tr><td>Last longer than composite</td><td>If one fractures, the piece is replaced</td></tr>
 <tr><td>No tooth reduction with Dr. Catalina</td><td>Need hygiene and check-ups like any tooth</td></tr></tbody></table>
 <p><a href="{E_COST}">Compare all veneer prices</a>, or see <a href="{E_NP}">how no-prep veneers work</a>.</p></section>
-<section><h2>Real results</h2><p>These are real results of smile design by Dr. Catalina Beltrán at her office in El Poblado, Medellín, published with the patients' permission. The video shows a patient from the United States seeing his new smile for the first time.</p>{ba("caso1", False)}{VIDEO_EN}</section>
+<section><h2>Real results</h2><p>These are real results of smile design by Dr. Catalina Beltrán at her office in El Poblado, Medellín, published with the patients' permission. The video shows a patient from the United States seeing his new smile for the first time.</p>{ba("caso1", False)}{VIDEO_EN}<p>See more <a href="{E_BA}">veneers before and after in Colombia</a>, with the material and price of each case.</p></section>
 <section><h2>Patients who flew to Medellín</h2><p>Patients from the United States, Italy and other parts of Colombia have had their smile design with Dr. Catalina Beltrán in Medellín.</p>{PATIENTS_EN}</section>
 <section><h2>Your dentist</h2>{DOCTOR_EN}</section>
 <section><h2>Where to stay</h2><p>The office is in El Poblado, one of the areas of Medellín with the most hotels and restaurants. We recommend the Ibis Medellín, 300 m from the office.</p></section>""",
@@ -128,7 +129,7 @@ PAGES.append(dict(path=E_COMP, lang="en", alt="/diseno-de-sonrisa/carillas-de-re
 <p class="muted">Calculated at the per-tooth price as of December 2026. The price includes assessment and digital design, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p></section>
 <section><h2>A real composite smile design</h2>
 <p>This patient traveled from the United States to Medellín for a composite smile design with Dr. Catalina Beltrán: 12 teeth, 6 upper and 6 lower, published with his permission.</p>
-{ba("caso3", False)}</section>
+{ba("caso3", False)}<p>Compare it with porcelain results in our <a href="{E_BA}">veneers before and after</a> gallery.</p></section>
 <section><h2>How do composite veneer prices compare with the US?</h2>
 <p>A composite veneer costs USD 145 with Dr. Catalina in Medellín, compared with USD 250 to 1,500 per tooth in the US according to MedicineNet. On 10 teeth, that is USD 1,450 in Medellín versus USD 2,500 to 15,000 at published US rates, before flights and hotel.</p>
 <table><thead><tr><th>Teeth</th><th>US (published range)</th><th>Dr. Catalina, Medellín</th></tr></thead><tbody>
@@ -231,6 +232,60 @@ PAGES.append(dict(path=E_WHITE, lang="en", alt="/blanqueamiento-dental-medellin/
 {DOCTOR_EN}</section>""",
     related=[("Veneers in Medellín", E_VEN), ("Cost of veneers in Colombia", E_COST), ("Español", "/blanqueamiento-dental-medellin/")]))
 
+# ---------------- BEFORE AND AFTER ----------------
+BA_FAQS = [
+    ("Are these real patients?", "Yes. Every case on this page is a real patient of Dr. Catalina Beltrán in Medellín, published with the patient's permission."),
+    ("How long do the results last?", "E-max porcelain veneers last 10 to 20 years, or more with proper care, and keep their color. Composite veneers last 5 to 7 years on average and up to 10 with care."),
+    ("Does Dr. Catalina speak English?", "Yes. Dr. Catalina and her team treat patients in English and Spanish, on WhatsApp and at the office in El Poblado."),
+]
+PAGES.append(dict(path=E_BA, lang="en", alt="/antes-y-despues/", crumb="Veneers before and after", updated="2026-12-28", schema_type="MedicalWebPage",
+    title="Veneers Before and After in Colombia: 4 Real Cases",
+    desc="Real before and after photos of veneers in Medellín, Colombia: no-prep E-max porcelain and composite, with the number of teeth and price of each case.",
+    h1="Veneers before and after in Colombia",
+    lead=("These are real before and after results of veneers by Dr. Catalina Beltrán at her office in El Poblado, Medellín, published with each patient's permission. "
+          "For each case you see the treatment and, where it applies, the material, the number of teeth and what a treatment like it costs at current prices, so you can compare with your own smile."),
+    wa=wa_en("before and after"), faqs=BA_FAQS, image="/img/20-e-max-veneers-after-full-smile-case-5.webp",
+    body=f"""<section><h2>What do veneers look like before and after?</h2>
+<p>Veneers change the shape, size and color of the teeth you show when you smile, designed around your face. The four cases below are real patients of Dr. Catalina in Medellín: one smile design, one with 6 E-max porcelain veneers, one full smile of 20 E-max porcelain veneers and one with composite.</p>
+<table><thead><tr><th>Case</th><th>Treatment</th><th>Material</th><th>Patient from</th></tr></thead><tbody>
+<tr><td>Case 2</td><td>6 upper veneers, no tooth reduction</td><td><a href="{E_VEN}">E-max porcelain</a></td><td>France</td></tr>
+<tr><td>Case 3</td><td>Full smile: 20 veneers, upper and lower</td><td>E-max Press porcelain</td><td>—</td></tr>
+<tr><td>Case 4</td><td>12 teeth, 6 upper and 6 lower</td><td><a href="{E_COMP}">Composite</a></td><td>United States</td></tr></tbody></table></section>
+<section><h2>Case 1: smile design in Medellín</h2>
+<p>A real smile design by Dr. Catalina Beltrán in Medellín: the shape, size and color of the teeth change in proportion to the patient's face, so the new smile looks like their own and not like a set of identical teeth.</p>
+{ba("caso1", False)}</section>
+<section><h2>Case 2: 6 no-prep E-max porcelain veneers</h2>
+<p>This patient traveled from France for 6 upper E-max porcelain veneers placed with no tooth reduction. The side view shows how the porcelain follows the natural line of the teeth. At December 2026 prices, 6 E-max veneers cost USD 2,280.</p>
+{ba("caso2b", False)}</section>
+<section><h2>Case 3: full smile with 20 E-max porcelain veneers</h2>
+<p>A full smile of 20 E-max Press porcelain veneers covers the teeth you show when you smile, upper and lower, which changes the smile in proportion to the whole face. With Dr. Catalina, a full smile of 20 porcelain veneers costs USD 5,900, about USD 295 per tooth.</p>
+{ba("caso5", False)}</section>
+<section><h2>Case 4: composite veneers on 12 teeth</h2>
+<p>This patient traveled from the United States for a composite smile design on 12 teeth, 6 upper and 6 lower. Composite is the lower-investment option: at USD 145 per tooth, 12 composite veneers cost USD 1,740 at December 2026 prices.</p>
+{ba("caso3", False)}</section>
+<section><h2>Are teeth shaved down before veneers?</h2>
+<p>With Dr. Catalina, no. She places both E-max porcelain and composite veneers with no tooth reduction, so your natural teeth are not shaved down and stay underneath. That is why there is no drilling or anesthesia in the cases above. <a href="{E_NP}">Read how no-prep veneers work</a>.</p></section>
+<section><h2>What would a treatment like these cost today?</h2>
+<p>At December 2026 prices, a treatment like each case costs between USD 1,740 and USD 5,900, depending on the material and the number of teeth. E-max porcelain is USD 380 per tooth and composite USD 145 per tooth; a full smile of 20 porcelain veneers has a special price of USD 5,900.</p>
+<table><thead><tr><th>Treatment like</th><th>Material</th><th>Price</th></tr></thead><tbody>
+<tr><td>Case 2: 6 upper veneers</td><td>E-max porcelain</td><td>USD 2,280</td></tr>
+<tr><td>Case 3: 20 veneers</td><td>E-max porcelain</td><td>USD 5,900</td></tr>
+<tr><td>Case 4: 12 veneers</td><td>Composite</td><td>USD 1,740</td></tr></tbody></table>
+<p class="muted">Calculated at the per-tooth prices as of December 2026; they are not what each patient paid. Flights and hotel are not included. See the full <a href="{E_COST}">cost of veneers in Colombia</a>.</p></section>
+<section><h2>What is it like to see your new smile for the first time?</h2>
+<p>This patient traveled from the United States to Medellín for his smile design with Dr. Catalina. The video shows him at the office in El Poblado, at the end of his treatment, when he sees his new smile for the first time, which no photo can fully capture.</p>
+{VIDEO_EN}</section>
+<section><h2>How do I find out what my result could be?</h2>
+<p>You start with a free assessment on WhatsApp, without traveling. You send 3 photos of your smile, the doctor tells you which option suits you, how many teeth to treat and your price, and designs your smile digitally before you book a trip of at least 4 days to Medellín.</p>
+<ol><li>Send 3 photos of your smile on WhatsApp.</li>
+<li>Get your recommendation and your fixed price.</li>
+<li>Travel to Medellín for at least 4 days; your first follow-up after you fly home is by video call.</li></ol>
+<p class="note">Results vary from case to case. The doctor tells you what is possible in yours after seeing your photos.</p></section>
+<section><h2>Who did these cases?</h2>
+<p><a href="{E_DRA}">Dr. Catalina Beltrán</a>, a cosmetic dentist with 15 years of experience, licensed in Colombia since 2011, did every case on this page herself at her office in El Poblado, Medellín. She reviews each patient's photos herself and treats patients in English and Spanish.</p>
+{DOCTOR_EN}</section>""",
+    related=[("Veneers in Medellín", E_VEN), ("Cost of veneers in Colombia", E_COST), ("Español", "/antes-y-despues/")]))
+
 COST_FAQS = [
     ("How much is 20 veneers in Colombia?", "With Dr. Catalina Beltrán in Medellín, a full smile of 20 E-max porcelain veneers is USD 5,900, about USD 295 per tooth. Bought one by one, 20 veneers would be USD 7,600."),
     ("Is it cheaper to get veneers in Colombia?", "Yes. Published US ranges are USD 925–2,500 per porcelain veneer (MedicineNet); in Medellín with Dr. Catalina, E-max porcelain veneers are USD 380 each."),
@@ -251,7 +306,7 @@ PAGES.append(dict(path=E_COST, lang="en", alt="/precio-diseno-de-sonrisa-colombi
 <table><thead><tr><th>Treatment</th><th>US (published range)</th><th>Dr. Catalina, Medellín</th></tr></thead><tbody>
 <tr><td>Porcelain veneer</td><td>USD 925–2,500</td><td>USD 380</td></tr><tr><td>Composite veneer</td><td>USD 250–1,500</td><td>USD 145</td></tr></tbody></table>
 <p class="muted">US ranges: <a href="https://www.medicinenet.com/how_much_do_teeth_veneers_cost/article.htm" rel="noopener">MedicineNet, “How Much Do Teeth Veneers Cost?”</a>, accessed {fecha_en(UPDATED)}.</p></section>
-<section><h2>What's included?</h2><p>The price includes assessment and digital design, <a href="{E_NP}">veneers with no tooth reduction</a>, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p>{INCLUDES_EN}<p>We recommend the Ibis Medellín, 300 m from the office.</p><p>Teeth whitening costs COP 650,000: <a href="{E_WHITE}">see teeth whitening in Medellín</a>.</p></section>
+<section><h2>What's included?</h2><p>To see what these prices buy, look at real <a href="{E_BA}">veneers before and after</a> cases. The price includes assessment and digital design, <a href="{E_NP}">veneers with no tooth reduction</a>, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p>{INCLUDES_EN}<p>We recommend the Ibis Medellín, 300 m from the office.</p><p>Teeth whitening costs COP 650,000: <a href="{E_WHITE}">see teeth whitening in Medellín</a>.</p></section>
 <section><h2>How long does the trip take?</h2><p>One trip of at least 4 days. <a href="{E_VEN}">See how the process works</a>, or see the full price table for <a href="{E_COMP}">composite veneers in Colombia</a>.</p><p>Only want a lighter color? <a href="{E_WHITE}">Teeth whitening in Medellín</a> costs COP 650,000 with a cleaning included and takes one visit.</p></section>""",
     related=[("Veneers in Medellín", E_VEN), ("About Dr. Catalina", E_DRA), ("Español", "/precio-diseno-de-sonrisa-colombia/")]))
 
