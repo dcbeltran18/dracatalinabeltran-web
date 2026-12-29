@@ -615,9 +615,9 @@ PAGES.append(dict(path=P_DRA, lang="es", alt="/en/dr-catalina-beltran/", crumb="
 # ---------------- ANTES Y DESPUÉS ----------------
 PAGES.append(dict(path=P_BA, lang="es", alt="/en/veneers-before-and-after/", crumb="Antes y después", schema_type="WebPage",
     title="Diseño de sonrisa antes y después | Casos reales en Medellín",
-    desc="Fotos reales de antes y después de diseño de sonrisa en Medellín con la Dra. Catalina Beltrán, y el video de un paciente al ver su nueva sonrisa.",
+    desc="Fotos reales y sin retoques de antes y después de diseño de sonrisa en Medellín con la Dra. Catalina Beltrán, y el video de un paciente al ver su sonrisa.",
     h1="Diseño de sonrisa antes y después: casos reales en Medellín",
-    lead="Pacientes reales, resultados naturales. El diseño de sonrisa rejuvenece la expresión de tu boca y de tu rostro, porque cada sonrisa se diseña según la cara, el tono de piel y la mordida de cada paciente. Casos de la Dra. Catalina Beltrán en Medellín, publicados con autorización.",
+    lead="Pacientes reales, resultados naturales. El diseño de sonrisa rejuvenece la expresión de tu boca y de tu rostro, porque cada sonrisa se diseña según la cara, el tono de piel y la mordida de cada paciente. Casos de la Dra. Catalina Beltrán en Medellín, publicados con autorización y con fotos sin retoques.",
     wa=wa("antes y después"), video=True, no_top_cta=True, float_label="Pregúntale a la Dra.",
     pre_h1=f"""<section><h2 class="pre-h">Pacientes que viajaron a Medellín por su sonrisa</h2><p>Pacientes de Estados Unidos, Italia y otras ciudades de Colombia se han hecho su diseño de sonrisa con la Dra. Catalina Beltrán en Medellín.</p>{PATIENTS_ES.replace('loading="lazy"', 'fetchpriority="high"', 2)}</section>
 """,
@@ -626,6 +626,7 @@ PAGES.append(dict(path=P_BA, lang="es", alt="/en/veneers-before-and-after/", cru
 <tr><td>Caso 2</td><td>6 carillas superiores sin desgaste; paciente de Francia</td><td><a href="{P_EMAX}">Porcelana E-max</a></td></tr>
 <tr><td>Caso 3</td><td>Sonrisa completa: 20 carillas, arriba y abajo</td><td>Porcelana E-max</td></tr>
 <tr><td>Caso 4</td><td>12 dientes, 6 superiores y 6 inferiores; paciente de Estados Unidos</td><td><a href="{P_RES}">Resina</a></td></tr></tbody></table></section>
+<section><h2>¿Las fotos de antes y después tienen retoques?</h2><p>No. Todas las fotos de antes y después de esta página son reales y no tienen retoques: muestran los dientes de cada paciente tal como son, sin editar, en casos de la Dra. Catalina Beltrán en Medellín. Se publican con autorización de cada paciente, para que compares tu propia sonrisa con casos reales. Los resultados varían según cada caso.</p></section>
 <section><h2>Caso 1: diseño de sonrisa</h2><p>Caso real de diseño de sonrisa de la Dra. Catalina Beltrán en Medellín: la forma, el tamaño y el color de los dientes cambian en proporción con la cara del paciente.</p>{ba("caso1")}</section>
 <section><h2>Caso 2: carillas de porcelana E-max sin desgaste</h2><p>Caso real de 6 carillas superiores de porcelana E-max sin desgaste dental de la Dra. Catalina Beltrán, visto de perfil. El paciente viajó desde Francia.</p>{ba("caso2b")}<p><a href="{P_EMAX}">Qué son las carillas E-max y cuánto cuestan</a></p></section>
 <section id="caso-20-carillas-emax"><h2>Caso 3: sonrisa completa con 20 carillas de disilicato E-max</h2><p>Caso real de sonrisa completa de la Dra. Catalina Beltrán en Medellín: 20 carillas de disilicato E-max Press, que cubren los dientes que se ven al sonreír arriba y abajo. Así cambia la sonrisa en proporción con todo el rostro.</p>{ba("caso5")}<p><a href="{P_PRICE}">Cuánto cuesta una sonrisa completa con 20 carillas E-max</a></p></section>
@@ -695,7 +696,7 @@ OG_ES = {
     P_PRICE: dict(updated="2026-12-12", og="/img/og-precio-diseno-de-sonrisa-colombia.jpg", image="/img/precio-carillas-emax-colombia-despues.webp",
                   og_alt="Antes y después de carillas de porcelana E-max y el precio de 20 carillas por USD 5.900"),
     P_DRA: dict(og="/img/og-dra-catalina-beltran.jpg", og_alt="Dra. Catalina Beltrán, odontóloga estética en Medellín"),
-    P_BA: dict(updated="2026-12-19", og="/img/og-antes-y-despues-diseno-de-sonrisa.jpg", image="/img/diseno-de-sonrisa-medellin-despues-caso-1.webp",
+    P_BA: dict(updated="2026-12-29", og="/img/og-antes-y-despues-diseno-de-sonrisa.jpg", image="/img/diseno-de-sonrisa-medellin-despues-caso-1.webp",
                og_alt="Antes y después de un diseño de sonrisa, caso real de la Dra. Catalina Beltrán en Medellín"),
     P_INT: dict(updated="2026-11-16", og="/img/og-pacientes-internacionales.jpg",
                 og_alt="Paciente de Estados Unidos junto a la Dra. Catalina Beltrán en su consultorio de Medellín"),

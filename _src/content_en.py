@@ -238,11 +238,11 @@ BA_FAQS = [
     ("How long do the results last?", "E-max porcelain veneers last 10 to 20 years, or more with proper care, and keep their color. Composite veneers last 5 to 7 years on average and up to 10 with care."),
     ("Does Dr. Catalina speak English?", "Yes. Dr. Catalina and her team treat patients in English and Spanish, on WhatsApp and at the office in El Poblado."),
 ]
-PAGES.append(dict(path=E_BA, lang="en", alt="/antes-y-despues/", crumb="Veneers before and after", updated="2026-12-28", schema_type="MedicalWebPage",
+PAGES.append(dict(path=E_BA, lang="en", alt="/antes-y-despues/", crumb="Veneers before and after", updated="2026-12-29", schema_type="MedicalWebPage",
     title="Veneers Before and After in Colombia: 4 Real Cases",
     desc="Real before and after photos of veneers in Medellín, Colombia: no-prep E-max porcelain and composite, with the number of teeth and price of each case.",
     h1="Veneers before and after in Colombia",
-    lead=("These are real before and after results of veneers by Dr. Catalina Beltrán at her office in El Poblado, Medellín, published with each patient's permission. "
+    lead=("These are real, unretouched before and after results of veneers by Dr. Catalina Beltrán at her office in El Poblado, Medellín, published with each patient's permission. "
           "For each case you see the treatment and, where it applies, the material, the number of teeth and what a treatment like it costs at current prices, so you can compare with your own smile."),
     wa=wa_en("before and after"), faqs=BA_FAQS, image="/img/20-e-max-veneers-after-full-smile-case-5.webp",
     body=f"""<section><h2>What do veneers look like before and after?</h2>
@@ -251,6 +251,8 @@ PAGES.append(dict(path=E_BA, lang="en", alt="/antes-y-despues/", crumb="Veneers 
 <tr><td>Case 2</td><td>6 upper veneers, no tooth reduction</td><td><a href="{E_VEN}">E-max porcelain</a></td><td>France</td></tr>
 <tr><td>Case 3</td><td>Full smile: 20 veneers, upper and lower</td><td>E-max Press porcelain</td><td>—</td></tr>
 <tr><td>Case 4</td><td>12 teeth, 6 upper and 6 lower</td><td><a href="{E_COMP}">Composite</a></td><td>United States</td></tr></tbody></table></section>
+<section><h2>Are these before and after photos retouched?</h2>
+<p>No. Every before and after photo on this page is real and unretouched: it shows each patient's teeth as they are, with no editing, in cases by Dr. Catalina Beltrán in Medellín. The photos are published with each patient's permission, so you can compare your own smile with real cases. Results vary from case to case.</p></section>
 <section><h2>Case 1: smile design in Medellín</h2>
 <p>A real smile design by Dr. Catalina Beltrán in Medellín: the shape, size and color of the teeth change in proportion to the patient's face, so the new smile looks like their own and not like a set of identical teeth.</p>
 {ba("caso1", False)}</section>
