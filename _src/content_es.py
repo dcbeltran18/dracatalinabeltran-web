@@ -231,7 +231,7 @@ EMAX_FAQS = [
     ("¿Las carillas pudren los dientes?", "No. Lo que daña un diente es la caries por mala higiene debajo o alrededor de la carilla. Con higiene diaria y controles, el diente se mantiene sano."),
     ("¿Cuándo no se pueden poner carillas?", "Cuando hay caries o enfermedad de encías sin tratar, o un bruxismo fuerte sin control (cuando hay bruxismo fuerte, la doctora suele usar zirconio). La doctora lo revisa en la valoración y, si hace falta, lo trata antes."),
 ]
-PAGES.append(dict(path=P_EMAX, lang="es", crumb="Carillas de porcelana E-max", parents=[TRAT], schema_type="MedicalWebPage",
+PAGES.append(dict(path=P_EMAX, lang="es", alt="/en/emax-veneers-colombia/", crumb="Carillas de porcelana E-max", parents=[TRAT], schema_type="MedicalWebPage",
     title="Carillas de porcelana E-max en Medellín: precio y duración",
     desc="Carillas E-max sin desgaste en Medellín: USD 380 por diente, 20 carillas por USD 5.900 y duran de 10 a 20 años. Ventajas, desventajas y casos reales.",
     h1="Carillas de porcelana E-max",

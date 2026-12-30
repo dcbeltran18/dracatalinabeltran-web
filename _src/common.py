@@ -213,6 +213,7 @@ COPIES = []  # (archivo base, archivo nuevo): build.py crea las copias con nombr
 
 # Nombres en inglés para las fotos de casos que salen en páginas en inglés
 CASES_EN_FILES = {"caso1": ("veneers-medellin-before-case-1.webp", "veneers-medellin-after-case-1.webp"),
+                  "caso2": ("e-max-veneers-colombia-before-case-2.webp", "e-max-veneers-colombia-after-case-2.webp"),
                   "caso3": ("composite-veneers-colombia-before-case-3.webp", "composite-veneers-colombia-after-case-3.webp"),
                   "caso2b": ("e-max-veneers-before-side-view-case-2.webp", "no-prep-e-max-veneers-after-side-view-case-2.webp"),
                   "caso5": ("20-e-max-veneers-before-case-5.webp", "20-e-max-veneers-after-full-smile-case-5.webp")}

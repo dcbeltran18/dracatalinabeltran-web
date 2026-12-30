@@ -8,6 +8,7 @@ E_NP = "/en/no-prep-veneers/"
 E_COMP = "/en/composite-veneers-colombia/"
 E_WHITE = "/en/teeth-whitening-medellin/"
 E_BA = "/en/veneers-before-and-after/"
+E_EMAX = "/en/emax-veneers-colombia/"
 
 def wa_en(t): return f"Hi Dr. Catalina 👋 I saw your website ({t}) and I have a question. My name is: "
 
@@ -38,19 +39,8 @@ PAGES.append(dict(path=E_VEN, lang="en", alt="/diseno-de-sonrisa-medellin/", sch
 <p>E-max porcelain lasts longer and keeps its color; <a href="{E_COMP}">composite veneers</a> cost less than half and can be touched up.</p>
 <table><thead><tr><th></th><th>Composite</th><th>E-max porcelain</th></tr></thead><tbody>
 <tr><td>Price per tooth</td><td>USD 145</td><td>USD 380</td></tr><tr><td>Color over time</td><td>Can stain</td><td>Keeps its color</td></tr><tr><td>Durability</td><td>5 to 7 years on average, up to 10 with care</td><td>10 to 20 years, or more</td></tr><tr><td>Repairs</td><td>Can be touched up</td><td>The piece is replaced</td></tr></tbody></table></section>
-<section><h2>How long do E-max veneers last?</h2><p>E-max porcelain veneers last 10 to 20 years, or even more with proper care, which makes them the most durable option for a smile makeover. Composite veneers last 5 to 7 years on average and up to 10 with care. Daily care and regular check-ups help them last.</p>
-<p>To make E-max veneers last, care for them like natural teeth:</p><ul>
-<li>Brush and floss every day.</li>
-<li>Keep your check-ups with the doctor; the first one is by video call once you are home.</li>
-<li>Do not bite hard objects or open packages with your teeth.</li>
-<li>Wear a night guard if you clench or grind your teeth.</li></ul></section>
-<section><h2>What are the disadvantages of E-max veneers?</h2><p>The main disadvantage of E-max veneers is that they cost more than composite: USD 380 per tooth versus USD 145. They are also made in a lab, so they are not done in a single visit, and if one fractures the piece is replaced. In return, they keep their color and last longer.</p>
-<table><thead><tr><th>Advantages</th><th>Disadvantages</th></tr></thead><tbody>
-<tr><td>Keep their color</td><td>Cost more than composite</td></tr>
-<tr><td>Natural look up close</td><td>Made in a lab: not done in a single visit</td></tr>
-<tr><td>Last longer than composite</td><td>If one fractures, the piece is replaced</td></tr>
-<tr><td>No tooth reduction with Dr. Catalina</td><td>Need hygiene and check-ups like any tooth</td></tr></tbody></table>
-<p><a href="{E_COST}">Compare all veneer prices</a>, or see <a href="{E_NP}">how no-prep veneers work</a>.</p></section>
+<section><h2>Porcelain or composite: how long do they last and what do they cost?</h2><p>E-max porcelain veneers last 10 to 20 years, or more with proper care, and keep their color; composite veneers last 5 to 7 years on average, up to 10 with care, and cost less: USD 145 per tooth versus USD 380. Both are placed with no tooth reduction and need daily hygiene and check-ups.</p>
+<p>For durability, care, zirconia and the pros and cons of porcelain, read <a href="{E_EMAX}">E-max veneers in Colombia</a>; for the lower-investment option, <a href="{E_COMP}">composite veneers in Colombia</a>.</p></section>
 <section><h2>Real results</h2><p>These are real results of smile design by Dr. Catalina Beltrán at her office in El Poblado, Medellín, published with the patients' permission. The video shows a patient from the United States seeing his new smile for the first time.</p>{ba("caso1", False)}{VIDEO_EN}<p>See more <a href="{E_BA}">veneers before and after in Colombia</a>, with the material and price of each case.</p></section>
 <section><h2>Patients who flew to Medellín</h2><p>Patients from the United States, Italy and other parts of Colombia have had their smile design with Dr. Catalina Beltrán in Medellín.</p>{PATIENTS_EN}</section>
 <section><h2>Your dentist</h2>{DOCTOR_EN}</section>
@@ -109,6 +99,69 @@ PAGES.append(dict(path=E_NP, lang="en", alt="/carillas-sin-desgaste/", crumb="No
 {DOCTOR_EN}</section>""",
     related=[("Veneers in Medellín", E_VEN), ("Cost of veneers in Colombia", E_COST), ("Español", "/carillas-sin-desgaste/")]))
 
+# ---------------- E-MAX VENEERS ----------------
+EMAXEN_FAQS = [
+    ("Do E-max veneers require shaving down the teeth?", "No. Dr. Catalina places E-max veneers without shaving down your teeth. If a tooth was already reduced in a previous treatment, or your case needs orthodontics first, she explains it at the assessment."),
+    ("Do E-max veneers stain?", "No. E-max porcelain does not absorb pigments from coffee or wine, so it keeps its color."),
+    ("When can veneers not be placed?", "When there is untreated decay or gum disease, or severe uncontrolled bruxism (with severe bruxism the doctor usually uses zirconia). She checks this at the assessment and treats it first if needed."),
+]
+PAGES.append(dict(path=E_EMAX, lang="en", alt="/diseno-de-sonrisa/carillas-de-porcelana-emax/", crumb="E-max veneers in Colombia", updated="2026-12-30", schema_type="MedicalWebPage",
+    title="E-max Veneers in Colombia: USD 380 per Tooth, No Drilling",
+    desc="E-max porcelain veneers in Medellín, Colombia: USD 380 per tooth, 20 for USD 5,900, no tooth reduction, lasting 10 to 20 years. Real cases and trip length.",
+    h1="E-max veneers in Colombia",
+    lead=("E-max veneers are ultra-thin lithium disilicate porcelain veneers that cover the whole front of the tooth to change its shape, size and color. A lab makes them to measure from a 3D scan of your mouth. "
+          "With Dr. Catalina Beltrán, at her office in El Poblado, Medellín, they are placed with no tooth reduction and cost USD 380 per tooth; a full smile of 20 E-max veneers costs USD 5,900."),
+    wa=wa_en("E-max veneers"), faqs=EMAXEN_FAQS, image="/img/e-max-veneers-colombia-after-case-2.webp",
+    body=f"""<section><h2>What are E-max veneers?</h2>
+<p>E-max is a brand of lithium disilicate porcelain. It is strong and lets light through in a way similar to natural enamel, which is why it looks real up close. Each E-max veneer is made to measure from the digital design of your smile, and Dr. Catalina bonds it onto your tooth with no drilling.</p>
+{ba("caso2", False)}</section>
+<section><h2>Are ceramic veneers, lithium disilicate veneers and E-max the same thing?</h2>
+<p>Almost always, yes. A ceramic smile makeover is done with porcelain veneers, and Dr. Catalina uses E-max lithium disilicate porcelain made with CAD-CAM. "Lithium disilicate" is the material; "E-max" is the brand name; very thin porcelain veneers placed without reduction are sometimes called contact lens veneers.</p>
+<table><thead><tr><th>How you search for it</th><th>What it is</th></tr></thead><tbody>
+<tr><td>Ceramic or porcelain veneers</td><td>Veneers made of porcelain</td></tr>
+<tr><td>Lithium disilicate veneers</td><td>The material E-max veneers are made of</td></tr>
+<tr><td>Contact lens veneers</td><td>Very thin porcelain veneers, usually placed with no reduction</td></tr></tbody></table>
+<p>The real difference is the material and whether the tooth is shaved down. Dr. Catalina places them <a href="{E_NP}">with no tooth reduction</a>.</p></section>
+<section><h2>What do E-max veneers look like on real patients?</h2>
+<p>These are real patients of Dr. Catalina, published with their permission and unretouched. First, the patient who traveled from France for 6 upper E-max veneers with no tooth reduction, seen from the side; then a full smile of 20 E-max Press veneers, upper and lower.</p>
+{ba("caso2b", False)}{ba("caso5", False)}<p>See every case, with material and price, in our <a href="{E_BA}">veneers before and after</a> gallery.</p></section>
+<section><h2>How much do E-max veneers cost in Colombia?</h2>
+<p>E-max veneers cost USD 380 per tooth with Dr. Catalina Beltrán in Medellín. Ten veneers for the upper smile are USD 3,800, and a full smile of 20 E-max veneers has a special price of USD 5,900, about USD 295 per tooth. The doctor confirms how many teeth you need for free on WhatsApp.</p>
+<table><thead><tr><th>Veneers</th><th>E-max porcelain</th></tr></thead><tbody>
+<tr><td>1</td><td>USD 380</td></tr><tr><td>6</td><td>USD 2,280</td></tr><tr><td>10</td><td>USD 3,800</td></tr><tr><td>20 (full smile)</td><td>USD 5,900</td></tr></tbody></table>
+<p class="muted">Prices as of December 2026. Flights and hotel are not included. Compare all options in the <a href="{E_COST}">cost of veneers in Colombia</a>.</p></section>
+<section><h2>Who are E-max veneers for?</h2>
+<p>E-max veneers are for people who want a complete, long-lasting change: teeth that are stained and do not improve with whitening, worn, with gaps, irregular in shape or small. They are also for people who have old composite veneers and want to move to porcelain.</p></section>
+<section><h2>E-max or zirconia veneers?</h2>
+<p>With Dr. Catalina Beltrán, E-max is the choice for most patients: it works for about 90% of people with a normal bite, including those who already had a composite smile design. She uses zirconia mainly when the patient has severe bruxism, that is, clenches or grinds their teeth hard. The doctor decides the material at the assessment.</p>
+<table><thead><tr><th>Material</th><th>When Dr. Catalina uses it</th></tr></thead><tbody>
+<tr><td>E-max porcelain</td><td>Most cases: normal bite, also after composite veneers</td></tr>
+<tr><td>Zirconia</td><td>Mainly with severe bruxism</td></tr></tbody></table></section>
+<section><h2>How many years do E-max veneers last?</h2>
+<p>E-max porcelain veneers last between 10 and 20 years, or even longer with proper care: daily hygiene, check-ups, not biting hard objects and wearing a night guard if you grind your teeth. They are the most durable option for a smile makeover, compared with 5 to 7 years for <a href="{E_COMP}">composite veneers</a>.</p></section>
+<section><h2>Can E-max veneers be removed?</h2>
+<p>Yes. Ceramic veneers such as E-max are removed with a laser, while composite veneers can be removed with a laser or a dental handpiece. And because Dr. Catalina places them with no tooth reduction, your natural teeth are not shaved down and stay underneath.</p></section>
+<section><h2>What are the pros and cons of E-max veneers?</h2>
+<p>The main advantage of E-max veneers is that they keep their color and last longer than composite; the main disadvantage is that they cost more, USD 380 per tooth versus USD 145 for composite, and they are made in a lab, so they are not done in a single visit.</p>
+<table><thead><tr><th>Pros</th><th>Cons</th></tr></thead><tbody>
+<tr><td>Keep their color</td><td>Cost more than composite</td></tr><tr><td>Natural look up close</td><td>Made in a lab, not in a single visit</td></tr>
+<tr><td>Last longer than composite</td><td>If one fractures, the piece is replaced</td></tr><tr><td>No tooth reduction</td><td>Need hygiene and check-ups like any tooth</td></tr></tbody></table></section>
+<section><h2>How long do I need to stay in Medellín for E-max veneers?</h2>
+<p>If you live outside Colombia, E-max veneers are done in one trip of at least 4 days to Medellín, at the office in El Poblado. Before you travel you already have the free assessment, the digital design of your smile and your price, so you book your flight knowing what you will pay.</p>
+<ol><li>Send 3 photos of your smile on WhatsApp and get a free assessment.</li>
+<li>The doctor designs your smile digitally and confirms your price.</li>
+<li>In Medellín, your mouth is scanned in 3D and the lab makes your veneers to measure.</li>
+<li>The doctor bonds the veneers without drilling your teeth.</li>
+<li>Your first follow-up after you fly home is by video call.</li></ol>
+<p>For the whole trip, read about <a href="{E_VEN}">veneers in Medellín</a>.</p></section>
+<section><h2>How do you care for E-max veneers?</h2>
+<p>E-max veneers are cared for with daily hygiene and check-ups, like natural teeth:</p>
+<ul><li>Brush and floss every day.</li><li>Have check-ups with the doctor (the first one by video call).</li><li>Do not bite hard objects or open packages with your teeth.</li><li>Wear a night guard if you clench or grind your teeth.</li></ul></section>
+<section><h2>Who places your E-max veneers?</h2>
+<p><a href="{E_DRA}">Dr. Catalina Beltrán</a>, a cosmetic dentist with 15 years of experience, places every veneer herself at her office in El Poblado, Medellín, and treats patients in English and Spanish.</p>
+{DOCTOR_EN}</section>""",
+    related=[("Veneers in Medellín", E_VEN), ("Cost of veneers in Colombia", E_COST), ("Español", "/diseno-de-sonrisa/carillas-de-porcelana-emax/")]))
+
 # ---------------- COMPOSITE VENEERS ----------------
 COMP_FAQS = [
     ("How much do 4 composite veneers cost in Colombia?", "With Dr. Catalina Beltrán in Medellín, 4 composite veneers are USD 580, at USD 145 per tooth. The doctor tells you how many teeth you need after seeing 3 photos of your smile."),
@@ -143,7 +196,7 @@ PAGES.append(dict(path=E_COMP, lang="en", alt="/diseno-de-sonrisa/carillas-de-re
 <tr><td>Color over time</td><td>Can stain with coffee or wine</td><td>Keeps its color</td></tr>
 <tr><td>If it chips</td><td>Can be touched up</td><td>The piece is replaced</td></tr>
 <tr><td>Tooth reduction</td><td>None</td><td>None</td></tr></tbody></table>
-<p>Both are placed <a href="{E_NP}">with no tooth reduction</a>. For porcelain prices and results, see <a href="{E_VEN}">veneers in Medellín</a>.</p></section>
+<p>Both are placed <a href="{E_NP}">with no tooth reduction</a>. For porcelain prices, durability and results, see <a href="{E_EMAX}">E-max veneers in Colombia</a>.</p></section>
 <section><h2>What are the pros and cons of composite veneers?</h2>
 <p>The pros of composite veneers are that they cost less than half as much as porcelain, are placed with no tooth reduction and can be touched up. The cons are that they last less, are less resistant than porcelain and can stain with dark drinks, so they need polishing at check-ups.</p>
 <table><thead><tr><th>Pros</th><th>Cons</th></tr></thead><tbody>
@@ -248,7 +301,7 @@ PAGES.append(dict(path=E_BA, lang="en", alt="/antes-y-despues/", crumb="Veneers 
     body=f"""<section><h2>What do veneers look like before and after?</h2>
 <p>Veneers change the shape, size and color of the teeth you show when you smile, designed around your face. The four cases below are real patients of Dr. Catalina in Medellín: one smile design, one with 6 E-max porcelain veneers, one full smile of 20 E-max porcelain veneers and one with composite.</p>
 <table><thead><tr><th>Case</th><th>Treatment</th><th>Material</th><th>Patient from</th></tr></thead><tbody>
-<tr><td>Case 2</td><td>6 upper veneers, no tooth reduction</td><td><a href="{E_VEN}">E-max porcelain</a></td><td>France</td></tr>
+<tr><td>Case 2</td><td>6 upper veneers, no tooth reduction</td><td><a href="{E_EMAX}">E-max porcelain</a></td><td>France</td></tr>
 <tr><td>Case 3</td><td>Full smile: 20 veneers, upper and lower</td><td>E-max Press porcelain</td><td>—</td></tr>
 <tr><td>Case 4</td><td>12 teeth, 6 upper and 6 lower</td><td><a href="{E_COMP}">Composite</a></td><td>United States</td></tr></tbody></table></section>
 <section><h2>Are these before and after photos retouched?</h2>
@@ -302,7 +355,7 @@ PAGES.append(dict(path=E_COST, lang="en", alt="/precio-diseno-de-sonrisa-colombi
     lead=("In Medellín, with Dr. Catalina Beltrán, a full smile of 20 E-max porcelain veneers costs USD 5,900, about USD 295 per tooth. "
           "A single porcelain veneer is USD 380 and a composite veneer USD 145, with a fixed price before you travel."),
     wa=wa_en("prices"), faqs=COST_FAQS,
-    body=f"""<section><h2>2026 reference prices</h2><p>In 2026, with Dr. Catalina Beltrán in Medellín, an E-max porcelain veneer costs USD 380 per tooth, a composite veneer USD 145 and a full smile of 20 porcelain veneers USD 5,900.</p>{PRICE_TABLE_EN}<p class="muted">Prices as of December 2026. Your exact price depends on how many teeth you need; the doctor confirms it for free on WhatsApp.</p></section>
+    body=f"""<section><h2>2026 reference prices</h2><p>In 2026, with Dr. Catalina Beltrán in Medellín, an E-max porcelain veneer costs USD 380 per tooth, a composite veneer USD 145 and a full smile of 20 porcelain veneers USD 5,900.</p>{PRICE_TABLE_EN}<p>See what an E-max smile looks like and how long it lasts in <a href="{E_EMAX}">E-max veneers in Colombia</a>.</p><p class="muted">Prices as of December 2026. Your exact price depends on how many teeth you need; the doctor confirms it for free on WhatsApp.</p></section>
 <section><h2>How do prices in Colombia compare with the US?</h2>
 <p>A porcelain veneer costs USD 380 with Dr. Catalina in Medellín, compared with USD 925–2,500 in the US according to MedicineNet. A composite veneer costs USD 145, compared with USD 250–1,500.</p>
 <table><thead><tr><th>Treatment</th><th>US (published range)</th><th>Dr. Catalina, Medellín</th></tr></thead><tbody>
