@@ -197,7 +197,7 @@ CASES = {
     "caso5": ("carillas-emax-20-dientes-antes-caso-5.webp", "carillas-emax-20-dientes-despues-caso-5.webp", 780, 960,
               "Rostro de un paciente sonriendo antes de sus 20 carillas de porcelana E-max",
               "El mismo paciente después de 20 carillas de porcelana E-max Press con la Dra. Catalina Beltrán en Medellín",
-              "Patient smiling before his 20 E-max porcelain veneers",
+              "Patient smiling before getting 20 E-max porcelain veneers",
               "The same patient after 20 E-max Press porcelain veneers with Dr. Catalina Beltrán in Medellín"),
 }
 CAPTIONS = {"caso5": ("Caso real de la Dra. Catalina Beltrán: sonrisa completa con 20 carillas de disilicato E-max Press. Publicado con autorización del paciente.",

@@ -35,11 +35,9 @@ PAGES.append(dict(path=E_VEN, lang="en", alt="/diseno-de-sonrisa-medellin/", sch
 <li><b>Travel once.</b> Your design is planned before any work starts. Plan at least 4 days in Medellín.</li>
 <li><b>Fly home smiling.</b> Follow-up is by video call.</li></ol></section>
 <section><h2>How much do veneers cost?</h2><p>E-max porcelain USD 380 per tooth · composite USD 145 per tooth · full smile of 20 porcelain veneers USD 5,900, about USD 295 per tooth. The price includes assessment and digital design, a cleaning beforehand and video follow-up. <a href="{E_COST}">Full price details and US comparison</a>.</p><p>If you only want a lighter color, <a href="{E_WHITE}">teeth whitening in Medellín</a> is COP 650,000 in one visit, cleaning included.</p></section>
-<section><h2>Porcelain or composite veneers?</h2>
-<p>E-max porcelain lasts longer and keeps its color; <a href="{E_COMP}">composite veneers</a> cost less than half and can be touched up.</p>
+<section><h2>Porcelain or composite veneers: which should I choose?</h2><p>E-max porcelain veneers last 10 to 20 years, or more with proper care, and keep their color; composite veneers last 5 to 7 years on average, up to 10 with care, cost less than half (USD 145 per tooth versus USD 380) and can be touched up. Both are placed with no tooth reduction.</p>
 <table><thead><tr><th></th><th>Composite</th><th>E-max porcelain</th></tr></thead><tbody>
-<tr><td>Price per tooth</td><td>USD 145</td><td>USD 380</td></tr><tr><td>Color over time</td><td>Can stain</td><td>Keeps its color</td></tr><tr><td>Durability</td><td>5 to 7 years on average, up to 10 with care</td><td>10 to 20 years, or more</td></tr><tr><td>Repairs</td><td>Can be touched up</td><td>The piece is replaced</td></tr></tbody></table></section>
-<section><h2>Porcelain or composite: how long do they last and what do they cost?</h2><p>E-max porcelain veneers last 10 to 20 years, or more with proper care, and keep their color; composite veneers last 5 to 7 years on average, up to 10 with care, and cost less: USD 145 per tooth versus USD 380. Both are placed with no tooth reduction and need daily hygiene and check-ups.</p>
+<tr><td>Price per tooth</td><td>USD 145</td><td>USD 380</td></tr><tr><td>Color over time</td><td>Can stain</td><td>Keeps its color</td></tr><tr><td>Durability</td><td>5 to 7 years on average, up to 10 with care</td><td>10 to 20 years, or more</td></tr><tr><td>Repairs</td><td>Can be touched up</td><td>The piece is replaced</td></tr></tbody></table>
 <p>For durability, care, zirconia and the pros and cons of porcelain, read <a href="{E_EMAX}">E-max veneers in Colombia</a>; for the lower-investment option, <a href="{E_COMP}">composite veneers in Colombia</a>.</p></section>
 <section><h2>Real results</h2><p>These are real results of smile design by Dr. Catalina Beltrán at her office in El Poblado, Medellín, published with the patients' permission. The video shows a patient from the United States seeing his new smile for the first time.</p>{ba("caso1", False)}{VIDEO_EN}<p>See more <a href="{E_BA}">veneers before and after in Colombia</a>, with the material and price of each case.</p></section>
 <section><h2>Patients who flew to Medellín</h2><p>Patients from the United States, Italy and other parts of Colombia have had their smile design with Dr. Catalina Beltrán in Medellín.</p>{PATIENTS_EN}</section>
@@ -383,7 +381,7 @@ PAGES.append(dict(path=E_DRA, lang="en", alt="/dra-catalina-beltran/", crumb="Dr
 
 # Image for sharing (og:image) and main image of each page (build.py turns it into an ImageObject)
 OG_EN = {
-    E_VEN: dict(updated="2026-11-25", og="/img/og-veneers-medellin.jpg", image="/img/veneers-medellin-after-case-1.webp",
+    E_VEN: dict(updated="2026-12-31", og="/img/og-veneers-medellin.jpg", image="/img/veneers-medellin-after-case-1.webp",
                 og_alt="Before and after veneers with Dr. Catalina Beltrán in Medellín, Colombia"),
     E_COST: dict(updated="2026-11-16", og="/img/og-cost-of-veneers-colombia.jpg",
                  og_alt="Before and after E-max porcelain veneers and the price per tooth in Medellín, Colombia",
