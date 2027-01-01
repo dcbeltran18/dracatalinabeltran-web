@@ -211,7 +211,7 @@ COMP_FAQS = [
     ("Does Dr. Catalina speak English?", "Yes. Dr. Catalina and her team treat patients in English and Spanish, on WhatsApp and at the office."),
 ]
 PAGES.append(dict(path=E_COMP, lang="en", alt="/diseno-de-sonrisa/carillas-de-resina/", crumb="Composite veneers in Colombia", updated="2026-12-23", schema_type="MedicalWebPage",
-    title="Composite Veneers in Colombia: USD 145 per Tooth (2026)",
+    title="Composite Veneers in Colombia: USD 145 per Tooth (2027)",
     desc="Composite veneers in Medellín, Colombia: USD 145 per tooth with no tooth reduction, lasting 5 to 7 years. Real case, US price comparison and trip length.",
     h1="Composite veneers in Colombia",
     lead=("Composite veneers are thin, tooth-colored resin veneers that cover each tooth to change its shape, size and color. "
@@ -391,13 +391,13 @@ COST_FAQS = [
     ("Why do veneer prices vary so much between clinics?", "Material (composite or porcelain), porcelain brand, number of teeth, any treatment needed beforehand, and whether design and follow-up are included. Always ask what the price includes and whether it is fixed."),
 ]
 PAGES.append(dict(path=E_COST, lang="en", alt="/precio-diseno-de-sonrisa-colombia/", crumb="Cost of veneers in Colombia",
-    title="Cost of Veneers in Colombia (2026): Real Prices in Medellín",
+    title="Cost of Veneers in Colombia (2027): Real Prices in Medellín",
     desc="Cost of veneers in Colombia: E-max porcelain USD 380 per tooth, composite USD 145, 20 veneers USD 5,900. What is included and how it compares with the US.",
     h1="Cost of veneers in Colombia",
     lead=("In Medellín, with Dr. Catalina Beltrán, a full smile of 20 E-max porcelain veneers costs USD 5,900, about USD 295 per tooth. "
           "A single porcelain veneer is USD 380 and a composite veneer USD 145, with a fixed price before you travel."),
     wa=wa_en("prices"), faqs=COST_FAQS,
-    body=f"""<section><h2>2026 reference prices</h2><p>In 2026, with Dr. Catalina Beltrán in Medellín, an E-max porcelain veneer costs USD 380 per tooth, a composite veneer USD 145 and a full smile of 20 porcelain veneers USD 5,900.</p>{PRICE_TABLE_EN}<p>See what an E-max smile looks like and how long it lasts in <a href="{E_EMAX}">E-max veneers in Colombia</a>.</p><p class="muted">Prices as of December 2026. Your exact price depends on how many teeth you need; the doctor confirms it for free on WhatsApp.</p></section>
+    body=f"""<section><h2>2027 reference prices</h2><p>Today, with Dr. Catalina Beltrán in Medellín, an E-max porcelain veneer costs USD 380 per tooth, a composite veneer USD 145 and a full smile of 20 porcelain veneers USD 5,900.</p>{PRICE_TABLE_EN}<p>See what an E-max smile looks like and how long it lasts in <a href="{E_EMAX}">E-max veneers in Colombia</a>.</p><p class="muted">Prices as of December 2026. Your exact price depends on how many teeth you need; the doctor confirms it for free on WhatsApp.</p></section>
 <section><h2>How do prices in Colombia compare with the US?</h2>
 <p>A porcelain veneer costs USD 380 with Dr. Catalina in Medellín, compared with USD 925–2,500 in the US according to MedicineNet. A composite veneer costs USD 145, compared with USD 250–1,500.</p>
 <table><thead><tr><th>Treatment</th><th>US (published range)</th><th>Dr. Catalina, Medellín</th></tr></thead><tbody>

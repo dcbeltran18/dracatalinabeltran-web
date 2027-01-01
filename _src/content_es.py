@@ -554,13 +554,13 @@ PRICE_FAQS = [
     ("¿Puedo pagar en pesos colombianos?", "Sí. La doctora te confirma el valor en pesos por WhatsApp. Puedes pagar en efectivo, por transferencia bancaria o con tarjeta."),
 ]
 PAGES.append(dict(path=P_PRICE, lang="es", alt="/en/cost-of-veneers-colombia/", crumb="Precios", schema_type="WebPage",
-    title="¿Cuánto cuesta un diseño de sonrisa en Colombia? Precio 2026",
+    title="¿Cuánto cuesta un diseño de sonrisa en Colombia? Precio 2027",
     desc="Precios reales de diseño de sonrisa en Colombia: porcelana E-max USD 380, resina USD 145, 20 carillas USD 5.900. Qué incluye y comparación con EE. UU.",
     h1="¿Cuánto cuesta un diseño de sonrisa en Colombia?",
     lead=("Con la Dra. Catalina Beltrán, en Medellín, una sonrisa completa de 20 carillas de porcelana E-max cuesta USD 5.900, es decir, USD 295 por diente. "
           "La carilla de porcelana suelta cuesta USD 380 y la de resina USD 145. El precio es cerrado y lo sabes antes de empezar."),
     wa=wa("precios"), faqs=PRICE_FAQS,
-    body=f"""<section><h2>Precios de referencia 2026</h2><p>En 2026, con la Dra. Catalina Beltrán en Medellín, la carilla de porcelana E-max cuesta USD 380 por diente, la de resina USD 145 y la sonrisa completa de 20 carillas de porcelana USD 5.900.</p>{PRICE_TABLE_ES}
+    body=f"""<section><h2>Precios de referencia 2027</h2><p>Hoy, con la Dra. Catalina Beltrán en Medellín, la carilla de porcelana E-max cuesta USD 380 por diente, la de resina USD 145 y la sonrisa completa de 20 carillas de porcelana USD 5.900.</p>{PRICE_TABLE_ES}
 <p class="muted">Precios vigentes en diciembre de 2026. Tu precio exacto depende de cuántos dientes necesitas: la doctora te lo confirma gratis por WhatsApp.</p>
 <p>Otros tratamientos: el <a href="{P_BLANQ}">blanqueamiento dental</a> cuesta COP 650.000 con limpieza incluida, y el <a href="{P_MICRO}">microdiseño de sonrisa</a> cuesta en promedio USD 40 por diente; el precio exacto lo confirma la doctora en cada caso.</p></section>
 <section><h2>¿Qué incluye el precio?</h2><p>El precio incluye la valoración y el diseño digital, las carillas sin desgaste dental, la limpieza previa y el control por videollamada. No incluye vuelos ni hotel.</p>{INCLUDES_ES}<p>Si vives fuera de Colombia, <a href="{P_INT}">así funciona el viaje</a>.</p></section>
