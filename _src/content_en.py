@@ -9,6 +9,7 @@ E_COMP = "/en/composite-veneers-colombia/"
 E_WHITE = "/en/teeth-whitening-medellin/"
 E_BA = "/en/veneers-before-and-after/"
 E_EMAX = "/en/emax-veneers-colombia/"
+E_TRIP = "/en/dental-tourism-medellin/"
 
 def wa_en(t): return f"Hi Dr. Catalina 👋 I saw your website ({t}) and I have a question. My name is: "
 
@@ -32,7 +33,7 @@ PAGES.append(dict(path=E_VEN, lang="en", alt="/diseno-de-sonrisa-medellin/", sch
 <section><h2>How does it work?</h2><p>Everything is arranged on WhatsApp before you travel, and treatment is done in one trip of at least 4 days to Medellín.</p><ol>
 <li><b>Message us on WhatsApp.</b> Tell us what you'd like to change. For an exact price, send 3 photos with your phone. X-rays are needed only in very specific cases.</li>
 <li><b>Get your assessment and fixed price.</b> The doctor tells you which option fits and how many teeth to treat. By video call if you prefer.</li>
-<li><b>Travel once.</b> Your design is planned before any work starts. Plan at least 4 days in Medellín.</li>
+<li><b>Travel once.</b> Your design is planned before any work starts. Plan at least 4 days in Medellín; see <a href="{E_TRIP}">how to plan your dental trip</a>.</li>
 <li><b>Fly home smiling.</b> Follow-up is by video call.</li></ol></section>
 <section><h2>How much do veneers cost?</h2><p>E-max porcelain USD 380 per tooth · composite USD 145 per tooth · full smile of 20 porcelain veneers USD 5,900, about USD 295 per tooth. The price includes assessment and digital design, a cleaning beforehand and video follow-up. <a href="{E_COST}">Full price details and US comparison</a>.</p><p>If you only want a lighter color, <a href="{E_WHITE}">teeth whitening in Medellín</a> is COP 650,000 in one visit, cleaning included.</p></section>
 <section><h2>Porcelain or composite veneers: which should I choose?</h2><p>E-max porcelain veneers last 10 to 20 years, or more with proper care, and keep their color; composite veneers last 5 to 7 years on average, up to 10 with care, cost less than half (USD 145 per tooth versus USD 380) and can be touched up. Both are placed with no tooth reduction.</p>
@@ -151,7 +152,7 @@ PAGES.append(dict(path=E_EMAX, lang="en", alt="/diseno-de-sonrisa/carillas-de-po
 <li>In Medellín, your mouth is scanned in 3D and the lab makes your veneers to measure.</li>
 <li>The doctor bonds the veneers without drilling your teeth.</li>
 <li>Your first follow-up after you fly home is by video call.</li></ol>
-<p>For the whole trip, read about <a href="{E_VEN}">veneers in Medellín</a>.</p></section>
+<p>For the whole trip, read our <a href="{E_TRIP}">dental tourism guide for Medellín</a>.</p></section>
 <section><h2>How do you care for E-max veneers?</h2>
 <p>E-max veneers are cared for with daily hygiene and check-ups, like natural teeth:</p>
 <ul><li>Brush and floss every day.</li><li>Have check-ups with the doctor (the first one by video call).</li><li>Do not bite hard objects or open packages with your teeth.</li><li>Wear a night guard if you clench or grind your teeth.</li></ul></section>
@@ -159,6 +160,49 @@ PAGES.append(dict(path=E_EMAX, lang="en", alt="/diseno-de-sonrisa/carillas-de-po
 <p><a href="{E_DRA}">Dr. Catalina Beltrán</a>, a cosmetic dentist with 15 years of experience, places every veneer herself at her office in El Poblado, Medellín, and treats patients in English and Spanish.</p>
 {DOCTOR_EN}</section>""",
     related=[("Veneers in Medellín", E_VEN), ("Cost of veneers in Colombia", E_COST), ("Español", "/diseno-de-sonrisa/carillas-de-porcelana-emax/")]))
+
+# ---------------- DENTAL TOURISM ----------------
+TRIP_FAQS = [
+    ("Do I need X-rays before I travel?", "Rarely. For an exact price, 3 photos taken with your phone are enough, and the doctor shows you how to take them. Only in very specific cases does she ask for an X-ray."),
+    ("Can the price change when I arrive?", "No. You get your price in US dollars before you book your flight, and it does not change when you arrive in Medellín."),
+    ("How do I pay?", "You can pay in cash, by bank transfer or by card."),
+]
+PAGES.append(dict(path=E_TRIP, lang="en", alt="/pacientes-internacionales/", crumb="Dental tourism in Medellín", updated="2027-01-01", schema_type="MedicalWebPage",
+    title="Dental Tourism in Medellín: Veneers in One 4-Day Trip",
+    desc="Plan your veneers trip to Medellín, Colombia: free assessment by WhatsApp, your price in US dollars before you fly, one 4-day trip and video follow-up.",
+    h1="Dental tourism in Medellín: plan your veneers trip",
+    lead=("If you live outside Colombia, you can get veneers with Dr. Catalina Beltrán in one trip of at least 4 days to Medellín. "
+          "You get your assessment and your price in US dollars on WhatsApp before you buy your flight, treatment is done at her office in El Poblado, and follow-up after you fly home is by video call."),
+    wa=wa_en("dental trip"), faqs=TRIP_FAQS, video=True,
+    body=f"""<section><h2>How does a veneers trip to Medellín work?</h2>
+<p>A veneers trip to Medellín has three parts: everything is arranged on WhatsApp from home, treatment is done in one trip of at least 4 days to the office in El Poblado, and follow-up after you fly home is by video call. You know your price before you buy your flight.</p>
+<ol><li><b>From home:</b> message Dr. Catalina on WhatsApp, tell her what you want to change and send 3 photos taken with your phone.</li>
+<li><b>Before you fly:</b> you get your free assessment and your price in US dollars, by video call if you prefer.</li>
+<li><b>In Medellín (at least 4 days):</b> your mouth is scanned in 3D and the doctor places your veneers with no tooth reduction.</li>
+<li><b>Back home:</b> your follow-up is by video call.</li></ol></section>
+<section><h2>How many days do I need in Medellín?</h2>
+<p>Plan at least 4 days in Medellín, in a single trip. The doctor already has your design planned when you arrive; in Medellín your mouth is scanned in 3D, the lab makes your veneers and the doctor places them. You do not need a second trip: the follow-up is done by video call from your country.</p></section>
+<section><h2>How much does the treatment cost for patients from abroad?</h2>
+<p>For patients from abroad, prices are in US dollars: E-max porcelain veneers cost USD 380 per tooth, composite veneers USD 145 per tooth, and a full smile of 20 E-max veneers USD 5,900. The price includes the assessment, digital design, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p>
+<table><thead><tr><th>Treatment</th><th>Price</th></tr></thead><tbody>
+<tr><td><a href="{E_COMP}">Composite veneer</a></td><td>USD 145 per tooth</td></tr>
+<tr><td><a href="{E_EMAX}">E-max porcelain veneer</a></td><td>USD 380 per tooth</td></tr>
+<tr><td>10 E-max veneers</td><td>USD 3,800</td></tr>
+<tr><td>20 E-max veneers (full smile)</td><td>USD 5,900</td></tr></tbody></table>
+<p class="muted">See how these prices compare with the US in the <a href="{E_COST}">cost of veneers in Colombia</a>.</p></section>
+<section><h2>What do I need to send before I travel?</h2>
+<p>Before you travel you only need to send 3 photos of your smile taken with your phone and tell the doctor what you would like to change. X-rays are needed only in very specific cases. With that, Dr. Catalina tells you which material fits your case, how many teeth to treat and your price.</p></section>
+<section><h2>Where should I stay in Medellín?</h2>
+<p>The most practical area to stay is El Poblado, where the office is located. The Ibis Medellín hotel is 300 m from the office, so you can walk to every appointment. The office is at {ADDRESS}, Colombia, and the doctor attends patients in English and Spanish.</p></section>
+<section><h2>What happens after I fly home?</h2>
+<p>After you fly home, your follow-up with Dr. Catalina Beltrán is done by video call, so you do not need to travel again for a check-up. Keep caring for your veneers like natural teeth: daily hygiene, regular check-ups and a night guard if you clench or grind your teeth.</p></section>
+<section><h2>Who has already traveled for their smile?</h2>
+<p>Patients from the United States, France, Italy and Manizales, in Colombia, have traveled to Medellín for their smile design with Dr. Catalina. In the video, a patient from the United States sees his new smile for the first time at the office in El Poblado. More cases are in our <a href="{E_BA}">veneers before and after</a> gallery.</p>
+{VIDEO_EN}{PATIENTS_EN}</section>
+<section><h2>Who will treat me?</h2>
+<p><a href="{E_DRA}">Dr. Catalina Beltrán</a>, a cosmetic dentist with 15 years of experience, licensed in Colombia since 2011, sees patients at her office in El Poblado, Medellín. She speaks with patients in English and Spanish and answers on WhatsApp.</p>
+{DOCTOR_EN}</section>""",
+    related=[("Veneers in Medellín", E_VEN), ("No-prep veneers", E_NP), ("Español", "/pacientes-internacionales/")]))
 
 # ---------------- COMPOSITE VENEERS ----------------
 COMP_FAQS = [
@@ -359,8 +403,8 @@ PAGES.append(dict(path=E_COST, lang="en", alt="/precio-diseno-de-sonrisa-colombi
 <table><thead><tr><th>Treatment</th><th>US (published range)</th><th>Dr. Catalina, Medellín</th></tr></thead><tbody>
 <tr><td>Porcelain veneer</td><td>USD 925–2,500</td><td>USD 380</td></tr><tr><td>Composite veneer</td><td>USD 250–1,500</td><td>USD 145</td></tr></tbody></table>
 <p class="muted">US ranges: <a href="https://www.medicinenet.com/how_much_do_teeth_veneers_cost/article.htm" rel="noopener">MedicineNet, “How Much Do Teeth Veneers Cost?”</a>, accessed {fecha_en(UPDATED)}.</p></section>
-<section><h2>What's included?</h2><p>To see what these prices buy, look at real <a href="{E_BA}">veneers before and after</a> cases. The price includes assessment and digital design, <a href="{E_NP}">veneers with no tooth reduction</a>, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p>{INCLUDES_EN}<p>We recommend the Ibis Medellín, 300 m from the office.</p><p>Teeth whitening costs COP 650,000: <a href="{E_WHITE}">see teeth whitening in Medellín</a>.</p></section>
-<section><h2>How long does the trip take?</h2><p>One trip of at least 4 days. <a href="{E_VEN}">See how the process works</a>, or see the full price table for <a href="{E_COMP}">composite veneers in Colombia</a>.</p><p>Only want a lighter color? <a href="{E_WHITE}">Teeth whitening in Medellín</a> costs COP 650,000 with a cleaning included and takes one visit.</p></section>""",
+<section><h2>What's included?</h2><p>To see what these prices buy, look at real <a href="{E_BA}">veneers before and after</a> cases. The price includes assessment and digital design, <a href="{E_NP}">veneers with no tooth reduction</a>, a cleaning beforehand and video follow-up. Flights and hotel are not included.</p>{INCLUDES_EN}<p>We recommend the Ibis Medellín, 300 m from the office. Read the full <a href="{E_TRIP}">guide to dental tourism in Medellín</a>.</p><p>Teeth whitening costs COP 650,000: <a href="{E_WHITE}">see teeth whitening in Medellín</a>.</p></section>
+<section><h2>How long does the trip take?</h2><p>One trip of at least 4 days. <a href="{E_TRIP}">See how to plan your dental trip</a>, or see the full price table for <a href="{E_COMP}">composite veneers in Colombia</a>.</p><p>Only want a lighter color? <a href="{E_WHITE}">Teeth whitening in Medellín</a> costs COP 650,000 with a cleaning included and takes one visit.</p></section>""",
     related=[("Veneers in Medellín", E_VEN), ("About Dr. Catalina", E_DRA), ("Español", "/precio-diseno-de-sonrisa-colombia/")]))
 
 PAGES.append(dict(path=E_DRA, lang="en", alt="/dra-catalina-beltran/", crumb="Dr. Catalina Beltrán", schema_type="ProfilePage", byline=False,

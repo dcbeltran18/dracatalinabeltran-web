@@ -642,7 +642,7 @@ INT_FAQS = [
     ("¿Necesito radiografías para la cotización?", "Casi nunca. Para el precio exacto bastan 3 fotos tomadas con tu celular; la doctora te indica cómo. Solo en casos muy puntuales pide una radiografía."),
     ("¿El precio puede cambiar al llegar?", "No. El precio es cerrado y lo conoces antes de comprar el vuelo."),
 ]
-PAGES.append(dict(path=P_INT, lang="es", crumb="Pacientes internacionales", schema_type="WebPage",
+PAGES.append(dict(path=P_INT, lang="es", alt="/en/dental-tourism-medellin/", crumb="Pacientes internacionales", schema_type="WebPage",
     title="Diseño de sonrisa en Colombia para extranjeros | 4 días",
     desc="Diseño de sonrisa en Medellín para pacientes del exterior: precio cerrado en dólares antes de viajar, un solo viaje de 4 días y control por videollamada.",
     h1="Diseño de sonrisa para pacientes internacionales",
@@ -659,7 +659,7 @@ PAGES.append(dict(path=P_INT, lang="es", crumb="Pacientes internacionales", sche
 <section><h2>¿Dónde hospedarse en Medellín durante el tratamiento?</h2><p>Lo más práctico es hospedarse en El Poblado, donde queda <a href="{P_CONT}">el consultorio</a>. Recomendamos el hotel Ibis Medellín, a 300 m del consultorio.</p></section>
 <section><h2>¿Cómo es el control después de volver a tu país?</h2><p>El control posterior se hace por videollamada con la Dra. Catalina Beltrán.</p></section>
 <section><h2>Un paciente de Estados Unidos al ver su nueva sonrisa</h2><p>Este paciente viajó desde Estados Unidos a Medellín para su diseño de sonrisa con la Dra. Catalina. El video lo muestra en el consultorio de El Poblado, al terminar el tratamiento, cuando se mira por primera vez.</p>{VIDEO_ES}</section>""",
-    related=[("Precios", P_PRICE), ("Diseño de sonrisa en Medellín", P_MED), ("Veneers in Medellín (English)", "/en/veneers-medellin/")]))
+    related=[("Precios", P_PRICE), ("Diseño de sonrisa en Medellín", P_MED), ("English", "/en/dental-tourism-medellin/")]))
 
 # ---------------- CONTACTO ----------------
 PAGES.append(dict(path=P_CONT, lang="es", crumb="Contacto", schema_type="ContactPage", byline=False,
