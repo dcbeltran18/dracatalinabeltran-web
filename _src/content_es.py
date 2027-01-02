@@ -662,6 +662,49 @@ PAGES.append(dict(path=P_INT, lang="es", alt="/en/dental-tourism-medellin/", cru
     related=[("Precios", P_PRICE), ("Diseño de sonrisa en Medellín", P_MED), ("English", "/en/dental-tourism-medellin/")]))
 
 # ---------------- CONTACTO ----------------
+# ---------------- LANDING PARA ANUNCIOS (prueba, noindex) ----------------
+P_VAL = "/valoracion-diseno-de-sonrisa/"
+VAL_FAQS = [
+    ("¿Necesito radiografías para saber el precio?", "Casi nunca. Bastan 3 fotos tomadas con tu celular; la doctora te indica cómo. Solo en casos muy puntuales pide una radiografía."),
+    ("¿El precio puede cambiar al llegar a Medellín?", "No. Conoces tu precio en dólares antes de comprar el vuelo y no cambia al llegar."),
+    ("¿Cómo puedo pagar?", "En efectivo, por transferencia o con tarjeta."),
+    ("¿Cuánto duran las carillas?", "Las de porcelana E-max duran de 10 a 20 años o más con mantenimiento; las de resina, de 5 a 7 años en promedio y hasta 10 con mantenimiento."),
+]
+PAGES.append(dict(path=P_VAL, lang="es", noindex=True, crumb="Valoración gratis", schema_type="MedicalWebPage", updated="2027-01-01",
+    title="Diseño de sonrisa en Medellín: valoración gratis y precio",
+    desc="Diseño de sonrisa en Medellín sin desgaste dental: E-max USD 380 y resina USD 145 por diente. Valoración gratis por WhatsApp y un solo viaje de 4 días.",
+    h1="Diseño de sonrisa en Medellín sin desgaste, desde USD 145 por diente",
+    lead=("Envía 3 fotos por WhatsApp y la Dra. Catalina Beltrán te dice gratis qué te conviene y cuánto cuesta, en dólares, antes de comprar el vuelo. "
+          "Un solo viaje de 4 días a El Poblado, Medellín, Colombia."),
+    wa=wa("valoración"), faqs=VAL_FAQS, video=True, image="/img/diseno-de-sonrisa-medellin-despues-caso-1.webp",
+    body=f"""<div class="cards"><div class="card"><b>5,0</b><span>calificación en Google</span></div><div class="card"><b>15 años</b><span>de experiencia · RETHUS 2011</span></div>
+<div class="card"><b>4 días</b><span>un solo viaje a Medellín</span></div><div class="card"><b>Gratis</b><span>valoración por WhatsApp</span></div></div>
+<section><h2>¿Cómo quedan las carillas sin desgaste?</h2>
+<p>Estos son casos reales de la Dra. Catalina Beltrán en Medellín, publicados con autorización y con fotos sin retoques. Arriba, 6 carillas superiores de porcelana E-max sin desgaste en un paciente que viajó desde Francia; abajo, una sonrisa completa de 20 carillas E-max Press. Desliza para ver el antes y el después.</p>
+{ba("caso2")}{ba("caso5")}<p>Los resultados varían según cada caso. <a href="{P_BA}">Ver todos los casos de antes y después</a>.</p></section>
+<section><h2>¿Cuánto cuesta un diseño de sonrisa con la Dra. Catalina?</h2>
+<p>El precio depende del material y del número de dientes: la carilla de resina cuesta USD 145 por diente y la de porcelana E-max USD 380 por diente. Una sonrisa completa de 20 carillas E-max cuesta USD 5.900. Incluye valoración, diseño digital, limpieza previa y control por videollamada.</p>
+<table><thead><tr><th>Tratamiento</th><th>Precio</th><th>Duración</th></tr></thead><tbody>
+<tr><td><a href="{P_RES}">Carillas de resina</a></td><td>USD 145 por diente</td><td>5 a 7 años, hasta 10 con mantenimiento</td></tr>
+<tr><td><a href="{P_EMAX}">Carillas de porcelana E-max</a></td><td>USD 380 por diente</td><td>10 a 20 años o más con mantenimiento</td></tr>
+<tr><td>Sonrisa completa, 20 carillas E-max</td><td>USD 5.900</td><td>10 a 20 años o más con mantenimiento</td></tr></tbody></table>
+<p class="muted">Precios vigentes en diciembre de 2026. No incluye vuelos ni hotel. Si vives en Colombia, pide tu precio en pesos por WhatsApp.</p></section>
+<section><h2>¿Cómo es el proceso si vives fuera de Colombia?</h2>
+<p>Todo se coordina por WhatsApp desde tu país y el tratamiento se hace en un solo viaje de mínimo 4 días a Medellín.</p>
+<ol><li><b>Escríbele a la doctora por WhatsApp</b> y envía 3 fotos de tu sonrisa tomadas con el celular.</li>
+<li><b>Recibe tu valoración gratis y tu precio en dólares</b>, por videollamada si prefieres.</li>
+<li><b>Viaja a Medellín mínimo 4 días.</b> La doctora ya tiene tu diseño planificado cuando llegas.</li>
+<li><b>Vuelve a casa con tu sonrisa terminada.</b> El control posterior es por videollamada.</li></ol>
+<p>El hotel Ibis Medellín queda a 300 m del consultorio. <a href="{P_INT}">Más información para pacientes internacionales</a>.</p></section>
+<section><h2>Un paciente de Estados Unidos al ver su nueva sonrisa</h2>
+<p>Este paciente viajó desde Estados Unidos a Medellín para su diseño de sonrisa con la Dra. Catalina. El video lo muestra en el consultorio de El Poblado, al terminar el tratamiento, cuando se mira por primera vez.</p>
+{VIDEO_ES}</section>
+<section><h2>¿Quién es la Dra. Catalina Beltrán?</h2>
+<p>La <a href="{P_DRA}">Dra. Catalina Beltrán</a> es odontóloga estética con 15 años de experiencia, registrada en el RETHUS desde 2011. Coloca las <a href="{P_SD}">carillas sin desgaste dental</a> en su consultorio de El Poblado, Medellín, y atiende en español e inglés.</p>
+{DOCTOR_ES}</section>
+<section><h2>¿Dónde queda el consultorio?</h2><p><b>Dra. Catalina Beltrán - Diseño de Sonrisa en Medellín</b><br>Cra. 25 #12 Sur 59, El Poblado, Medellín · WhatsApp <a href="{{WA}}">{PHONE}</a></p><p>Formas de pago: efectivo, transferencia y tarjeta.</p>{MAP}</section>""",
+    related=[("Precios", P_PRICE), ("Antes y después", P_BA), ("Pacientes internacionales", P_INT)]))
+
 PAGES.append(dict(path=P_CONT, lang="es", crumb="Contacto", schema_type="ContactPage", byline=False,
     title="Contacto | Dra. Catalina Beltrán, El Poblado, Medellín",
     desc=f"Consultorio de la Dra. Catalina Beltrán en {ADDRESS}. WhatsApp {PHONE}. Pago en efectivo, transferencia o tarjeta.",
