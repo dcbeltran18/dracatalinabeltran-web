@@ -58,7 +58,7 @@ MED_FAQS = [
     ("¿Atienden en inglés?", "Sí. La doctora atiende en español e inglés, por WhatsApp y en el consultorio."),
 ]
 PAGES.append(dict(path=P_MED, lang="es", alt="/en/veneers-medellin/", crumb="Diseño de sonrisa en Medellín", schema_type="MedicalWebPage",
-    title="Diseño de sonrisa en Medellín: precio y casos reales",
+    title="Diseño de sonrisa en Medellín: precios en USD y casos reales",
     desc="Diseño de sonrisa en Medellín sin desgaste dental: porcelana E-max USD 380 y resina USD 145 por diente, en El Poblado. Casos reales y valoración gratis.",
     h1="Diseño de sonrisa en Medellín",
     pre_h1=f"""<section class="banner"><h2 class="pre-h">Pacientes de la Dra. Catalina en Medellín</h2><p>Pacientes de Estados Unidos, Italia y Colombia en el consultorio de El Poblado, después de su diseño de sonrisa. <span class="swipe" aria-hidden="true">Desliza →</span></p>{PATIENTS_ES.replace('loading="lazy"', 'fetchpriority="high"', 2)}</section>
@@ -77,6 +77,12 @@ PAGES.append(dict(path=P_MED, lang="es", alt="/en/veneers-medellin/", crumb="Dis
 </tbody></table>
 <p>El precio incluye valoración y diseño digital, limpieza previa y control por videollamada; no incluye vuelos ni hotel. Si vives en Colombia, pide tu precio en pesos por WhatsApp. El número exacto de dientes lo define la doctora al ver 3 fotos de tu sonrisa. <a href="{P_PRICE}">Ver todos los precios</a>.</p>
 <p class="muted">Precios vigentes en diciembre de 2026.</p></section>
+<section><h2>¿De qué depende el precio de un diseño de sonrisa en Medellín?</h2>
+<p>El precio de tu diseño de sonrisa en Medellín depende de tres cosas: el material (resina USD 145 o porcelana E-max USD 380 por diente), cuántos dientes se tratan y si antes hay que tratar caries o encías. La Dra. Catalina te da el total cerrado en la valoración gratis por WhatsApp.</p>
+<ul><li><b>Material:</b> la resina es la opción de menor inversión y dura de 5 a 7 años en promedio, hasta 10 con mantenimiento; la porcelana E-max dura de 10 a 20 años o más con mantenimiento. <a href="{P_PRICE}">Compara cuánto rinde cada material por año</a>.</li>
+<li><b>Número de dientes:</b> no todas las sonrisas necesitan el mismo número de carillas. Como referencia, 10 carillas E-max cuestan USD 3.800 y 20 carillas E-max, USD 5.900; la doctora define cuántas necesitas al ver tus fotos.</li>
+<li><b>Salud previa:</b> si hay caries o encías inflamadas, se tratan primero. La doctora te lo dice en la valoración, antes de darte el precio.</li>
+<li><b>Cómo pagas</b> (no cambia el total): efectivo, transferencia o tarjeta. Si vives en Colombia, la doctora te confirma el valor en pesos por WhatsApp.</li></ul></section>
 <section><h2>¿Qué opciones de diseño de sonrisa hay en Medellín?</h2>
 <p>Las dos formas de hacer un diseño completo son las <a href="{P_EMAX}">carillas de porcelana E-max</a>, más duraderas, y las <a href="{P_RES}">carillas de resina</a>, de menor inversión. Si solo quieres mejorar los bordes de tus dientes, el <a href="{P_MICRO}">microdiseño</a> es más rápido y de menor inversión; para aclarar el color, <a href="{T}">compara las opciones en la guía de diseño de sonrisa</a>.</p></section>
 <section><h2>¿Cómo es el proceso en el consultorio?</h2>
@@ -729,7 +735,7 @@ PAGES.append(dict(path="/privacidad/", lang="es", crumb="Privacidad", byline=Fal
 # Imagen para compartir (og:image) y foto principal de cada página (la convierte en ImageObject build.py)
 OG_ES = {
     "/": dict(image="/img/diseno-de-sonrisa-medellin-despues-caso-1.webp"),
-    P_MED: dict(updated="2026-12-24", og="/img/og-diseno-de-sonrisa-medellin.jpg",
+    P_MED: dict(updated="2027-01-02", og="/img/og-diseno-de-sonrisa-medellin.jpg",
                 og_alt="Antes y después de carillas de porcelana E-max sin desgaste con la Dra. Catalina Beltrán en El Poblado, Medellín",
                 image_caption="Paciente de Estados Unidos se ve por primera vez después de su diseño de sonrisa en Medellín"),
     T: dict(updated="2026-12-18", og="/img/og-que-es-diseno-de-sonrisa.jpg", image="/img/que-es-diseno-de-sonrisa-despues.webp",
